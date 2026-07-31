@@ -7,11 +7,6 @@
 Turn a photograph and a short story into an editable, layered soundscape you
 can save and revisit in a private memory gallery.
 
-![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-3.1-000000?logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-persistent_data-003B57?logo=sqlite&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-assisted_analysis-8E75B2?logo=googlegemini&logoColor=white)
-
 </div>
 
 ![Memory Soundscape landing page](readme_images/title_page.png)
@@ -25,10 +20,6 @@ an interactive mix.
 The result is a suggestion, not a finished or factual reconstruction. Every
 audio layer can be previewed, enabled or disabled, moved on the timeline, and
 adjusted in volume before the memory is saved.
-
-> [!NOTE]
-> Gemini interprets the image and text, but it does not generate the audio.
-> Soundscapes are assembled from the application's existing audio catalogue.
 
 ## Why it is interesting
 
