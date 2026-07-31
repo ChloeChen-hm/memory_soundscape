@@ -1,0 +1,7 @@
+# If properly licensed MP3 files are deliberately added later, store them with
+# Git LFS rather than placing large binary payloads in ordinary Git history.
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+
+# Treat generated audio and SQLite files as binary data.
+*.wav -text
+*.db -text

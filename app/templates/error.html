@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Memory Soundscape{% endblock %}
+{% block content %}
+<main class="shell section">
+  {# One friendly state handles missing memories and oversized page uploads. #}
+  <div class="empty-state">
+    <span class="empty-icon" aria-hidden="true">🎧</span>
+    <h1>{{ message }}</h1>
+    <p>Return to the gallery to continue exploring your memories.</p>
+    <a class="button" href="{{ url_for('gallery') }}">Back to gallery</a>
+  </div>
+</main>
+{% endblock %}

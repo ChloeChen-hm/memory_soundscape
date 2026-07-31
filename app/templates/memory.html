@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block title %}{{ memory.title }} · Memory Soundscape{% endblock %}
+{% block content %}
+<main class="shell section">
+  <a class="back-link" href="{{ url_for('gallery') }}">← Back to gallery</a>
+  <div class="detail-grid">
+    <section>
+      {# The photograph and written memory occupy the left detail column. #}
+      <div class="detail-image">
+        {% if memory.imagePath %}
+          <img src="{{ memory.imagePath }}" alt="{{ memory.title }}">
+        {% else %}
+          <span aria-hidden="true">🎧</span>
+        {% endif %}
+      </div>
+      <div class="panel memory-copy">
+        <p class="eyebrow">Saved memory</p>
+        <h1>{{ memory.title }}</h1>
+        <p class="muted">Created by {{ memory.displayName }} · {{ format_date(memory.createdAt, True) }}</p>
+        {% if memory.description %}
+          <h2>Your description</h2>
+          <p class="pre-line">{{ memory.description }}</p>
+        {% endif %}
+        {% if memory.summary %}
+          <div class="summary-box">
+            <h2>Suggested atmosphere</h2>
+            <p>{{ memory.summary }}</p>
+          </div>
+        {% endif %}
+        <div class="pills">
+          {% if memory.mood %}<span class="pill neutral">Mood: {{ memory.mood }}</span>{% endif %}
+          <span class="pill neutral">{{ memory.tracks|length }} audio layers</span>
+          <span class="pill neutral">{{ memory.mixDuration|round|int }} seconds</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      {# The sticky right column keeps playback controls within reach. #}
+      <div class="panel sticky">
+        <h2>Play this soundscape</h2>
+        <p>The stored timing, fades, volumes, and selected audio layers are loaded from this gallery entry.</p>
+        <div id="mixer-root" class="mixer-root"></div>
+        <div class="notice">These sounds are editable interpretations associated with the memory, not a claim about exactly what happened.</div>
+      </div>
+    </section>
+  </div>
+  {# JSON serialization safely transfers stored track settings to JavaScript. #}
+  <script id="mixer-data" type="application/json">{{ {"tracks": memory.tracks, "mixDuration": memory.mixDuration}|tojson }}</script>
+</main>
+{% endblock %}
+{% block scripts %}
+{# Mount the mixer with exactly the timing and volumes saved in SQLite. #}
+<script src="{{ url_for('static', filename='mixer.js') }}"></script>
+<script>
+  const mixerData = JSON.parse(document.getElementById("mixer-data").textContent);
+  window.MemorySoundMixer.mount(
+    document.getElementById("mixer-root"),
+    mixerData.tracks,
+    mixerData.mixDuration
+  );
+</script>
+{% endblock %}

@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}Memory Soundscape{% endblock %}
+{% block content %}
+<main>
+  {# Introduce the product and lead directly to the creation workflow. #}
+  <section class="hero">
+    <div class="shell">
+      <p class="eyebrow">{{ current_user.displayName }}’s private gallery</p>
+      <h1>See a memory. Hear its atmosphere.</h1>
+      <p class="lede">Connect meaningful photographs with editable ambient sounds and personal stories.</p>
+      <a class="button" href="{{ url_for('create_memory_page') }}">Create a memory</a>
+    </div>
+  </section>
+
+  {# Render either a helpful empty state or the saved SQLite memories. #}
+  <section class="shell section">
+    <div class="section-heading">
+      <div>
+        <h2>Your Memory Gallery</h2>
+        <p>Only memories saved by this account appear here.</p>
+      </div>
+      <span class="muted">{{ memories|length }} {{ "memory" if memories|length == 1 else "memories" }}</span>
+    </div>
+
+    {% if not memories %}
+      <div class="empty-state">
+        <span class="empty-icon" aria-hidden="true">🎧</span>
+        <h3>No memories saved yet</h3>
+        <p>Upload a photograph, describe the memory, and generate your first soundscape.</p>
+        <a class="button" href="{{ url_for('create_memory_page') }}">Create your first memory</a>
+      </div>
+    {% else %}
+      {# Each card links to a detail page and previews its saved track roles. #}
+      <div class="card-grid">
+        {% for memory in memories %}
+          <article class="memory-card">
+            <a class="card-image" href="{{ url_for('memory_page', memory_id=memory.id) }}">
+              {% if memory.imagePath %}
+                <img src="{{ memory.imagePath }}" alt="{{ memory.title }}">
+              {% else %}
+                <span aria-hidden="true">🎧</span>
+              {% endif %}
+              <b>{{ memory.tracks|length }} layers</b>
+            </a>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>{{ memory.title }}</h3>
+                <time>{{ format_date(memory.createdAt) }}</time>
+              </div>
+              <p>{{ memory.description or memory.summary or "A saved soundscape memory." }}</p>
+              <div class="pills">
+                {% for track in memory.tracks[:4] %}
+                  <span class="pill">{{ track.role|capitalize }}</span>
+                {% endfor %}
+              </div>
+              <a class="button button-secondary button-block" href="{{ url_for('memory_page', memory_id=memory.id) }}">Open Soundscape</a>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </section>
+</main>
+{% endblock %}

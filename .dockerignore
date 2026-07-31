@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+.env
+.env.local
+instance
+__pycache__
+*.py[cod]
+.pytest_cache
+public/audio/*.mp3
+public/music/*.mp3
+public/uploads
+tests

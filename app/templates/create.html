@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}Create a Memory · Memory Soundscape{% endblock %}
+{% block content %}
+<main class="shell section">
+  {# Page heading remains server-rendered even before JavaScript loads. #}
+  <a class="back-link" href="{{ url_for('gallery') }}">← Back to gallery</a>
+  <h1 class="page-title">Create a Memory</h1>
+  <p class="page-intro">Upload a meaningful photograph and describe what you remember. The system will suggest possible sounds for you to review.</p>
+
+  <div id="create-app" class="create-grid">
+    {# Step one gathers and validates the user's photograph and description. #}
+    <section class="panel">
+      <h2>1. Add your memory</h2>
+      <div class="field">
+        <label for="image">Photograph</label>
+        <input id="image" type="file" accept="image/jpeg,image/png,image/webp">
+        <p class="help">JPG, PNG, or WebP · maximum 5 MB</p>
+        <div id="image-preview" class="image-preview" hidden>
+          <img alt="Selected photograph preview">
+          <button id="remove-image" class="button button-secondary button-small" type="button">Remove</button>
+        </div>
+      </div>
+      <div class="field">
+        <label for="description">What do you remember?</label>
+        <textarea id="description" maxlength="500" rows="7" placeholder="Describe the place, atmosphere, and details you remember..."></textarea>
+        <div class="field-meta"><span>At least 10 characters</span><span id="character-count">0 / 500</span></div>
+      </div>
+      <p id="form-message" class="message" role="alert" hidden></p>
+      <button id="analyze-button" class="button" type="button">Suggest sounds</button>
+    </section>
+
+    {# JavaScript reveals this panel after Gemini returns structured data. #}
+    <section id="result-panel" class="panel result-panel" hidden>
+      <p class="eyebrow">Suggested atmosphere</p>
+      <h2 id="analysis-title"></h2>
+      <p id="analysis-summary"></p>
+      <div id="analysis-meta" class="pills"></div>
+      <div id="mixer-root" class="mixer-root"></div>
+      <p id="save-message" class="message" role="alert" hidden></p>
+      <div class="save-row">
+        <button id="save-button" class="button" type="button">Save memory</button>
+      </div>
+    </section>
+  </div>
+</main>
+{% endblock %}
+{% block scripts %}
+{# Load the reusable mixer before the page controller that mounts it. #}
+<script src="{{ url_for('static', filename='mixer.js') }}"></script>
+<script src="{{ url_for('static', filename='create.js') }}"></script>
+{% endblock %}

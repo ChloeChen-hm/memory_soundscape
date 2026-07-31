@@ -1,0 +1,8 @@
+# Web server, routing, Jinja templates, uploads, and JSON responses.
+Flask>=3.1,<4
+
+# Production WSGI server used by Docker and common hosting platforms.
+gunicorn>=23,<24
+
+# Gemini Interactions API client. Version 2+ uses the current API schema.
+google-genai>=2.0,<3

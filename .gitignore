@@ -1,0 +1,28 @@
+# Local Python environments and interpreter caches.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets, local configuration, and operating-system metadata.
+.env
+.env.local
+.DS_Store
+
+# Runtime state contains user accounts, password hashes, memories, session
+# secrets, and uploaded photographs. None of it belongs in a public repository.
+instance/
+database/memory_soundscape.db
+database/memory_soundscape.db-*
+public/uploads/
+
+# The existing local MP3 library is preserved on disk but excluded until its
+# copyright and redistribution terms have been verified by the publisher.
+public/audio/*.mp3
+public/music/*.mp3
+!public/audio/.gitkeep
+!public/music/.gitkeep
+
+# SQLite may create temporary sidecar files beside a database.
+database/*-shm
+database/*-wal

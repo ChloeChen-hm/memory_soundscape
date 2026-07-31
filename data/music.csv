@@ -1,0 +1,902 @@
+﻿ID,Genres,duration
+197,Folk,68.0
+207,Folk,96.0
+424,Avant-Garde,76.0
+534,Folk,80.0
+695,Hip-Hop,104.0
+777,Rock,90.0
+825,"Rock, Loud-Rock, Psych-Rock, Indie-Rock",83.0
+993,Rock,86.0
+1069,Audio Collage,110.0
+1073,Audio Collage,93.0
+1075,Audio Collage,62.0
+1510,Noise,91.0
+1642,Pop,68.0
+4022,Hardcore,79.0
+4519,Electronic,117.0
+4780,Rock,76.0
+5191,Pop,95.0
+6442,Hip-Hop,80.0
+6448,Hip-Hop,100.0
+6603,Hip-Hop,116.0
+6605,Hip-Hop,109.0
+6609,Hip-Hop,78.0
+6610,Hip-Hop,109.0
+6611,Hip-Hop,100.0
+6680,Noise,70.0
+7011,Electronic,111.0
+7374,"Audio Collage, Experimental",112.0
+7376,"Audio Collage, Experimental",68.0
+7377,"Audio Collage, Experimental",66.0
+7379,"Audio Collage, Experimental",102.0
+7381,"Audio Collage, Experimental",108.0
+7385,"Audio Collage, Experimental",83.0
+7393,"Audio Collage, Experimental",75.0
+7482,Hip-Hop,108.0
+8345,Audio Collage,81.0
+8363,"Avant-Garde, Audio Collage",84.0
+8372,Audio Collage,95.0
+9307,"Noise, Experimental",79.0
+10250,Compilation,76.0
+10438,Folk,85.0
+10535,Unclassifiable,77.0
+10541,Unclassifiable,68.0
+10668,Industrial,85.0
+10695,Hip-Hop,110.0
+10696,Hip-Hop,109.0
+10699,Hip-Hop,114.0
+11334,Experimental,90.0
+11763,Hip-Hop,104.0
+11768,Hip-Hop,83.0
+11769,Hip-Hop,110.0
+11771,Hip-Hop,93.0
+11773,Hip-Hop,111.0
+11777,Hip-Hop,102.0
+11781,Hip-Hop,99.0
+11782,Hip-Hop,118.0
+11783,Hip-Hop,107.0
+11784,Hip-Hop,83.0
+11785,Hip-Hop,94.0
+11786,Hip-Hop,76.0
+11789,Hip-Hop,103.0
+11790,Hip-Hop,92.0
+11791,Hip-Hop,114.0
+11792,Hip-Hop,92.0
+11793,Hip-Hop,108.0
+11794,Hip-Hop,94.0
+11946,Holiday,66.0
+11947,Holiday,92.0
+11951,Holiday,110.0
+12486,Folk,97.0
+13199,Hip-Hop,97.0
+13668,Electronic,81.0
+13708,Chip Music,116.0
+13709,Chip Music,91.0
+14315,Balkan,118.0
+14539,Hip-Hop,70.0
+14568,"Soundtrack, Instrumental",105.0
+14570,"Soundtrack, Instrumental",71.0
+14571,"Soundtrack, Instrumental",80.0
+14572,"Soundtrack, Instrumental",111.0
+14576,"Soundtrack, Instrumental",86.0
+14578,"Soundtrack, Instrumental",110.0
+14581,"Soundtrack, Instrumental",111.0
+14588,"Soundtrack, Instrumental",75.0
+14589,"Soundtrack, Instrumental",94.0
+14590,"Soundtrack, Instrumental",102.0
+15475,Audio Collage,79.0
+15542,Audio Collage,117.0
+16821,"Rock, Surf",109.0
+16878,Hip-Hop,85.0
+16879,Hip-Hop,97.0
+16880,Hip-Hop,99.0
+16995,Lo-Fi,66.0
+17462,"Rock, Punk, Indie-Rock, Post-Punk",110.0
+17605,Asia-Far East,95.0
+19179,Rock Opera,102.0
+19184,Rock Opera,90.0
+19418,Experimental Pop,96.0
+19438,Hip-Hop,86.0
+20361,Soundtrack,114.0
+20364,Soundtrack,73.0
+20365,Soundtrack,101.0
+20366,Soundtrack,117.0
+20369,Soundtrack,71.0
+20372,Soundtrack,93.0
+20376,Soundtrack,109.0
+20469,Hip-Hop,80.0
+21167,"Techno, House, Dance",84.0
+23155,"International, Europe",109.0
+23156,"International, Europe",66.0
+24362,Latin America,108.0
+24363,Latin America,96.0
+24426,Hip-Hop,105.0
+24429,Hip-Hop,83.0
+24431,Hip-Hop,89.0
+24432,Hip-Hop,83.0
+24512,"Electroacoustic, Sound Poetry",105.0
+24515,"Electroacoustic, Sound Poetry",70.0
+24701,"Balkan, Europe",75.0
+24898,Field Recordings,68.0
+24899,Field Recordings,70.0
+24901,Field Recordings,92.0
+24912,Field Recordings,78.0
+24917,Field Recordings,64.0
+24975,Sound Collage,112.0
+26007,Hip-Hop,103.0
+26013,Hip-Hop,92.0
+26600,Sound Poetry,68.0
+26605,Sound Poetry,90.0
+26640,"Psych-Rock, Surf",77.0
+26754,Experimental Pop,60.0
+26765,Experimental Pop,70.0
+26861,"Chip Music, Chill-out",95.0
+26902,Chip Music,105.0
+26905,Chip Music,118.0
+27258,"Folk, Psych-Folk, British Folk",119.0
+27953,"African, Asia-Far East",60.0
+28072,"Garage, Power-Pop",107.0
+28375,Experimental,74.0
+28376,Experimental,102.0
+29040,"Trip-Hop, Dance, Chill-out, Bigbeat",117.0
+29350,Latin America,106.0
+29351,Latin America,101.0
+29587,Hip-Hop,65.0
+29740,"Novelty, Kid-Friendly",83.0
+29750,"Novelty, Kid-Friendly",62.0
+29752,"Novelty, Kid-Friendly",115.0
+29961,Hip-Hop,60.0
+30058,Hip-Hop,93.0
+30196,Ambient,76.0
+30230,Hip-Hop,112.0
+30895,"Trip-Hop, Dance, Dubstep",117.0
+32327,Pop,112.0
+32330,Pop,93.0
+32336,Pop,60.0
+32339,Pop,85.0
+32686,Breakbeat,82.0
+32694,Breakbeat,91.0
+33415,Latin America,113.0
+33486,Field Recordings,95.0
+35734,Psych-Folk,71.0
+36245,"Ambient Electronic, Trip-Hop, Chill-out",99.0
+36257,"Ambient Electronic, Trip-Hop, Chill-out",88.0
+36614,"Pop, Synth Pop",113.0
+36616,"Pop, Synth Pop",108.0
+36618,"Pop, Synth Pop",101.0
+36643,"Pop, Synth Pop",76.0
+36983,Hip-Hop,90.0
+36984,Hip-Hop,62.0
+36986,Hip-Hop,105.0
+36987,Hip-Hop,76.0
+36988,Hip-Hop,78.0
+36990,Hip-Hop,101.0
+36992,Hip-Hop,90.0
+37119,"Soundtrack, Ambient",119.0
+37779,"Novelty, Experimental",69.0
+37781,"Novelty, Experimental",80.0
+37784,"Novelty, Experimental",109.0
+38450,"Noise, Experimental",112.0
+38879,"Field Recordings, Unclassifiable",79.0
+38880,"Field Recordings, Unclassifiable",111.0
+38882,"Field Recordings, Unclassifiable",118.0
+38884,"Field Recordings, Unclassifiable",104.0
+38887,"Field Recordings, Unclassifiable",102.0
+38888,"Field Recordings, Unclassifiable",83.0
+38891,"Field Recordings, Unclassifiable",73.0
+38894,"Field Recordings, Unclassifiable",63.0
+38895,"Field Recordings, Unclassifiable",110.0
+38896,"Field Recordings, Unclassifiable",80.0
+38898,"Field Recordings, Unclassifiable",102.0
+38899,"Field Recordings, Unclassifiable",104.0
+38900,"Field Recordings, Unclassifiable",100.0
+38901,"Field Recordings, Unclassifiable",98.0
+38904,"Field Recordings, Unclassifiable",88.0
+38905,"Field Recordings, Unclassifiable",65.0
+38906,"Field Recordings, Unclassifiable",113.0
+38907,"Field Recordings, Unclassifiable",80.0
+38908,"Field Recordings, Unclassifiable",114.0
+38910,"Field Recordings, Unclassifiable",79.0
+38911,"Field Recordings, Unclassifiable",93.0
+38912,"Field Recordings, Unclassifiable",83.0
+38965,Improv,102.0
+40147,Experimental,64.0
+40161,Experimental,77.0
+40231,Folk,77.0
+40232,Folk,80.0
+40234,Folk,107.0
+40235,Folk,70.0
+40237,Folk,87.0
+40525,Hip-Hop,97.0
+40908,"Avant-Garde, Musique Concrete",90.0
+41709,Sound Collage,72.0
+41714,Sound Collage,61.0
+41971,Soundtrack,108.0
+41983,"Soundtrack, Ambient",110.0
+42119,Novelty,96.0
+42126,Novelty,87.0
+42135,Sound Art,119.0
+42138,Sound Art,62.0
+42139,Sound Art,61.0
+42141,Sound Art,61.0
+42851,"Punk, Lo-Fi, Garage",69.0
+42984,"Noise, Experimental",81.0
+43016,Asia-Far East,67.0
+43023,Asia-Far East,81.0
+43025,Asia-Far East,62.0
+43029,Asia-Far East,73.0
+43063,"Noise, Experimental",101.0
+43594,Romany (Gypsy),88.0
+43621,Freak-Folk,115.0
+43695,"Middle East, Balkan, Europe",103.0
+43857,"Hip-Hop, Hip-Hop Beats",87.0
+43858,"Hip-Hop, Hip-Hop Beats",96.0
+43860,"Hip-Hop, Hip-Hop Beats",94.0
+43863,"Hip-Hop, Hip-Hop Beats",94.0
+43865,"Hip-Hop, Hip-Hop Beats",81.0
+43868,"Hip-Hop, Hip-Hop Beats",110.0
+43869,"Hip-Hop, Hip-Hop Beats",110.0
+44778,Kid-Friendly,86.0
+44794,Kid-Friendly,112.0
+44797,Kid-Friendly,119.0
+44803,Kid-Friendly,85.0
+44806,Pop,96.0
+45102,Chiptune,113.0
+45126,"Experimental Pop, Synth Pop",108.0
+45153,"Electronic, Dubstep, Skweee",109.0
+45391,Ambient,89.0
+45508,Chiptune,109.0
+45518,Folk,91.0
+46238,Novelty,64.0
+46241,Novelty,60.0
+46711,Experimental,110.0
+46930,Pop,78.0
+47032,"Punk, Lo-Fi",66.0
+47068,"Electronic, Chiptune, Chip Music",114.0
+47192,Experimental,83.0
+47193,Experimental,101.0
+47194,Experimental,86.0
+47199,Experimental,73.0
+47202,Experimental,116.0
+48269,"Noise, Sound Collage",94.0
+48293,Chiptune,61.0
+48454,Synth Pop,60.0
+48457,Synth Pop,107.0
+48462,"Ambient Electronic, Chiptune, Chill-out",102.0
+48464,"Ambient Electronic, Chiptune, Chill-out",97.0
+48465,"Ambient Electronic, Chiptune, Chill-out",111.0
+48808,Folk,65.0
+48815,Folk,100.0
+49401,"Experimental, Unclassifiable",113.0
+49441,Post-Punk,104.0
+49812,"Punk, Hardcore",101.0
+50323,Freak-Folk,84.0
+51114,"Avant-Garde, Experimental",62.0
+51115,"Avant-Garde, Experimental",106.0
+51158,Sound Collage,88.0
+51785,"Chiptune, Chip Music",113.0
+52037,Experimental Pop,62.0
+52041,Experimental Pop,107.0
+52389,"Experimental Pop, Synth Pop",90.0
+52446,Soundtrack,107.0
+52447,Soundtrack,86.0
+52448,Soundtrack,78.0
+52449,Soundtrack,93.0
+52630,"Electronic, Techno",71.0
+52633,"Electronic, Techno",118.0
+52644,"Electronic, Techno",90.0
+52648,"Electronic, Techno",90.0
+53157,Reggae - Dub,82.0
+53381,Alternative Hip-Hop,115.0
+53937,Pop,99.0
+54039,Experimental Pop,102.0
+54062,Folk,93.0
+55101,Hip-Hop Beats,116.0
+55102,Hip-Hop Beats,104.0
+55123,"Rap, Abstract Hip-Hop, Hip-Hop Beats",113.0
+55285,Pop,85.0
+55480,Noise,75.0
+55786,"Chiptune, Chip Music",70.0
+56274,Pop,114.0
+56466,Asia-Far East,113.0
+56467,Asia-Far East,96.0
+56496,"Hip-Hop, Hip-Hop Beats",87.0
+56498,"Hip-Hop, Hip-Hop Beats",72.0
+56499,"Hip-Hop, Hip-Hop Beats",66.0
+56552,"Noise-Rock, Death-Metal",119.0
+56559,"Noise-Rock, Death-Metal",82.0
+56646,Surf,108.0
+56648,Surf,108.0
+57177,Freak-Folk,85.0
+57344,"Noise, Experimental",76.0
+57663,"Indie-Rock, Garage, Power-Pop",107.0
+57819,Hip-Hop Beats,108.0
+57822,Hip-Hop Beats,74.0
+57891,"Lo-Fi, Death-Metal, Grindcore",96.0
+57937,Holiday,64.0
+58063,"Avant-Garde, Noise, Experimental",105.0
+58140,"Free-Folk, Singer-Songwriter",107.0
+58162,Synth Pop,75.0
+58164,Synth Pop,102.0
+58166,Synth Pop,80.0
+58169,Synth Pop,98.0
+58170,Synth Pop,90.0
+58173,Synth Pop,104.0
+59446,"Experimental Pop, Synth Pop",92.0
+59675,"International, Balkan",64.0
+59720,International,105.0
+59727,International,81.0
+60037,North African,116.0
+60170,Psych-Folk,99.0
+60736,"Punk, Surf",72.0
+60872,"Europe, Klezmer",74.0
+61160,"Hip-Hop, Rap",99.0
+61174,"Hip-Hop, Rap",85.0
+61175,"Hip-Hop, Rap",93.0
+61734,"Pop, Experimental Pop",73.0
+61884,Hip-Hop,116.0
+63117,"Punk, Sludge, Grindcore",117.0
+63149,"Audio Collage, Experimental",102.0
+63159,"Audio Collage, Experimental",92.0
+63161,"Audio Collage, Experimental",70.0
+63292,Soundtrack,112.0
+63733,Hip-Hop,74.0
+63757,Hip-Hop,79.0
+63770,Hip-Hop,76.0
+63900,Hip-Hop,115.0
+64093,Experimental,87.0
+64364,Pop,72.0
+64365,Pop,63.0
+64366,Pop,72.0
+64625,Hip-Hop Beats,116.0
+64626,Hip-Hop Beats,115.0
+64627,Hip-Hop Beats,72.0
+64628,Hip-Hop Beats,66.0
+64629,Hip-Hop Beats,65.0
+64630,Hip-Hop Beats,92.0
+64631,Hip-Hop Beats,62.0
+64854,"Experimental, Musique Concrete",81.0
+64858,"Experimental, Musique Concrete",96.0
+64859,"Experimental, Musique Concrete",71.0
+64861,"Experimental, Musique Concrete",102.0
+64862,"Experimental, Musique Concrete",116.0
+65064,"Electronic, Chiptune, Chip Music",88.0
+65752,"Hip-Hop, Rap",85.0
+66469,"Avant-Garde, Noise, Experimental, Electroacoustic, Sound Poetry, Sound Collage",78.0
+66482,"Avant-Garde, Noise, Experimental, Electroacoustic, Sound Poetry, Sound Collage",97.0
+66483,"Avant-Garde, Noise, Experimental, Electroacoustic, Sound Poetry, Sound Collage",108.0
+66534,"Lo-Fi, Surf",107.0
+66535,"Lo-Fi, Surf",87.0
+66536,"Lo-Fi, Surf",78.0
+66538,"Lo-Fi, Surf",111.0
+66539,"Lo-Fi, Surf",108.0
+67597,Folk,73.0
+68531,Hip-Hop,94.0
+68539,Field Recordings,103.0
+68541,Field Recordings,82.0
+68551,Field Recordings,72.0
+68573,Field Recordings,97.0
+68579,Field Recordings,82.0
+68682,"Ambient Electronic, Minimal Electronic",93.0
+68820,"Hardcore, Thrash",78.0
+68852,Folk,113.0
+68853,Folk,83.0
+68854,Folk,114.0
+68860,Folk,104.0
+68862,Folk,108.0
+69761,Folk,116.0
+69784,"Experimental, Electroacoustic",83.0
+69949,"Punk, Power-Pop",111.0
+70299,"Trip-Hop, Chill-out, Downtempo",85.0
+70402,Lo-Fi,118.0
+70425,Pop,115.0
+70660,Hip-Hop,60.0
+71508,"Electronic, Chiptune, Chip Music",79.0
+71884,Drone,107.0
+71938,Goth,69.0
+72131,Hip-Hop,80.0
+72136,Hip-Hop,119.0
+72787,Hip-Hop,119.0
+72790,Hip-Hop,80.0
+73174,Folk,110.0
+73192,"Rock, Punk, Garage",93.0
+73193,"Rock, Punk, Garage",112.0
+73318,"Rock, Punk",115.0
+73335,"Electronic, Dance",98.0
+73340,"Electronic, Dance",89.0
+73519,Hardcore,107.0
+73520,Hardcore,113.0
+73521,Hardcore,74.0
+73561,Electronic,116.0
+73565,Electronic,65.0
+73566,Folk,118.0
+73572,Folk,113.0
+73777,Europe,113.0
+74377,Holiday,113.0
+75211,"Post-Punk, Hardcore",102.0
+75412,Rap,100.0
+75428,Rap,104.0
+75430,"Soundtrack, Ambient",87.0
+75431,"Soundtrack, Ambient",60.0
+75433,"Soundtrack, Ambient",96.0
+75436,"Soundtrack, Ambient",80.0
+75438,"Soundtrack, Ambient",117.0
+75440,"Soundtrack, Ambient",97.0
+75441,"Soundtrack, Ambient",113.0
+75751,"Hip-Hop, Rap",66.0
+75755,"Hip-Hop, Rap",67.0
+75844,"Freak-Folk, Singer-Songwriter",64.0
+75862,"Freak-Folk, Singer-Songwriter",79.0
+75930,"Hip-Hop, Hip-Hop Beats",83.0
+76069,"International, Europe",65.0
+76071,"International, Europe",109.0
+76074,"International, Europe",94.0
+76079,"International, Europe",116.0
+76363,Instrumental,118.0
+78839,"Hip-Hop, Nerdcore, Alternative Hip-Hop",110.0
+78847,"Hip-Hop, Nerdcore, Alternative Hip-Hop",66.0
+78984,Hip-Hop,86.0
+78998,Hip-Hop,82.0
+79988,"Folk, Singer-Songwriter",64.0
+80293,Hip-Hop,73.0
+80694,"International, Balkan",92.0
+80695,"International, Balkan",115.0
+80697,"International, Balkan",110.0
+80758,"Europe, Romany (Gypsy), Klezmer",95.0
+81189,"Avant-Garde, Experimental",73.0
+81436,Soundtrack,80.0
+81457,Soundtrack,108.0
+81485,Soundtrack,117.0
+81491,Soundtrack,69.0
+81523,Soundtrack,60.0
+81554,Soundtrack,94.0
+81555,Soundtrack,104.0
+81576,Soundtrack,61.0
+81612,Soundtrack,76.0
+81613,Soundtrack,90.0
+81623,Soundtrack,106.0
+81650,Soundtrack,60.0
+81792,Soundtrack,102.0
+81803,Soundtrack,81.0
+81814,Soundtrack,67.0
+81988,Soundtrack,96.0
+81999,Soundtrack,82.0
+82242,"Field Recordings, Experimental, Musique Concrete",80.0
+82410,Novelty,100.0
+82464,Rock,119.0
+82918,Soundtrack,95.0
+83717,Hip-Hop,99.0
+83913,"Avant-Garde, Experimental, Sound Poetry",94.0
+84054,"Experimental, Sound Collage, Sound Art",105.0
+84055,"Experimental, Sound Collage, Sound Art",99.0
+84056,"Experimental, Sound Collage, Sound Art",92.0
+84057,"Experimental, Sound Collage, Sound Art",113.0
+84156,Singer-Songwriter,109.0
+84405,"Avant-Garde, Experimental, Sound Poetry",118.0
+84417,"Avant-Garde, Experimental, Sound Poetry",60.0
+85420,Pop,117.0
+85494,Noise,119.0
+85595,"Pop, Synth Pop",72.0
+85788,"Punk, Post-Punk, Hardcore",111.0
+85791,"Punk, Post-Punk, Hardcore",91.0
+85792,"Punk, Post-Punk, Hardcore",114.0
+86037,Soundtrack,101.0
+86081,Minimalism,106.0
+86262,"Punk, Hardcore",109.0
+86263,"Punk, Hardcore",74.0
+86721,"Experimental, Sound Art",86.0
+86725,"Experimental, Sound Art",103.0
+86730,"Experimental, Sound Art",99.0
+87157,"Electronic, Techno, Dubstep",111.0
+87160,"Electronic, Techno, Dubstep",106.0
+87189,Pop,93.0
+87642,"IDM, Drum & Bass, Jungle",79.0
+88856,Folk,112.0
+88876,Folk,112.0
+89350,"Free-Folk, Freak-Folk, Singer-Songwriter",107.0
+90582,Experimental Pop,119.0
+90583,Experimental Pop,91.0
+90616,"Ambient, New Age, Instrumental",78.0
+90618,"Ambient, New Age, Instrumental",119.0
+90993,Hip-Hop,73.0
+91093,"Rock, Punk, Garage",103.0
+91158,Synth Pop,87.0
+91159,Synth Pop,108.0
+91186,Celtic,112.0
+91443,"Folk, Singer-Songwriter",109.0
+91455,"Post-Punk, Power-Pop",88.0
+91894,"Experimental, Electroacoustic",114.0
+91899,"Experimental, Electroacoustic",111.0
+92124,Synth Pop,67.0
+92366,Ambient Electronic,65.0
+92868,"Rock, Punk, Hardcore",60.0
+92948,"Soundtrack, Ambient",114.0
+92953,"Soundtrack, Ambient",78.0
+93867,"Psych-Rock, Indie-Rock, Garage",116.0
+93919,"Ambient, Instrumental",96.0
+94101,"Indie-Rock, Power-Pop, Shoegaze",90.0
+94348,"Punk, Indie-Rock, Garage",92.0
+94422,Folk,112.0
+94449,Hip-Hop,98.0
+94467,Hip-Hop,80.0
+94631,Experimental Pop,106.0
+94632,Experimental Pop,104.0
+94635,Experimental Pop,84.0
+94638,Experimental Pop,116.0
+94803,"Electronic, Chiptune, Chip Music",61.0
+95727,Instrumental,119.0
+95912,Hip-Hop,105.0
+96898,"Audio Collage, Noise",105.0
+96900,"Audio Collage, Noise",119.0
+97216,"Folk, Singer-Songwriter",109.0
+97279,Instrumental,105.0
+97373,Experimental,117.0
+97374,Experimental,116.0
+97393,"Electronic, Ambient Electronic, Chill-out",74.0
+97404,"Electronic, Ambient Electronic, Chill-out",78.0
+97424,"Chiptune, Chip Music",85.0
+97692,"Hip-Hop, Alternative Hip-Hop, Rap",63.0
+97697,"Hip-Hop, Alternative Hip-Hop, Rap",86.0
+97793,"Noise, Improv, Minimalism",97.0
+98657,Balkan,102.0
+98680,"International, Balkan",110.0
+98681,"International, Balkan",110.0
+98701,"Rock, Punk, Garage",88.0
+98770,"Chiptune, Chip Music",113.0
+99361,"International, Balkan",118.0
+99362,"International, Balkan",101.0
+99368,"International, Balkan",87.0
+99369,"International, Balkan",117.0
+99370,"International, Balkan",91.0
+99372,"International, Balkan",95.0
+99375,"International, Balkan",75.0
+99389,"International, Europe",64.0
+99391,"International, Europe",88.0
+99394,"International, Europe",107.0
+100535,Electronic,110.0
+103600,"Chiptune, Chip Music",94.0
+105662,"Electronic, Trip-Hop, Chill-out",86.0
+105683,Rap,100.0
+106458,Freak-Folk,115.0
+106463,Power-Pop,103.0
+106952,"Punk, Indie-Rock, Power-Pop",112.0
+107046,Pop,112.0
+107425,"Electronic, House, Chiptune",70.0
+107574,Folk,101.0
+107583,Folk,101.0
+107588,Folk,109.0
+107593,Folk,74.0
+107596,Folk,78.0
+108020,"Ambient, New Age, Instrumental",91.0
+108023,"Ambient, New Age, Instrumental",103.0
+108024,"Ambient, New Age, Instrumental",71.0
+108025,"Ambient, New Age, Instrumental",117.0
+108027,"Ambient, New Age, Instrumental",90.0
+108341,"Electronic, Chiptune, Chip Music",111.0
+108415,"Electronic, Techno, House",82.0
+108456,Pop,118.0
+108487,"Hip-Hop, Rap",101.0
+108501,"Hip-Hop, Rap",75.0
+108837,Hip-Hop,66.0
+108838,Hip-Hop,101.0
+108839,Hip-Hop,90.0
+108841,Hip-Hop,85.0
+108863,Balkan,107.0
+109497,"Hardcore, Thrash",93.0
+109973,"Experimental Pop, Synth Pop",60.0
+110102,"Electronic, Chiptune, Chip Music",106.0
+110109,"Electronic, Chiptune, Chip Music",116.0
+110166,"Rock, Garage, Power-Pop",76.0
+110206,Minimalism,97.0
+110208,Minimalism,117.0
+110546,"Punk, Hardcore",87.0
+110611,"Noise, Experimental, Drone",95.0
+110743,Hip-Hop,106.0
+111148,"New Age, Instrumental",119.0
+111149,"New Age, Instrumental",75.0
+111153,"New Age, Instrumental",69.0
+111182,"Folk, Psych-Folk, Singer-Songwriter",110.0
+111216,"Experimental, Sound Collage",113.0
+111819,Ambient Electronic,113.0
+111994,Ambient,109.0
+112526,"Rock, Punk, Hardcore",77.0
+112527,"Rock, Punk, Hardcore",117.0
+112529,"Rock, Punk, Hardcore",90.0
+112668,Noise,60.0
+112785,Noise,73.0
+113016,Experimental Pop,113.0
+113165,"Psych-Rock, Surf",105.0
+114036,Hip-Hop,103.0
+114037,Hip-Hop,112.0
+114045,Hip-Hop,97.0
+114048,Hip-Hop,110.0
+114212,"Soundtrack, Instrumental",87.0
+114223,"Soundtrack, Instrumental",118.0
+114232,"Soundtrack, Instrumental",110.0
+114239,"Soundtrack, Instrumental",80.0
+114396,Post-Rock,111.0
+114408,Post-Rock,66.0
+114534,"Soundtrack, Instrumental",84.0
+114535,"Soundtrack, Instrumental",105.0
+114538,"Soundtrack, Instrumental",102.0
+114539,"Soundtrack, Instrumental",69.0
+114541,"Soundtrack, Instrumental",105.0
+114879,"International, Balkan",112.0
+114936,"International, Middle East, Europe",107.0
+114976,"Noise, Experimental",109.0
+115176,Instrumental,68.0
+115290,Instrumental,118.0
+115294,Instrumental,87.0
+115391,"Chiptune, Chip Music",87.0
+115470,"Soundtrack, Instrumental",62.0
+115471,"Soundtrack, Instrumental",77.0
+115473,"Soundtrack, Instrumental",63.0
+115475,"Soundtrack, Instrumental",119.0
+115700,"Techno, House",60.0
+115849,"Sound Poetry, Sound Collage, Sound Art",84.0
+115850,"Sound Poetry, Sound Collage, Sound Art",105.0
+115852,"Sound Poetry, Sound Collage, Sound Art",89.0
+115888,"Soundtrack, Instrumental",76.0
+115891,"Soundtrack, Instrumental",68.0
+115892,"Soundtrack, Instrumental",108.0
+115932,Folk,114.0
+115935,Folk,94.0
+116098,"Soundtrack, Instrumental",63.0
+116099,"Soundtrack, Instrumental",113.0
+116116,Noise,75.0
+116119,Noise,118.0
+116175,Instrumental,74.0
+116177,Instrumental,96.0
+116261,Noise,81.0
+116383,"Avant-Garde, Experimental, Unclassifiable",78.0
+116491,"Soundtrack, Instrumental",84.0
+116526,Instrumental,110.0
+116707,Folk,99.0
+117159,"Soundtrack, Instrumental",79.0
+117160,"Soundtrack, Instrumental",60.0
+117251,Instrumental,80.0
+117252,Instrumental,107.0
+117287,"Electronic, Chiptune",88.0
+117288,"Electronic, Chiptune",111.0
+117629,Singer-Songwriter,86.0
+117946,Reggae - Dub,104.0
+118000,"Avant-Garde, Experimental",80.0
+118384,"Rock, Punk, Garage",84.0
+118672,Folk,103.0
+118886,"Folk, Singer-Songwriter",114.0
+118972,Noise,117.0
+119086,Experimental,105.0
+119097,Experimental,105.0
+119118,Experimental,109.0
+119578,"Audio Collage, Experimental",108.0
+119579,"Audio Collage, Experimental",90.0
+119582,"Audio Collage, Experimental",100.0
+119592,Experimental Pop,90.0
+120099,Experimental Pop,106.0
+120160,Holiday,104.0
+120171,Holiday,118.0
+120172,Folk,90.0
+120199,Experimental Pop,90.0
+120305,Instrumental,94.0
+120306,Instrumental,66.0
+120307,Instrumental,79.0
+120308,Instrumental,66.0
+120312,Instrumental,60.0
+120314,Instrumental,108.0
+121366,Experimental,82.0
+121656,"Soundtrack, Ambient",107.0
+121659,"Soundtrack, Ambient",88.0
+121665,"Soundtrack, Ambient",113.0
+121813,Punk,107.0
+121987,"Experimental, Electroacoustic",71.0
+122066,"Rock, Indie-Rock, Garage",106.0
+122077,"Rock, Indie-Rock, Garage",106.0
+122079,"Rock, Indie-Rock, Garage",91.0
+122081,"Rock, Indie-Rock, Garage",89.0
+122086,"Rock, Indie-Rock, Garage",80.0
+122087,"Rock, Indie-Rock, Garage",107.0
+122132,"Avant-Garde, Experimental, Unclassifiable",106.0
+122166,"Avant-Garde, Experimental, Unclassifiable",64.0
+122168,"Avant-Garde, Experimental, Unclassifiable",64.0
+122360,Singer-Songwriter,64.0
+122395,"Rock, Garage, Surf",103.0
+122510,Instrumental,75.0
+122645,"Soundtrack, Instrumental",68.0
+122647,"Soundtrack, Instrumental",81.0
+122648,"Soundtrack, Instrumental",98.0
+122649,"Soundtrack, Instrumental",82.0
+122650,"Soundtrack, Instrumental",60.0
+122654,"Soundtrack, Instrumental",84.0
+122671,"New Age, Instrumental",95.0
+122683,"Rock, Post-Rock, Post-Punk",60.0
+122799,Experimental Pop,108.0
+122805,Experimental Pop,105.0
+122808,Experimental Pop,101.0
+123342,"Noise, Experimental, Drone",116.0
+123461,Soundtrack,61.0
+123486,"Soundtrack, Instrumental",103.0
+123501,Chiptune,96.0
+123502,Chiptune,65.0
+123645,Hip-Hop,116.0
+123762,Instrumental,92.0
+123932,"Electronic, Glitch, Dubstep",67.0
+124175,Soundtrack,98.0
+124479,Experimental Pop,91.0
+124877,Soundtrack,113.0
+124992,"Post-Punk, Hardcore, Surf",60.0
+124996,"Post-Punk, Hardcore, Surf",105.0
+125001,"Post-Punk, Hardcore, Surf",105.0
+125003,"Post-Punk, Hardcore, Surf",102.0
+125004,"Post-Punk, Hardcore, Surf",60.0
+125238,"Field Recordings, Experimental, Minimalism",101.0
+125657,"Soundtrack, Instrumental",81.0
+125659,"Soundtrack, Instrumental",79.0
+125815,"Soundtrack, Instrumental",112.0
+125816,"Soundtrack, Instrumental",62.0
+125817,"Soundtrack, Instrumental",63.0
+126047,"Punk, Garage, Hardcore",95.0
+126185,"Soundtrack, Instrumental",84.0
+126226,"Experimental, Drone",104.0
+126294,"Post-Rock, Indie-Rock, Shoegaze",105.0
+126297,"Post-Rock, Indie-Rock, Shoegaze",83.0
+126300,"Post-Rock, Indie-Rock, Shoegaze",98.0
+126409,"Soundtrack, Instrumental",113.0
+126429,Pop,119.0
+126455,Folk,82.0
+126516,"Avant-Garde, Experimental, Unclassifiable",68.0
+126550,"Experimental, Electroacoustic",74.0
+126557,"Experimental, Electroacoustic",103.0
+127062,Folk,115.0
+127212,New Age,82.0
+127263,"Chiptune, Chip Music",79.0
+127279,Pop,94.0
+127343,"Electronic, Chiptune",107.0
+127350,"Electronic, Chiptune",82.0
+127469,"Avant-Garde, Experimental",108.0
+127559,Psych-Rock,116.0
+127620,Experimental Pop,62.0
+127623,Experimental Pop,67.0
+127662,"Soundtrack, Instrumental",103.0
+127720,"Punk, Grindcore",61.0
+127722,"Folk, Singer-Songwriter",84.0
+127870,French,98.0
+127911,Pop,118.0
+127912,Pop,90.0
+127915,Pop,108.0
+128709,"Garage, New Wave",89.0
+128710,"Garage, New Wave",116.0
+128878,"Holiday, Christmas",61.0
+128881,"Holiday, Christmas",70.0
+128885,Instrumental,93.0
+129046,Lo-Fi,109.0
+129056,Experimental Pop,80.0
+129362,Pop,103.0
+129919,Rap,109.0
+130084,"Rock, Garage, Power-Pop",91.0
+130347,Folk,104.0
+130372,Synth Pop,105.0
+130667,"Folk, Singer-Songwriter",92.0
+130920,"Electronic, Chiptune, Chip Music",92.0
+130921,"Electronic, Chiptune, Chip Music",74.0
+130922,"Electronic, Chiptune, Chip Music",101.0
+130923,"Electronic, Chiptune, Chip Music",103.0
+131385,Noise,61.0
+131436,Pop,96.0
+131439,Pop,92.0
+131444,Pop,61.0
+131446,Pop,85.0
+131448,Pop,99.0
+131449,Pop,96.0
+131451,Pop,101.0
+131452,Pop,109.0
+131453,Pop,114.0
+131536,"Punk, Hardcore",96.0
+131554,"Metal, Hardcore, Grindcore",118.0
+131897,Folk,61.0
+131899,Folk,88.0
+131900,Folk,95.0
+131902,Folk,118.0
+131903,Folk,92.0
+131904,Folk,86.0
+131911,"Soundtrack, Ambient, Instrumental",77.0
+131913,"Soundtrack, Ambient, Instrumental",95.0
+131914,"Soundtrack, Ambient, Instrumental",112.0
+131918,"Soundtrack, Ambient, Instrumental",63.0
+131919,"Soundtrack, Ambient, Instrumental",61.0
+131923,"Soundtrack, Ambient, Instrumental",77.0
+131925,"Soundtrack, Ambient, Instrumental",97.0
+131950,"International, Balkan",97.0
+131951,"International, Balkan",98.0
+131980,Ambient,76.0
+132042,Singer-Songwriter,91.0
+132420,"Chiptune, Chip Music",75.0
+132424,"Noise, Experimental, Unclassifiable",70.0
+132589,"Experimental, Improv",80.0
+132781,Experimental Pop,110.0
+132789,Experimental Pop,77.0
+132965,"Hip-Hop, Rap",97.0
+133102,Instrumental,87.0
+133535,"Soundtrack, Ambient, Instrumental",80.0
+133538,"Soundtrack, Ambient, Instrumental",69.0
+133544,"Soundtrack, Ambient, Instrumental",94.0
+133545,"Soundtrack, Ambient, Instrumental",107.0
+133546,"Soundtrack, Ambient, Instrumental",62.0
+133551,"Soundtrack, Ambient, Instrumental",95.0
+133560,"Soundtrack, Ambient, Instrumental",90.0
+133562,"Soundtrack, Ambient, Instrumental",91.0
+133564,"Soundtrack, Ambient, Instrumental",86.0
+133567,"Soundtrack, Ambient, Instrumental",93.0
+133571,"Soundtrack, Ambient, Instrumental",109.0
+133572,"Soundtrack, Ambient, Instrumental",60.0
+133573,"Soundtrack, Ambient, Instrumental",92.0
+133576,"Soundtrack, Ambient, Instrumental",80.0
+133580,"Soundtrack, Ambient, Instrumental",115.0
+133681,Instrumental,100.0
+133781,Singer-Songwriter,115.0
+133835,Indian,70.0
+133838,Indian,100.0
+133942,Instrumental,90.0
+133975,"Soundtrack, Instrumental",88.0
+134447,"Techno, House, Minimal Electronic",80.0
+134824,Hip-Hop,111.0
+134825,Hip-Hop,85.0
+134935,"International, Middle East, Turkish",92.0
+134939,"International, Middle East, Turkish",117.0
+135364,"Rock, Indie-Rock, Progressive",83.0
+135986,"Trip-Hop, Chill-out, Downtempo",117.0
+136091,"Post-Punk, Power-Pop",115.0
+137175,New Age,90.0
+137500,Noise,88.0
+138019,Soundtrack,68.0
+138023,Soundtrack,79.0
+138025,Soundtrack,118.0
+138040,Pop,112.0
+138053,Electro-Punk,82.0
+139777,"Soundtrack, Instrumental",117.0
+139933,"Electronic, Dance, Dubstep",82.0
+139991,"Electronic, House, Drum & Bass",85.0
+139992,"Electronic, House, Drum & Bass",66.0
+139993,"Electronic, House, Drum & Bass",101.0
+140576,Punk,79.0
+141285,"Soundtrack, Ambient",68.0
+141290,"Soundtrack, Ambient",70.0
+141297,"Soundtrack, Ambient",110.0
+141299,"Soundtrack, Ambient",116.0
+141300,"Soundtrack, Ambient",63.0
+141304,"Hip-Hop, Alternative Hip-Hop, Rap",115.0
+141903,Experimental Pop,84.0
+142089,Hip-Hop,97.0
+142511,Noise-Rock,84.0
+142531,Folk,64.0
+142668,"Nerdcore, Alternative Hip-Hop, Hip-Hop Beats",113.0
+142669,"Nerdcore, Alternative Hip-Hop, Hip-Hop Beats",100.0
+142672,"Nerdcore, Alternative Hip-Hop, Hip-Hop Beats",84.0
+143039,"Noise, Experimental, Drone",60.0
+143300,Soundtrack,92.0
+143303,Soundtrack,118.0
+143307,Soundtrack,89.0
+143318,"Rock, Metal, Death-Metal",100.0
+143319,"Rock, Metal, Death-Metal",69.0
+144180,"Alternative Hip-Hop, Rap",86.0
+144472,Singer-Songwriter,103.0
+144477,Singer-Songwriter,84.0
+145067,"Hardcore, Black-Metal, Grindcore",81.0
+145475,Instrumental,106.0
+145476,Instrumental,69.0
+145477,Instrumental,78.0
+145553,"Folk, Singer-Songwriter",105.0
+145777,Instrumental,104.0
+145887,Instrumental,102.0
+146019,Soundtrack,72.0
+146148,Hip-Hop,67.0
+146343,"Noise, Experimental, Improv",112.0
+146478,"Rock, Indie-Rock, Garage",81.0
+146683,Hip-Hop,82.0
+148002,Instrumental,118.0
+148112,Soundtrack,107.0
+148429,Latin America,108.0
+149422,Novelty,87.0
+149488,Metal,92.0
+149778,Experimental,95.0
+150073,Reggae - Dub,81.0
+153452,Experimental Pop,102.0

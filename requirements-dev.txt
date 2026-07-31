@@ -1,0 +1,5 @@
+# Install the runtime dependencies first.
+-r requirements.txt
+
+# Test runner used by tests/test_app.py.
+pytest>=9,<10

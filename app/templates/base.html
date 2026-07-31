@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    {# Shared metadata and the Flask-only stylesheet for every page. #}
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="See a memory, hear its atmosphere.">
+    {# JavaScript sends this per-session token with modifying API requests. #}
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+    <title>{% block title %}Memory Soundscape{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+    {% block head %}{% endblock %}
+  </head>
+  <body>
+    {# The same navigation wraps the gallery, creation, and detail pages. #}
+    <header class="site-header">
+      <div class="shell nav-row">
+        <a class="brand" href="{{ url_for('gallery') }}">Memory Soundscape</a>
+        <nav aria-label="Main navigation">
+          {% if current_user %}
+            {# Account pages and galleries are available only after login. #}
+            <span class="nav-account">{{ current_user.displayName }}</span>
+            <a class="nav-link" href="{{ url_for('gallery') }}">Gallery</a>
+            <a class="button button-small" href="{{ url_for('create_memory_page') }}">Create Memory</a>
+            <form class="nav-form" method="post" action="{{ url_for('logout') }}">
+              <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+              <button class="text-button" type="submit">Log out</button>
+            </form>
+          {% else %}
+            {# Anonymous visitors can only register or authenticate. #}
+            <a class="nav-link" href="{{ url_for('login') }}">Log in</a>
+            <a class="button button-small" href="{{ url_for('register') }}">Create account</a>
+          {% endif %}
+        </nav>
+      </div>
+    </header>
+    {# Child templates replace this block with their page-specific content. #}
+    {% block content %}{% endblock %}
+    {# Interactive pages opt into JavaScript through this final block. #}
+    {% block scripts %}{% endblock %}
+  </body>
+</html>
