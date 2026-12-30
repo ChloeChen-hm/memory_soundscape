@@ -1,8 +1,13 @@
 # Web server, routing, Jinja templates, uploads, and JSON responses.
 Flask>=3.1,<4
+Pillow>=11,<13
 
 # Production WSGI server used by Docker and common hosting platforms.
 gunicorn>=23,<24
 
 # Gemini Interactions API client. Version 2+ uses the current API schema.
 google-genai>=2.0,<3
+
+# Hosted PostgreSQL and private photo storage for Vercel.
+psycopg[binary]>=3.2,<4
+supabase==2.32.0

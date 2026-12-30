@@ -199,6 +199,35 @@ Scaling across multiple application instances would require a shared database
 and private object storage. Hosting systems can check `/healthz` without a user
 session.
 
+## Publish online
+
+See [DEPLOYMENT.md](DEPLOYMENT.md) for Vercel. Hosts with a permanent disk can use the
+Dockerfile and SQLite.
+
+## Music measurements
+
+`scripts/analyze_music.py` measures the real duration, loudness, and beats of the
+local music and stores them in `data/music_analysis.json`. Run it again after
+adding music; the instructions are at the top of the script.
+
+## Sound library
+
+`scripts/import_freesound.py` finds, downloads, levels, and adds openly licensed
+scene sounds. `scripts/curate_catalog.py` hides unsuitable originals and adds mood
+tags and credits. `scripts/describe_music.py` has Gemini listen to the music and
+store what it hears. All explain their use at the top. Back up the database first.
+
+## Mixer
+
+- **Swap** on a suggested layer offers other sounds of the same kind. It searches
+  the local library and does not use Gemini.
+- **👍 and 👎** are stored per account. Liked sounds are suggested more often, and
+  disliked ones are no longer suggested to that person.
+- Music and background become quieter while an accent plays.
+- Textures and accents sit slightly left or right, and all layers share a soft
+  room echo. The settings are at the top of the `Mixer` section in
+  `app/static/mixer.js`.
+
 ## Project layout
 
 <details>

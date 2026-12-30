@@ -26,3 +26,9 @@ public/music/*.mp3
 # SQLite may create temporary sidecar files beside a database.
 database/*-shm
 database/*-wal
+
+# Private keys for the online site, and files made by the Vercel build.
+.env.*
+!.env.example
+.vercel
+public/assets/

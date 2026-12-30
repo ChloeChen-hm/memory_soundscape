@@ -182,3 +182,21 @@ textarea:focus, input:focus { outline: 3px solid #c7d2fe; border-color: #818cf8;
   .mixer-header { align-items: stretch; flex-direction: column; }
   .range-row { grid-template-columns: 1fr; }
 }
+
+/* Credit required by the CC BY license of many sounds. */
+.track-credit { font-size: 0.75rem; opacity: 0.75; overflow-wrap: anywhere; }
+.track-credit a { color: inherit; }
+
+/* Rating and swapping controls on each sound. */
+.track-heading { flex-wrap: wrap; }
+.track-name { min-width: 0; overflow-wrap: anywhere; }
+.track-actions { display: flex; align-items: center; gap: 12px; }
+.rate-button { padding: 4px 6px; border: 1px solid transparent; border-radius: 8px; background: transparent; opacity: .5; cursor: pointer; }
+.rate-button:hover { opacity: 1; }
+.rate-button[aria-pressed="true"] { opacity: 1; border-color: var(--indigo); background: var(--indigo-soft); }
+.swap-panel { display: grid; gap: 10px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; }
+.swap-option { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.swap-option > div:first-child { min-width: 0; overflow-wrap: anywhere; }
+.swap-option b { color: var(--ink); }
+.swap-option p { margin: 3px 0; }
+.swap-actions { display: flex; flex-shrink: 0; align-items: center; gap: 12px; }

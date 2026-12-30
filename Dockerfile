@@ -26,4 +26,4 @@ USER appuser
 EXPOSE 8000
 
 # Hosting services commonly provide PORT. The fallback also works locally.
-CMD ["sh", "-c", "gunicorn --bind 0.0.0.0:${PORT:-8000} wsgi:app"]
+CMD ["sh", "-c", "gunicorn --config gunicorn.conf.py --bind 0.0.0.0:${PORT:-8000} wsgi:app"]

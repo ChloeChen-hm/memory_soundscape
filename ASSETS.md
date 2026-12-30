@@ -17,9 +17,15 @@ python scripts/build_seed_database.py --force
 ## Local MP3 library
 
 The larger files under `public/audio/` and `public/music/` are preserved in the
-local working directory but ignored by Git. No license or ownership information
-was found alongside those files, so this project does not represent that they
-may be redistributed.
+local working directory but ignored by Git. The runtime database stores the
+title, author, license, and source page of each file, and the mixer shows them.
+
+- **Added Freesound effects** (`data/freesound_sounds.json`): CC0 or CC BY only.
+  CC BY needs visible credit. Quiet recordings were made louder, which counts as
+  a change to mention when redistributing.
+- **Original Freesound effects:** some are NonCommercial or Sampling+.
+- **Music from the Free Music Archive:** most is NonCommercial, and some is
+  NoDerivatives, which does not permit sharing it mixed with other sounds.
 
 Before publishing any of those MP3s:
 

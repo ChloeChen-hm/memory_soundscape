@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+.env
+.env.*
+instance
+__pycache__
+.pytest_cache
+tests
+data
+public/uploads
+public/audio/*.mp3
+public/music/*.mp3
+readme_images
