@@ -19,7 +19,7 @@
         <nav aria-label="Main navigation">
           {% if current_user %}
             {# Account pages and galleries are available only after login. #}
-            <span class="nav-account">{{ current_user.displayName }}</span>
+            <a class="nav-account" href="{{ url_for('account') }}" title="Account settings">{{ current_user.displayName }}</a>
             <a class="nav-link" href="{{ url_for('gallery') }}">Gallery</a>
             <a class="button button-small" href="{{ url_for('create_memory_page') }}">Create Memory</a>
             <form class="nav-form" method="post" action="{{ url_for('logout') }}">

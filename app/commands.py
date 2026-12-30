@@ -6,6 +6,7 @@ import click
 from flask import Flask
 from werkzeug.security import generate_password_hash
 
+from .accounts import delete_queued_photos
 from .repository import MemoryRepository
 
 
@@ -39,3 +40,10 @@ def register_commands(app: Flask) -> None:
             raise click.ClickException("No account was found for that email.")
 
         click.echo(f"Password updated for {email.strip().lower()}.")
+
+    @app.cli.command("delete-queued-photos")
+    def delete_queued():
+        """Retry photographs that could not be deleted with their account."""
+
+        waiting = delete_queued_photos(app, MemoryRepository(app.config["DATABASE"]))
+        click.echo(f"{waiting} photographs are still waiting." if waiting else "Done.")

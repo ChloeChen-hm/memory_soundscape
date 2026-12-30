@@ -28,6 +28,7 @@ from flask import (
 from werkzeug.exceptions import RequestEntityTooLarge, SecurityError
 from werkzeug.security import check_password_hash, generate_password_hash
 
+from .accounts import password_error, register_accounts
 from .config import ACCEPTED_IMAGE_TYPES
 from .gemini_service import GeminiServiceError, analyze_memory
 from .repository import MemoryRepository
@@ -39,6 +40,12 @@ from .validation import clean_image, validate_saved_mix
 # This intentionally modest pattern catches common typing mistakes without
 # pretending to fully validate every legal email address format.
 EMAIL_PATTERN = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+
+
+LOGIN_NOTICES = {
+    "password-changed": "Your password was changed. Log in with the new one.",
+    "account-deleted": "Your account was deleted.",
+}
 
 
 def _json_field(name: str, fallback):
@@ -126,10 +133,18 @@ def register_routes(app: Flask) -> None:
 
         user_id = session.get("user_id")
         g.user = repository.get_user(user_id) if user_id else None
+        # A password change ends the sessions that began before it.
+        if g.user and session.get("session_version", 0) != g.user["sessionVersion"]:
+            g.user = None
 
         # Clear stale cookies after an account disappears from the database.
         if user_id and g.user is None:
             session.clear()
+
+    register_accounts(
+        app, repository, require_csrf=_require_csrf,
+        login_required=login_required, client_address=_client_address,
+    )
 
     @app.context_processor
     def inject_account_context():
@@ -192,12 +207,8 @@ def register_routes(app: Flask) -> None:
                 values["email"]
             ):
                 error = "Enter a valid email address."
-            elif len(password) < 8:
-                error = "Your password must contain at least 8 characters."
-            elif len(password) > 128:
-                error = "Your password must contain no more than 128 characters."
-            elif password != confirmation:
-                error = "The two passwords do not match."
+            elif password_error(password, confirmation):
+                error = password_error(password, confirmation)
             elif repository.get_user_by_email(values["email"]):
                 error = "An account already exists for that email address."
             else:
@@ -216,6 +227,7 @@ def register_routes(app: Flask) -> None:
                 else:
                     session.clear()
                     session["user_id"] = user["id"]
+                    session["session_version"] = user["sessionVersion"]
                     session.permanent = True
                     _csrf_token()
                     return redirect(url_for("gallery"))
@@ -259,11 +271,13 @@ def register_routes(app: Flask) -> None:
                 # any anonymous-session data.
                 session.clear()
                 session["user_id"] = user["id"]
+                session["session_version"] = user["sessionVersion"]
                 session.permanent = True
                 _csrf_token()
                 return redirect(url_for("gallery"))
 
-        return render_template("login.html", error=error, email=email)
+        notice = LOGIN_NOTICES.get(request.args.get("notice", ""))
+        return render_template("login.html", error=error, email=email, notice=notice)
 
     @app.post("/logout")
     @login_required

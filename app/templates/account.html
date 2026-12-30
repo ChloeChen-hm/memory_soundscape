@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Account · Memory Soundscape{% endblock %}
+{% block content %}
+<main class="auth-shell">
+  <section class="panel auth-panel">
+    <h1>Your account</h1>
+    <p>{{ current_user.displayName }}<br><span class="muted">{{ current_user.email }}</span></p>
+    {% if password_reset_available %}
+      <p><a href="{{ url_for('forgot_password') }}">Reset your password</a></p>
+    {% endif %}
+  </section>
+
+  <section class="panel auth-panel account-delete">
+    <h2>Delete your account</h2>
+    <p>This permanently deletes your account, memories, photographs, and sound ratings. It cannot be undone.</p>
+    {% if error %}<p class="message" role="alert">{{ error }}</p>{% endif %}
+    <form method="post" action="{{ url_for('delete_account') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <div class="field">
+        <label for="delete-password">Your password</label>
+        <input id="delete-password" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <div class="field">
+        <label for="confirmation">Type DELETE to confirm</label>
+        <input id="confirmation" name="confirmation" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+      </div>
+      <button class="button button-danger button-block auth-submit" type="submit">Delete my account permanently</button>
+    </form>
+  </section>
+</main>
+{% endblock %}

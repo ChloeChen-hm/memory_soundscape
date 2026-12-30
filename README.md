@@ -129,6 +129,7 @@ directly:
 
 ## What is included
 
+- Password reset by email and permanent account deletion
 - Account registration, login, logout, password hashing, signed sessions, and
   CSRF protection
 - Separate galleries and media access for each account
@@ -150,6 +151,7 @@ directly:
 | `SESSION_COOKIE_SECURE` | Sends session cookies only over HTTPS | `false` |
 | `DATABASE_PATH` | Selects the private SQLite database | `instance/memory_soundscape.db` |
 | `UPLOAD_FOLDER` | Selects private photograph storage | `instance/uploads` |
+| `SMTP_HOST`, `MAIL_FROM`, `PUBLIC_BASE_URL` | Switch on password reset emails (see DEPLOYMENT.md) | Off |
 
 For a public HTTPS deployment, provide a long random `SECRET_KEY` through the
 host's secret settings and set `SESSION_COOKIE_SECURE=true`.

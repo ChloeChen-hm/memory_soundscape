@@ -117,6 +117,14 @@ class Config:
     SUPABASE_SERVICE_ROLE_KEY = ""
     SUPABASE_STORAGE_BUCKET = "memory-photos"
 
+    # Outgoing email for password resets. Without it, resets are switched off.
+    PUBLIC_BASE_URL = ""
+    SMTP_HOST = ""
+    SMTP_PORT = 587
+    SMTP_USERNAME = ""
+    SMTP_PASSWORD = ""
+    MAIL_FROM = ""
+
     # Multipart overhead needs a little space beyond the image itself.
     MAX_CONTENT_LENGTH = MAX_IMAGE_SIZE + 256 * 1024
 
@@ -137,9 +145,13 @@ class Config:
 def apply_environment_config(app) -> None:
     """Apply deployment-specific paths and HTTPS cookie behavior."""
 
-    for name in ("SUPABASE_URL", "SUPABASE_SERVICE_ROLE_KEY", "SUPABASE_STORAGE_BUCKET"):
+    for name in (
+        "SUPABASE_URL", "SUPABASE_SERVICE_ROLE_KEY", "SUPABASE_STORAGE_BUCKET",
+        "PUBLIC_BASE_URL", "SMTP_HOST", "SMTP_USERNAME", "SMTP_PASSWORD", "MAIL_FROM",
+    ):
         if os.environ.get(name):
-            app.config[name] = os.environ[name]
+            app.config[name] = os.environ[name].strip()
+    app.config["SMTP_PORT"] = int(os.environ.get("SMTP_PORT") or Config.SMTP_PORT)
     if os.environ.get("TRUSTED_HOSTS"):
         app.config["TRUSTED_HOSTS"] = [
             host.strip() for host in os.environ["TRUSTED_HOSTS"].split(",")

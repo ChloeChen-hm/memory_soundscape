@@ -55,6 +55,24 @@ class MemoryRepository:
                 connection.execute(
                     "ALTER TABLE users ADD COLUMN password_hash TEXT"
                 )
+            # Raising this number ends every session that began before it.
+            if "session_version" not in columns:
+                connection.execute(
+                    "ALTER TABLE users ADD COLUMN session_version INTEGER NOT NULL DEFAULT 0"
+                )
+            connection.execute(
+                """
+                CREATE TABLE IF NOT EXISTS account_tokens (
+                  digest TEXT PRIMARY KEY,
+                  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                  purpose TEXT NOT NULL,
+                  expires REAL NOT NULL
+                )
+                """
+            )
+            connection.execute(
+                "CREATE TABLE IF NOT EXISTS pending_file_deletions (filename TEXT PRIMARY KEY)"
+            )
             # Credits, silence before the sound, and whether search may use it.
             # Hidden sounds stay in the table because saved memories need them.
             sound_columns = {
@@ -176,6 +194,7 @@ class MemoryRepository:
             "email": row["email"],
             "passwordHash": row["password_hash"],
             "createdAt": row["created_at"],
+            "sessionVersion": int(row["session_version"]),
         }
 
     def get_user(self, user_id: int) -> dict | None:
@@ -184,7 +203,7 @@ class MemoryRepository:
         with self.connect() as connection:
             row = connection.execute(
                 """
-                SELECT id, display_name, email, password_hash, created_at
+                SELECT id, display_name, email, password_hash, created_at, session_version
                 FROM users
                 WHERE id = ?
                 """,
@@ -198,7 +217,7 @@ class MemoryRepository:
         with self.connect() as connection:
             row = connection.execute(
                 """
-                SELECT id, display_name, email, password_hash, created_at
+                SELECT id, display_name, email, password_hash, created_at, session_version
                 FROM users
                 WHERE lower(email) = ?
                 """,
@@ -238,13 +257,100 @@ class MemoryRepository:
             cursor = connection.execute(
                 """
                 UPDATE users
-                SET password_hash = ?
+                SET password_hash = ?, session_version = session_version + 1
                 WHERE lower(email) = ?
                 """,
                 (password_hash, email.strip().lower()),
             )
             connection.commit()
             return cursor.rowcount == 1
+
+    def save_reset_token(self, user_id: int, digest: str, expires: float) -> None:
+        """Store a password reset token. It replaces the person's earlier ones."""
+
+        with self.connect() as connection:
+            connection.execute(
+                "DELETE FROM account_tokens WHERE purpose = 'reset' AND (user_id = ? OR expires < ?)",
+                (user_id, time.time()),
+            )
+            connection.execute(
+                "INSERT INTO account_tokens (digest, user_id, purpose, expires) "
+                "VALUES (?, ?, 'reset', ?)",
+                (digest, user_id, expires),
+            )
+
+    def reset_token_user(self, digest: str) -> int | None:
+        """Return whose password a valid token may reset."""
+
+        with self.connect() as connection:
+            row = connection.execute(
+                "SELECT user_id FROM account_tokens "
+                "WHERE digest = ? AND purpose = 'reset' AND expires > ?",
+                (digest, time.time()),
+            ).fetchone()
+        return int(row["user_id"]) if row else None
+
+    def use_reset_token(self, digest: str, password_hash: str) -> bool:
+        """Change the password and end all sessions, once for each token."""
+
+        with self.connect() as connection:
+            # Deleting first means that two simultaneous uses cannot both succeed.
+            row = connection.execute(
+                "DELETE FROM account_tokens "
+                "WHERE digest = ? AND purpose = 'reset' AND expires > ? RETURNING user_id",
+                (digest, time.time()),
+            ).fetchone()
+            if row is None:
+                return False
+            connection.execute(
+                "UPDATE users SET password_hash = ?, session_version = session_version + 1 "
+                "WHERE id = ?",
+                (password_hash, row["user_id"]),
+            )
+        return True
+
+    def delete_user(self, user_id: int) -> None:
+        """Delete an account with its memories, and queue its photographs."""
+
+        with self.connect() as connection:
+            photos = connection.execute(
+                "SELECT image_path FROM posts WHERE user_id = ? AND image_path LIKE ?",
+                (user_id, "/uploads/%"),
+            ).fetchall()
+            for photo in photos:
+                connection.execute(
+                    "INSERT INTO pending_file_deletions (filename) VALUES (?) "
+                    "ON CONFLICT DO NOTHING",
+                    (photo["image_path"].rsplit("/", 1)[-1],),
+                )
+            if self.database_url:
+                # Records of the first online version, from before the person signed in.
+                for table in ("events", "consent_records"):
+                    connection.execute(
+                        f"DELETE FROM {table} WHERE visitor_id IN "
+                        "(SELECT id FROM visitors WHERE user_id = ?)",
+                        (user_id,),
+                    )
+            connection.execute("DELETE FROM posts WHERE user_id = ?", (user_id,))
+            # Ratings, tokens, and older activity records go with the account.
+            connection.execute("DELETE FROM users WHERE id = ?", (user_id,))
+
+    def queued_photos(self) -> list[str]:
+        """Return photographs that still have to be deleted from storage."""
+
+        with self.connect() as connection:
+            return [
+                row["filename"]
+                for row in connection.execute(
+                    "SELECT filename FROM pending_file_deletions"
+                ).fetchall()
+            ]
+
+    def forget_queued_photo(self, filename: str) -> None:
+        with self.connect() as connection:
+            connection.execute(
+                "DELETE FROM pending_file_deletions WHERE filename = ?", (filename,)
+            )
 
     @staticmethod
     def format_date(value: str | None, include_time: bool = False) -> str:

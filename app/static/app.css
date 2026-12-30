@@ -200,3 +200,9 @@ textarea:focus, input:focus { outline: 3px solid #c7d2fe; border-color: #818cf8;
 .swap-option b { color: var(--ink); }
 .swap-option p { margin: 3px 0; }
 .swap-actions { display: flex; flex-shrink: 0; align-items: center; gap: 12px; }
+
+/* Account settings. */
+a.nav-account:hover { color: var(--ink); text-decoration: underline; }
+.account-delete { margin-top: 24px; }
+.button-danger { background: #b91c1c; border-color: #b91c1c; color: white; }
+.button-danger:hover { background: #991b1b; border-color: #991b1b; }

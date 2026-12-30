@@ -18,6 +18,17 @@ random; changing it signs everyone out), and `GEMINI_API_KEY`. Optional:
 `GEMINI_MODEL`, `SUPABASE_STORAGE_BUCKET` (default `memory-photos`, must be
 private), `TRUSTED_HOSTS`, `ANALYZE_HOURLY_LIMIT`, `ANALYZE_DAILY_SITE_LIMIT`.
 
+### Password reset emails
+
+Resets stay switched off, and the link stays hidden, until `SMTP_HOST`,
+`MAIL_FROM` and `PUBLIC_BASE_URL` (such as `https://memory-soundscape.vercel.app`)
+are set. Most providers also need `SMTP_USERNAME` and `SMTP_PASSWORD`.
+`SMTP_PORT` defaults to 587 and must support STARTTLS. With Gmail, use
+`smtp.gmail.com` and an app password.
+
+If a photograph could not be deleted with its account, the next account deletion
+retries it. `flask --app run delete-queued-photos` retries it at once.
+
 ## 3. Prepare the online data
 
 ```bash
