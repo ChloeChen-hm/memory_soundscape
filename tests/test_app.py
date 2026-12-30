@@ -6,6 +6,7 @@ import sqlite3
 from pathlib import Path
 
 import pytest
+from PIL import Image
 
 from app import create_app
 
@@ -44,6 +45,15 @@ def client(database: Path, tmp_path: Path):
         }
     )
     return app.test_client()
+
+
+def photo(kind: str = "JPEG", **options) -> io.BytesIO:
+    """Return a tiny real photograph."""
+
+    data = io.BytesIO()
+    Image.new("RGB", (8, 6), "teal").save(data, format=kind, **options)
+    data.seek(0)
+    return data
 
 
 def set_session(client, *, user_id: int | None = None) -> str:
@@ -219,7 +229,7 @@ def test_new_accounts_cannot_see_each_others_memories(client, database):
                 ]
             ),
             "image": (
-                io.BytesIO(b"\x89PNG\r\n\x1a\nprivate-test-image"),
+                photo("PNG"),
                 "private.png",
                 "image/png",
             ),
@@ -299,7 +309,7 @@ def test_save_rejects_missing_title(client):
         data={
             "csrf_token": token,
             "description": "A memory",
-            "image": (io.BytesIO(b"image"), "memory.jpg", "image/jpeg"),
+            "image": (photo(), "memory.jpg", "image/jpeg"),
         },
     )
     assert response.status_code == 400
@@ -354,3 +364,141 @@ def test_missing_runtime_database_is_bootstrapped_from_public_seed(tmp_path):
             connection.execute("SELECT COUNT(*) FROM sound_library").fetchone()[0]
             == 4
         )
+
+
+def test_repeated_failed_logins_are_blocked(client):
+    """Password guessing stops, even when a later guess would be right."""
+
+    register_account(client, display_name="Limit User", email="limit@example.com")
+    client.application.config["LOGIN_FAILURE_LIMIT"] = 3
+
+    def attempt(password):
+        token = set_session(client)
+        return client.post("/login", data={
+            "csrf_token": token, "email": "limit@example.com", "password": password,
+        }).status_code
+
+    assert [attempt("wrong password") for _ in range(3)] == [200, 200, 200]
+    assert attempt("correct horse battery staple") == 429
+
+
+def test_paid_analysis_is_limited_per_account(client, monkeypatch):
+    """Requests over the hourly limit never reach Gemini."""
+
+    calls = []
+    monkeypatch.setattr(
+        "app.routes.analyze_memory", lambda **kwargs: calls.append(1) or {"title": "ok"}
+    )
+    client.application.config["ANALYZE_HOURLY_LIMIT"] = 2
+    register_account(client, display_name="Quota User", email="quota@example.com")
+    token = current_csrf(client)
+
+    def analyze():
+        return client.post("/api/analyze", data={
+            "csrf_token": token,
+            "description": "A long walk beside the sea",
+            "image": (photo(), "memory.jpg", "image/jpeg"),
+        }).status_code
+
+    assert [analyze() for _ in range(3)] == [200, 200, 429]
+    assert len(calls) == 2
+
+
+def test_hidden_sounds_leave_search_but_stay_in_saved_memories(client, database):
+    """Hiding a sound must not break a memory that already uses it."""
+
+    from app.repository import MemoryRepository
+
+    register_account(client, display_name="Sound User", email="sound@example.com")
+    repository = MemoryRepository(database)
+    user = repository.get_user_by_email("sound@example.com")
+    memory_id = repository.save_memory(
+        user_id=user["id"], title="Rain", description="Rain", image_path=None,
+        analysis={}, tracks=[{"id": "demo-rain", "role": "bed"}],
+    )
+    with sqlite3.connect(database) as connection:
+        connection.execute(
+            "UPDATE sound_library SET active = 0, title = 'Rain', author = 'Ana', "
+            "license = 'CC BY 4.0' WHERE id = 'demo-rain'"
+        )
+    assert "demo-rain" not in {item["id"] for item in repository.get_sound_catalog()}
+    track = repository.get_memory(memory_id, user["id"])["tracks"][0]
+    assert (track["id"], track["author"], track["license"]) == ("demo-rain", "Ana", "CC BY 4.0")
+
+
+def test_swap_offers_same_role_sounds_and_ratings_are_personal(client, database):
+    """Disliked sounds disappear for one person only, and swaps keep the role."""
+
+    from app.repository import MemoryRepository
+
+    register_account(client, display_name="Swap User", email="swap@example.com")
+    headers = {"X-CSRF-Token": current_csrf(client)}
+    body = {
+        "track": {"id": "demo-rain", "role": "bed", "startTime": 2, "volume": 0.3},
+        "searchTags": ["ocean"], "mixDuration": 30, "energy": 0.3,
+    }
+
+    def swap():
+        return client.post("/api/alternatives", json=body, headers=headers).get_json()["tracks"]
+
+    offered = swap()
+    assert [track["id"] for track in offered] == ["demo-waves"]
+    assert (offered[0]["role"], offered[0]["startTime"]) == ("bed", 2)
+    assert offered[0]["loop"] and offered[0]["playDuration"] == 28
+
+    rate = lambda **data: client.post("/api/ratings", json=data, headers=headers).status_code
+    assert rate(id="demo-waves", rating=-1) == 200
+    assert swap() == []
+    assert rate(id="missing", rating=1) == 404
+    assert rate(id="demo-waves", rating=5) == 400
+    assert client.post("/api/ratings", json={"id": "demo-waves", "rating": 1}).status_code == 400
+    repository = MemoryRepository(database)
+    assert "demo-waves" in {item["id"] for item in repository.get_sound_catalog()}
+    assert rate(id="demo-waves", rating=0) == 200
+    assert len(swap()) == 1
+
+
+def test_saved_photographs_lose_their_hidden_details(client):
+    """Location data must not reach storage, and fake images are refused."""
+
+    register_account(client, display_name="Photo User", email="photo@example.com")
+
+    def save(image, **track):
+        return client.post("/api/memories", data={
+            "csrf_token": current_csrf(client), "title": "Rain", "description": "Rain",
+            "analysis": json.dumps({"mixDuration": 20}),
+            "tracks": json.dumps([{"id": "demo-rain", "role": "bed", "playDuration": 5} | track]),
+            "image": (image, "photo.jpg", "image/jpeg"),
+        })
+
+    details = Image.Exif()
+    details[0x010E] = "secret place"
+    saved = save(photo(exif=details))
+    assert saved.status_code == 201
+    stored = client.get(saved.get_json()["imagePath"])
+    assert stored.mimetype == "image/jpeg" and b"secret place" not in stored.data
+    assert save(io.BytesIO(b"not an image")).status_code == 400
+    assert save(photo(), id="unknown").status_code == 400
+    assert save(photo(), volume=9).status_code == 400
+
+
+def test_vercel_refuses_to_start_with_storage_that_would_vanish(monkeypatch, tmp_path):
+    monkeypatch.setenv("VERCEL", "1")
+    with pytest.raises(RuntimeError, match="DATABASE_URL"):
+        create_app({"SECRET_KEY": "test", "DATABASE": tmp_path / "local.db"})
+
+
+def test_only_known_addresses_are_served(monkeypatch, tmp_path):
+    """A test version answers at its own address besides the public one."""
+
+    monkeypatch.setenv("TRUSTED_HOSTS", "site.example, www.site.example")
+    monkeypatch.setenv("VERCEL_URL", "site-abc123.vercel.app")
+    app = create_app({
+        "SECRET_KEY": "test", "DATABASE": tmp_path / "local.db",
+        "UPLOAD_FOLDER": tmp_path / "uploads",
+    })
+    status = {
+        host: app.test_client().get("/healthz", base_url=f"https://{host}").status_code
+        for host in ("site.example", "site-abc123.vercel.app", "other.example")
+    }
+    assert status == {"site.example": 200, "site-abc123.vercel.app": 200, "other.example": 400}

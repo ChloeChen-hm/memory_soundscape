@@ -1,0 +1,3 @@
+# Only needed to run the audio scripts in scripts/; the web app does not use these.
+numpy>=1.26
+soundfile>=0.13,<1

@@ -3,8 +3,15 @@
 from __future__ import annotations
 
 import sqlite3
+import time
 from datetime import datetime, timezone
 from pathlib import Path
+
+
+def is_postgres(database) -> bool:
+    """Return whether a database setting is a PostgreSQL address."""
+
+    return str(database).startswith(("postgresql://", "postgres://"))
 
 
 class MemoryRepository:
@@ -12,11 +19,16 @@ class MemoryRepository:
 
     def __init__(self, database_path: Path):
         # Store an explicit path so tests can substitute a temporary database.
-        self.database_path = Path(database_path)
+        self.database_url = str(database_path) if is_postgres(database_path) else None
+        self.database_path = None if self.database_url else Path(database_path)
 
     def connect(self) -> sqlite3.Connection:
         """Open a connection configured for named columns and foreign keys."""
 
+        if self.database_url:
+            from .database import PostgresConnection
+
+            return PostgresConnection(self.database_url)
         connection = sqlite3.connect(self.database_path)
         connection.row_factory = sqlite3.Row
         connection.execute("PRAGMA foreign_keys = ON")
@@ -24,7 +36,15 @@ class MemoryRepository:
 
     def initialize_schema(self) -> None:
         """Add account fields to older databases without deleting any data.
+
+        The original prototype already had a ``users`` table, but it did not
+        store password hashes. SQLite supports adding the nullable column in
+        place, so existing users and their memories remain untouched.
+        PostgreSQL uses the files in database/migrations instead.
         """
+
+        if self.database_url:
+            return
 
         with self.connect() as connection:
             columns = {
@@ -35,7 +55,114 @@ class MemoryRepository:
                 connection.execute(
                     "ALTER TABLE users ADD COLUMN password_hash TEXT"
                 )
+            # Credits, silence before the sound, and whether search may use it.
+            # Hidden sounds stay in the table because saved memories need them.
+            sound_columns = {
+                row["name"]
+                for row in connection.execute("PRAGMA table_info(sound_library)")
+            }
+            for name, definition in (
+                ("title", "TEXT"),
+                ("author", "TEXT"),
+                ("license", "TEXT"),
+                ("license_url", "TEXT"),
+                ("source_url", "TEXT"),
+                ("lead_in", "REAL NOT NULL DEFAULT 0"),
+                ("active", "INTEGER NOT NULL DEFAULT 1"),
+                # What Gemini heard; see scripts/describe_music.py.
+                ("description", "TEXT"),
+                ("energy", "REAL"),
+            ):
+                if name not in sound_columns:
+                    connection.execute(
+                        f"ALTER TABLE sound_library ADD COLUMN {name} {definition}"
+                    )
+            # One opinion per person and sound: 1 for liked, -1 for disliked.
+            connection.execute(
+                """
+                CREATE TABLE IF NOT EXISTS sound_ratings (
+                  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                  sound_id TEXT NOT NULL REFERENCES sound_library(id) ON DELETE CASCADE,
+                  rating INTEGER NOT NULL CHECK (rating IN (-1, 1)),
+                  PRIMARY KEY (user_id, sound_id)
+                )
+                """
+            )
+            # Stored in SQLite so the limits hold across server processes.
+            connection.execute(
+                """
+                CREATE TABLE IF NOT EXISTS rate_events (
+                  bucket TEXT NOT NULL,
+                  created_at REAL NOT NULL
+                )
+                """
+            )
+            connection.execute(
+                "CREATE INDEX IF NOT EXISTS idx_rate_events "
+                "ON rate_events(bucket, created_at)"
+            )
             connection.commit()
+
+    def count_recent_events(self, bucket: str, window_seconds: int) -> int:
+        """Count the events recorded for a bucket inside the time window."""
+
+        with self.connect() as connection:
+            return connection.execute(
+                "SELECT COUNT(*) FROM rate_events WHERE bucket = ? AND created_at > ?",
+                (bucket, time.time() - window_seconds),
+            ).fetchone()[0]
+
+    def record_event(self, bucket: str) -> None:
+        """Record one event and discard those older than a day."""
+
+        now = time.time()
+        with self.connect() as connection:
+            connection.execute(
+                "DELETE FROM rate_events WHERE created_at < ?", (now - 86400,)
+            )
+            connection.execute(
+                "INSERT INTO rate_events (bucket, created_at) VALUES (?, ?)",
+                (bucket, now),
+            )
+
+    def clear_events(self, bucket: str) -> None:
+        """Forget a bucket's events, for example after a successful login."""
+
+        with self.connect() as connection:
+            connection.execute("DELETE FROM rate_events WHERE bucket = ?", (bucket,))
+
+    def rate_sound(self, user_id: int, sound_id: str, rating: int) -> bool:
+        """Save an opinion, or remove it with 0. False means an unknown sound."""
+
+        with self.connect() as connection:
+            if not connection.execute(
+                "SELECT 1 FROM sound_library WHERE id = ?", (sound_id,)
+            ).fetchone():
+                return False
+            if rating:
+                connection.execute(
+                    "INSERT INTO sound_ratings (user_id, sound_id, rating) "
+                    "VALUES (?, ?, ?) "
+                    "ON CONFLICT (user_id, sound_id) DO UPDATE SET rating = excluded.rating",
+                    (user_id, sound_id, rating),
+                )
+            else:
+                connection.execute(
+                    "DELETE FROM sound_ratings WHERE user_id = ? AND sound_id = ?",
+                    (user_id, sound_id),
+                )
+        return True
+
+    def get_ratings(self, user_id: int) -> dict[str, int]:
+        """Return one person's opinions by sound ID."""
+
+        with self.connect() as connection:
+            return dict(
+                connection.execute(
+                    "SELECT sound_id, rating FROM sound_ratings WHERE user_id = ?",
+                    (user_id,),
+                ).fetchall()
+            )
 
     @staticmethod
     def _user_from_row(row: sqlite3.Row | None) -> dict | None:
@@ -94,11 +221,12 @@ class MemoryRepository:
                 """
                 INSERT INTO users (display_name, email, password_hash)
                 VALUES (?, ?, ?)
+                RETURNING id
                 """,
                 (display_name.strip(), normalized_email, password_hash),
             )
+            user_id = int(cursor.fetchone()["id"])
             connection.commit()
-            user_id = int(cursor.lastrowid)
 
         # Reading through the normal mapper keeps one user shape everywhere.
         return self.get_user(user_id)
@@ -156,6 +284,10 @@ class MemoryRepository:
             "beatOffset": self._number(row["beat_offset"], 0),
             "loudnessLufs": self._number(row["loudness_lufs"]),
             "category": row["category"] or "other",
+            "title": row["sound_title"],
+            "author": row["author"],
+            "license": row["license"],
+            "sourceUrl": row["source_url"],
             "loopable": bool(row["library_loopable"]),
             "role": row["role"] or "texture",
             "startTime": self._number(row["start_time"], 0),
@@ -184,7 +316,11 @@ class MemoryRepository:
               sound_library.beat_offset,
               sound_library.loudness_lufs,
               sound_library.category,
-              sound_library.loopable AS library_loopable
+              sound_library.loopable AS library_loopable,
+              sound_library.title AS sound_title,
+              sound_library.author,
+              sound_library.license,
+              sound_library.source_url
             FROM post_tracks
             JOIN sound_library ON sound_library.id = post_tracks.sound_id
             WHERE post_tracks.post_id = ?
@@ -253,9 +389,11 @@ class MemoryRepository:
             ).fetchone()
             if row is None:
                 return None
-            return self._memory_from_row(
-                row, self._tracks_for_memory(connection, memory_id)
-            )
+            tracks = self._tracks_for_memory(connection, memory_id)
+        ratings = self.get_ratings(user_id)
+        for track in tracks:
+            track["rating"] = ratings.get(track["id"], 0)
+        return self._memory_from_row(row, tracks)
 
     def user_owns_media(self, user_id: int, asset_path: str) -> bool:
         """Check whether an uploaded photograph belongs to the current user."""
@@ -272,18 +410,26 @@ class MemoryRepository:
             ).fetchone()
             return row is not None
 
-    def get_sound_catalog(self) -> list[dict]:
-        """Load and normalize the full sound library for candidate search."""
+    def get_sound_catalog(self, user_id: int | None = None) -> list[dict]:
+        """Load the sounds that search may use.
+
+        With a user ID, sounds that person dislikes are left out and the ones
+        they like are marked.
+        """
+
+        ratings = self.get_ratings(user_id) if user_id is not None else {}
 
         with self.connect() as connection:
             rows = connection.execute(
-                "SELECT * FROM sound_library ORDER BY id"
+                "SELECT * FROM sound_library WHERE active = 1 ORDER BY id"
             ).fetchall()
 
         catalog = []
         import json
 
         for row in rows:
+            if ratings.get(str(row["id"])) == -1:
+                continue
             # Catalogue arrays are stored as JSON text in SQLite.
             try:
                 tags = json.loads(row["tags_json"] or "[]")
@@ -316,6 +462,14 @@ class MemoryRepository:
                     "hasBeatData": has_beats,
                     "hasLoudnessData": has_loudness,
                     "file": row["file_path"],
+                    "title": row["title"],
+                    "author": row["author"],
+                    "license": row["license"],
+                    "sourceUrl": row["source_url"],
+                    "leadIn": float(row["lead_in"] or 0),
+                    "description": row["description"],
+                    "energy": row["energy"],
+                    "rating": ratings.get(str(row["id"]), 0),
                 }
             )
         return catalog
@@ -341,6 +495,7 @@ class MemoryRepository:
                   energy, mix_duration, reference_track_id, reference_bpm,
                   reference_beat_origin, mix_notes
                 ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                RETURNING id
                 """,
                 (
                     user_id,
@@ -357,7 +512,7 @@ class MemoryRepository:
                     analysis.get("mixNotes"),
                 ),
             )
-            memory_id = int(cursor.lastrowid)
+            memory_id = int(cursor.fetchone()["id"])
 
             for index, track in enumerate(tracks):
                 # Persist the user's current mixer settings, not merely the

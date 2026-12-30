@@ -5,6 +5,7 @@ from __future__ import annotations
 import hmac
 import json
 import mimetypes
+import os
 import re
 import secrets
 import sqlite3
@@ -24,15 +25,19 @@ from flask import (
     session,
     url_for,
 )
-from werkzeug.exceptions import RequestEntityTooLarge
+from werkzeug.exceptions import RequestEntityTooLarge, SecurityError
 from werkzeug.security import check_password_hash, generate_password_hash
 
 from .config import ACCEPTED_IMAGE_TYPES
 from .gemini_service import GeminiServiceError, analyze_memory
 from .repository import MemoryRepository
+from .soundscape import VALID_ROLES, clamp, find_alternatives
+from .storage import delete_photo, save_photo, serve_photo
+from .validation import clean_image, validate_saved_mix
 
 
-# Regex pattern catches common typing mistakes
+# This intentionally modest pattern catches common typing mistakes without
+# pretending to fully validate every legal email address format.
 EMAIL_PATTERN = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 
 
@@ -59,7 +64,20 @@ def _validate_image(image, *, required: bool):
     if image.mimetype not in ACCEPTED_IMAGE_TYPES:
         return "Only JPG, PNG, and WebP photographs are supported."
 
+    # This turns the photograph into a JPEG without its location data.
+    try:
+        clean_image(image)
+    except ValueError as error:
+        return str(error)
     return None
+
+
+def _client_address() -> str:
+    """Return the visitor's address, which Vercel passes in its own header."""
+
+    if os.environ.get("VERCEL"):
+        return request.headers.get("X-Vercel-Forwarded-For", "unknown")[:100]
+    return request.remote_addr or "unknown"
 
 
 def _csrf_token() -> str:
@@ -100,7 +118,7 @@ def register_routes(app: Flask) -> None:
 
     # Repository lifetime is application-wide; each method opens a short
     # connection, so concurrent requests never share SQLite connection state.
-    repository = MemoryRepository(Path(app.config["DATABASE"]))
+    repository = MemoryRepository(app.config["DATABASE"])
 
     @app.before_request
     def load_logged_in_user() -> None:
@@ -127,11 +145,11 @@ def register_routes(app: Flask) -> None:
         """Return JSON for API requests and HTML for normal browser pages."""
 
         if request.path.startswith("/api/"):
-            return jsonify(error="The photograph must be smaller than 5 MB."), 413
+            return jsonify(error="The photograph must be smaller than 4 MB."), 413
         return (
             render_template(
                 "error.html",
-                message="The photograph must be smaller than 5 MB.",
+                message="The photograph must be smaller than 4 MB.",
             ),
             413,
         )
@@ -140,6 +158,9 @@ def register_routes(app: Flask) -> None:
     def bad_request(error):
         """Render CSRF and malformed-request failures without a debug page."""
 
+        # Pages need links, which cannot be built for an unknown address.
+        if isinstance(error, SecurityError):
+            return "Unknown site address.", 400
         if request.path.startswith("/api/"):
             return jsonify(error=error.description or "Invalid request."), 400
         return render_template(
@@ -164,7 +185,7 @@ def register_routes(app: Flask) -> None:
             _require_csrf()
             password = request.form.get("password", "")
             confirmation = request.form.get("password_confirmation", "")
-            # Validity of user infomation in POST Form
+
             if not 2 <= len(values["display_name"]) <= 80:
                 error = "Your display name must contain between 2 and 80 characters."
             elif len(values["email"]) > 254 or not EMAIL_PATTERN.fullmatch(
@@ -213,6 +234,15 @@ def register_routes(app: Flask) -> None:
         if request.method == "POST":
             _require_csrf()
             password = request.form.get("password", "")
+            # Including the address stops a stranger elsewhere from locking
+            # the account's owner out.
+            bucket = f"login:{_client_address()}:{email[:254]}"
+            if (
+                repository.count_recent_events(bucket, 15 * 60)
+                >= app.config["LOGIN_FAILURE_LIMIT"]
+            ):
+                error = "Too many failed attempts. Try again in 15 minutes."
+                return render_template("login.html", error=error, email=email), 429
             user = repository.get_user_by_email(email)
 
             # A single generic error avoids revealing whether an email exists.
@@ -222,7 +252,9 @@ def register_routes(app: Flask) -> None:
                 or not check_password_hash(user["passwordHash"], password)
             ):
                 error = "The email or password is incorrect."
+                repository.record_event(bucket)
             else:
+                repository.clear_events(bucket)
                 # Clearing first prevents session-fixation attacks and removes
                 # any anonymous-session data.
                 session.clear()
@@ -293,14 +325,13 @@ def register_routes(app: Flask) -> None:
 
         _require_csrf()
 
-        # Reject invalid input.
+        # Reject invalid input before it reaches the paid Gemini service.
         image = request.files.get("image")
         image_error = _validate_image(image, required=True)
         if image_error:
             return jsonify(error=image_error), 400
 
         description = request.form.get("description", "").strip()
-        # Check description length after trimming whitespace
         if not 10 <= len(description) <= 500:
             return jsonify(
                 error=(
@@ -309,12 +340,31 @@ def register_routes(app: Flask) -> None:
                 )
             ), 400
 
+        user_bucket = f"analyze:{g.user['id']}"
+        if (
+            repository.count_recent_events(user_bucket, 3600)
+            >= app.config["ANALYZE_HOURLY_LIMIT"]
+        ):
+            return jsonify(
+                error="You have reached the hourly limit. Try again later."
+            ), 429
+        if (
+            repository.count_recent_events("analyze:site", 86400)
+            >= app.config["ANALYZE_DAILY_SITE_LIMIT"]
+        ):
+            return jsonify(
+                error="The site has reached its daily limit. Try again tomorrow."
+            ), 429
+        repository.record_event(user_bucket)
+        repository.record_event("analyze:site")
+
         try:
             result = analyze_memory(
                 repository=repository,
                 image_bytes=image.read(),
-                mime_type=image.mimetype,
+                mime_type="image/jpeg",
                 description=description,
+                user_id=g.user["id"],
             )
             return jsonify(result)
         except GeminiServiceError as error:
@@ -329,6 +379,51 @@ def register_routes(app: Flask) -> None:
                     "Check the server console for details."
                 )
             ), 500
+
+    @app.post("/api/alternatives")
+    @login_required
+    def alternatives_api():
+        """Suggest replacements for one layer. This does not use Gemini."""
+
+        _require_csrf()
+        data = request.get_json(silent=True)
+        track = data.get("track") if isinstance(data, dict) else None
+        if not isinstance(track, dict) or track.get("role") not in VALID_ROLES:
+            return jsonify(error="That sound cannot be replaced."), 400
+        tags = data.get("searchTags")
+        exclude = data.get("exclude")
+        sound_id = str(track.get("id"))
+        mix_duration = clamp(data.get("mixDuration"), 1, 60)
+        energy = data.get("energy")
+        catalog = repository.get_sound_catalog(g.user["id"])
+        return jsonify(
+            tracks=find_alternatives(
+                catalog,
+                track={
+                    "role": track["role"],
+                    "startTime": clamp(track.get("startTime"), 0, mix_duration - 0.25),
+                    "volume": clamp(track.get("volume"), 0.02, 0.75),
+                },
+                previous=next((s for s in catalog if s["id"] == sound_id), None),
+                search_tags=[str(tag) for tag in tags[:12]] if isinstance(tags, list) else [],
+                exclude={sound_id, *(map(str, exclude[:50]) if isinstance(exclude, list) else ())},
+                energy=clamp(energy, 0, 1) if isinstance(energy, (int, float)) else None,
+                mix_duration=mix_duration,
+            )
+        )
+
+    @app.post("/api/ratings")
+    @login_required
+    def ratings_api():
+        """Remember whether this person likes a sound."""
+
+        _require_csrf()
+        data = request.get_json(silent=True)
+        if not isinstance(data, dict) or data.get("rating") not in (-1, 0, 1):
+            return jsonify(error="That rating is not valid."), 400
+        if not repository.rate_sound(g.user["id"], str(data.get("id")), int(data["rating"])):
+            return jsonify(error="That sound could not be found."), 404
+        return jsonify(success=True)
 
     @app.post("/api/memories")
     @login_required
@@ -352,18 +447,21 @@ def register_routes(app: Flask) -> None:
 
         if not isinstance(tracks, list) or not tracks:
             return jsonify(error="Select at least one sound before saving."), 400
+        try:
+            analysis, tracks = validate_saved_mix(
+                analysis, tracks, repository.get_sound_catalog()
+            )
+        except ValueError as error:
+            return jsonify(error=str(error)), 400
 
         saved_path = None
         saved_file = None
         try:
             if image and image.filename:
                 # UUID names avoid collisions and prevent path traversal.
-                extension = ACCEPTED_IMAGE_TYPES[image.mimetype]
-                filename = f"{uuid.uuid4()}.{extension}"
-                upload_folder = Path(app.config["UPLOAD_FOLDER"])
-                upload_folder.mkdir(parents=True, exist_ok=True)
-                saved_file = upload_folder / filename
-                image.save(saved_file)
+                filename = f"{uuid.uuid4()}.jpg"
+                save_photo(app, filename, image)
+                saved_file = filename
                 saved_path = f"/uploads/{filename}"
 
             memory_id = repository.save_memory(
@@ -373,7 +471,7 @@ def register_routes(app: Flask) -> None:
                 title=title,
                 description=description or None,
                 image_path=saved_path,
-                analysis=analysis if isinstance(analysis, dict) else {},
+                analysis=analysis,
                 tracks=tracks,
             )
             return jsonify(
@@ -384,8 +482,11 @@ def register_routes(app: Flask) -> None:
         except Exception:
             # Remove the new image if the database transaction does not finish.
             app.logger.exception("Could not save memory")
-            if saved_file and saved_file.exists():
-                saved_file.unlink()
+            if saved_file:
+                try:
+                    delete_photo(app, saved_file)
+                except Exception:
+                    app.logger.exception("Could not remove an unused photograph")
             return jsonify(error="The memory could not be saved."), 500
 
     @app.get("/<path:asset_path>")
@@ -405,18 +506,12 @@ def register_routes(app: Flask) -> None:
             abort(404)
 
         if first_segment == "uploads":
-            # Uploads live outside Git-tracked public assets. Strip the URL
-            # prefix before resolving the file inside the private directory.
-            media_root = Path(app.config["UPLOAD_FOLDER"])
-            relative_path = asset_path.split("/", 1)[1]
-        else:
-            media_root = Path(app.config["PUBLIC_FOLDER"])
-            relative_path = asset_path
+            return serve_photo(app, asset_path.split("/", 1)[1])
 
         guessed_type = mimetypes.guess_type(asset_path)[0]
         return send_from_directory(
-            media_root,
-            relative_path,
+            Path(app.config["PUBLIC_FOLDER"]),
+            asset_path,
             mimetype=guessed_type,
         )
 

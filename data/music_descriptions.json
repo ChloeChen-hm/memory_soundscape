@@ -1,0 +1,7583 @@
+{
+ "music:100535": {
+  "description": "A rhythmic, upbeat electronic track with a steady, driving beat and a catchy, repetitive melody.",
+  "tags": [
+   "electronic",
+   "upbeat",
+   "rhythmic",
+   "dance",
+   "energetic",
+   "modern",
+   "synthesizer",
+   "percussion"
+  ],
+  "energy": 0.8,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:10250": {
+  "description": "A rhythmic, percussive track featuring a steady, driving beat and a playful, lighthearted melody.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "playful",
+   "upbeat",
+   "energetic",
+   "modern",
+   "instrumental"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:10438": {
+  "description": "A slow, meditative track featuring a resonant, bell-like sound that creates a peaceful, reflective atmosphere.",
+  "tags": [
+   "meditative",
+   "peaceful",
+   "reflective",
+   "ambient",
+   "calm",
+   "instrumental",
+   "bell",
+   "serene"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:105662": {
+  "description": "A rhythmic, upbeat track with a steady, driving beat and a catchy, repetitive melody.",
+  "tags": [
+   "electronic",
+   "upbeat",
+   "rhythmic",
+   "dance",
+   "energetic",
+   "modern",
+   "synthesizer",
+   "percussion",
+   "vocal"
+  ],
+  "energy": 0.8,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:106458": {
+  "description": "A rhythmic acoustic guitar melody plays with a gentle, upbeat, and folk-inspired feel.",
+  "tags": [
+   "acoustic guitar",
+   "rhythmic",
+   "folk",
+   "upbeat",
+   "gentle",
+   "instrumental",
+   "melodic",
+   "strumming"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:107046": {
+  "description": "A dreamy, ethereal soundscape features soft, echoing vocals and a gentle, pulsing electronic beat.",
+  "tags": [
+   "ethereal",
+   "dreamy",
+   "vocals",
+   "electronic",
+   "pulsing",
+   "ambient",
+   "soft",
+   "echoing",
+   "relaxing"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:107574": {
+  "description": "A soft, intimate vocal performance is accompanied by a gentle, slow-paced acoustic guitar melody.",
+  "tags": [
+   "vocals",
+   "acoustic guitar",
+   "intimate",
+   "slow",
+   "gentle",
+   "romantic",
+   "melancholic",
+   "serene"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:107583": {
+  "description": "A simple, repetitive vocal melody is accompanied by a steady, rhythmic, and percussive sound.",
+  "tags": [
+   "vocals",
+   "rhythmic",
+   "percussive",
+   "repetitive",
+   "simple",
+   "minimalist",
+   "meditative",
+   "steady"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:107593": {
+  "description": "A haunting, ethereal vocal melody is accompanied by a steady, resonant percussive beat.",
+  "tags": [
+   "vocals",
+   "ethereal",
+   "percussion",
+   "haunting",
+   "atmospheric",
+   "mysterious",
+   "rhythmic"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:107596": {
+  "description": "A simple, repetitive acoustic guitar melody creates a peaceful and contemplative atmosphere.",
+  "tags": [
+   "acoustic guitar",
+   "plucking",
+   "contemplative",
+   "peaceful",
+   "simple",
+   "relaxing",
+   "music"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:108020": {
+  "description": "A soft, delicate piano melody plays with a gentle, flowing rhythm.",
+  "tags": [
+   "piano",
+   "delicate",
+   "flowing",
+   "gentle",
+   "peaceful",
+   "relaxing",
+   "music"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:108023": {
+  "description": "A gentle and melodic piano piece plays with a soft, contemplative, and relaxing atmosphere.",
+  "tags": [
+   "piano",
+   "melody",
+   "gentle",
+   "calm",
+   "relaxing",
+   "instrumental",
+   "contemplative",
+   "peaceful",
+   "music"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:108024": {
+  "description": "A simple, repetitive piano melody creates a calm and slightly melancholic atmosphere.",
+  "tags": [
+   "piano",
+   "melody",
+   "gentle",
+   "calm",
+   "melancholic",
+   "instrumental",
+   "simple",
+   "reflective",
+   "music"
+  ],
+  "energy": 0.15,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:108025": {
+  "description": "A soft, rhythmic piano melody evokes a peaceful and reflective mood.",
+  "tags": [
+   "piano",
+   "rhythmic",
+   "gentle",
+   "calm",
+   "peaceful",
+   "instrumental",
+   "reflective",
+   "soothing",
+   "music"
+  ],
+  "energy": 0.25,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:108027": {
+  "description": "A slow, atmospheric piano melody creates a deep, introspective, and calm soundscape.",
+  "tags": [
+   "piano",
+   "atmospheric",
+   "slow",
+   "calm",
+   "introspective",
+   "instrumental",
+   "deep",
+   "soothing",
+   "music"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:108415": {
+  "description": "A rhythmic, electronic beat with a steady, pulsing tempo creates a modern and energetic atmosphere.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "pulsing",
+   "modern",
+   "beat",
+   "energetic",
+   "studio"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:108456": {
+  "description": "A rhythmic, percussive track with a steady beat and subtle electronic textures.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "electronic",
+   "steady",
+   "beat",
+   "instrumental",
+   "modern"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:108863": {
+  "description": "A traditional folk song featuring melodic female vocals accompanied by gentle, rhythmic percussion.",
+  "tags": [
+   "folk",
+   "vocal",
+   "traditional",
+   "melodic",
+   "percussion",
+   "cultural",
+   "gentle"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:109973": {
+  "description": "A low-frequency, ambient drone creates a deep, immersive, and slightly mysterious soundscape.",
+  "tags": [
+   "ambient",
+   "drone",
+   "low-frequency",
+   "immersive",
+   "mysterious",
+   "atmospheric",
+   "deep"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:110206": {
+  "description": "A gentle, rhythmic melody played on a wooden instrument, possibly a marimba or xylophone, creates a peaceful atmosphere.",
+  "tags": [
+   "marimba",
+   "xylophone",
+   "percussion",
+   "rhythmic",
+   "peaceful",
+   "acoustic",
+   "gentle",
+   "instrumental"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:110208": {
+  "description": "A simple, repetitive melody is played on a metallic instrument, evoking a sense of calm and reflection.",
+  "tags": [
+   "metallic",
+   "percussion",
+   "repetitive",
+   "calm",
+   "reflective",
+   "instrumental",
+   "gentle",
+   "meditative"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:111148": {
+  "description": "A rhythmic, percussive sound with a metallic quality creates a steady, hypnotic beat.",
+  "tags": [
+   "percussion",
+   "metallic",
+   "rhythmic",
+   "hypnotic",
+   "steady",
+   "instrumental",
+   "minimalist",
+   "ambient"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:111149": {
+  "description": "A soft, rhythmic sound, possibly from a small bell or chime, creates a delicate and soothing atmosphere.",
+  "tags": [
+   "bell",
+   "chime",
+   "delicate",
+   "soothing",
+   "rhythmic",
+   "instrumental",
+   "gentle",
+   "peaceful"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:111153": {
+  "description": "A rhythmic, percussive sound with a metallic, bell-like quality plays in a steady, repetitive pattern.",
+  "tags": [
+   "percussion",
+   "metallic",
+   "rhythmic",
+   "bell",
+   "steady",
+   "minimalist",
+   "calm",
+   "meditative"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:111182": {
+  "description": "A woman sings a gentle, melancholic melody accompanied by a soft, acoustic guitar.",
+  "tags": [
+   "vocal",
+   "singing",
+   "acoustic",
+   "guitar",
+   "melancholic",
+   "gentle",
+   "folk",
+   "intimate",
+   "storytelling"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:111819": {
+  "description": "A high-pitched, sustained electronic tone creates a sense of space and atmospheric tension.",
+  "tags": [
+   "electronic",
+   "ambient",
+   "atmospheric",
+   "sustained",
+   "minimalist",
+   "space",
+   "ethereal",
+   "calm"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:111994": {
+  "description": "A low, rumbling, and distorted soundscape creates a dark and somewhat unsettling atmosphere.",
+  "tags": [
+   "rumble",
+   "distorted",
+   "dark",
+   "unsettling",
+   "atmospheric",
+   "low-frequency",
+   "tense",
+   "ominous"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 2
+ },
+ "music:113016": {
+  "description": "A rhythmic, percussive beat with a metallic, resonant quality plays steadily.",
+  "tags": [
+   "percussion",
+   "metallic",
+   "rhythmic",
+   "steady",
+   "industrial",
+   "mechanical",
+   "repetitive",
+   "modern"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:114212": {
+  "description": "A gentle, rhythmic tapping sound on a wooden surface creates a warm, organic atmosphere.",
+  "tags": [
+   "wood",
+   "percussion",
+   "tapping",
+   "organic",
+   "warm",
+   "rhythmic",
+   "acoustic",
+   "calm"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:114223": {
+  "description": "A light, rhythmic percussion sound with a hollow, wooden resonance plays steadily.",
+  "tags": [
+   "percussion",
+   "hollow",
+   "wood",
+   "rhythmic",
+   "steady",
+   "acoustic",
+   "simple",
+   "calm"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:114232": {
+  "description": "A delicate, rhythmic chiming sound with a metallic, bell-like quality creates a peaceful mood.",
+  "tags": [
+   "chimes",
+   "metallic",
+   "bell",
+   "rhythmic",
+   "peaceful",
+   "delicate",
+   "calm",
+   "acoustic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:114879": {
+  "description": "A woman sings a traditional folk song in a language that sounds like Basque.",
+  "tags": [
+   "singing",
+   "folk",
+   "traditional",
+   "acoustic",
+   "voice",
+   "melancholic",
+   "cultural"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:114936": {
+  "description": "A man sings a traditional folk song in a language that sounds like German.",
+  "tags": [
+   "singing",
+   "folk",
+   "traditional",
+   "acoustic",
+   "voice",
+   "melancholic",
+   "cultural"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:115176": {
+  "description": "A repetitive, rhythmic electronic beat plays with a slightly distorted, mechanical sound.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "mechanical",
+   "repetitive",
+   "industrial",
+   "modern"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:115290": {
+  "description": "A simple, rhythmic acoustic guitar melody plays with a steady, percussive beat.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "rhythmic",
+   "percussive",
+   "instrumental",
+   "folk",
+   "melodic"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:114239": {
+  "description": "A gentle, rhythmic chime sound plays, evoking a sense of calm and peaceful reflection.",
+  "tags": [
+   "chime",
+   "percussion",
+   "gentle",
+   "calm",
+   "meditative",
+   "peaceful",
+   "rhythmic",
+   "soothing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:114396": {
+  "description": "A soft, ambient soundscape with subtle, echoing tones creates a relaxing and ethereal atmosphere.",
+  "tags": [
+   "ambient",
+   "ethereal",
+   "relaxing",
+   "echoing",
+   "atmospheric",
+   "soft",
+   "tranquil",
+   "dreamy"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:114408": {
+  "description": "A delicate, tinkling sound, like small bells or chimes, creates a light and airy feeling.",
+  "tags": [
+   "bells",
+   "chimes",
+   "delicate",
+   "light",
+   "airy",
+   "tinkling",
+   "peaceful",
+   "serene"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:114534": {
+  "description": "A rhythmic, metallic sound, like a small percussion instrument, creates a steady and calming beat.",
+  "tags": [
+   "percussion",
+   "metallic",
+   "rhythmic",
+   "steady",
+   "calming",
+   "instrumental",
+   "gentle",
+   "focused"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:115294": {
+  "description": "A gentle, rhythmic acoustic guitar melody plays, evoking a peaceful and contemplative mood.",
+  "tags": [
+   "acoustic guitar",
+   "instrumental",
+   "rhythmic",
+   "peaceful",
+   "contemplative",
+   "melodic",
+   "folk",
+   "warm"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:115470": {
+  "description": "A soothing, ambient soundscape featuring gentle, flowing chimes and soft, ethereal textures.",
+  "tags": [
+   "ambient",
+   "chimes",
+   "ethereal",
+   "soothing",
+   "relaxing",
+   "meditative",
+   "atmospheric",
+   "gentle"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:115471": {
+  "description": "A delicate, minimalist piano melody plays, creating a sense of quiet reflection and calm.",
+  "tags": [
+   "piano",
+   "minimalist",
+   "reflective",
+   "calm",
+   "instrumental",
+   "gentle",
+   "melancholy",
+   "soft"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:115473": {
+  "description": "A rhythmic, percussive soundscape with light, metallic textures that create a steady, hypnotic pulse.",
+  "tags": [
+   "percussive",
+   "metallic",
+   "rhythmic",
+   "hypnotic",
+   "steady",
+   "ambient",
+   "instrumental",
+   "experimental"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:115892": {
+  "description": "A rhythmic, percussive sound with a steady beat, reminiscent of a wooden instrument being played.",
+  "tags": [
+   "percussion",
+   "rhythm",
+   "wooden",
+   "steady",
+   "minimalist",
+   "meditative"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:115932": {
+  "description": "A melancholic song with Spanish vocals and a simple, repetitive guitar accompaniment.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "vocals",
+   "sad",
+   "melancholy",
+   "spanish",
+   "intimate"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:115935": {
+  "description": "A whimsical, dreamy song featuring soft vocals and a gentle, melodic instrumental backing.",
+  "tags": [
+   "dreamy",
+   "whimsical",
+   "vocals",
+   "soft",
+   "melodic",
+   "gentle",
+   "atmospheric"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:116098": {
+  "description": "A simple, repetitive melody played on a resonant, plucked instrument, creating a calm atmosphere.",
+  "tags": [
+   "plucked",
+   "instrumental",
+   "calm",
+   "minimalist",
+   "resonant",
+   "peaceful",
+   "meditative"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:116175": {
+  "description": "A gentle and melodic acoustic guitar piece with a warm, reflective tone.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "melodic",
+   "warm",
+   "reflective",
+   "peaceful",
+   "instrumental"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:116177": {
+  "description": "A slow and meditative acoustic guitar melody with a slightly melancholic feel.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "slow",
+   "meditative",
+   "melancholic",
+   "instrumental",
+   "calm"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:116491": {
+  "description": "A rhythmic and percussive soundscape with a steady beat and metallic textures.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "metallic",
+   "steady",
+   "ambient",
+   "experimental"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:116526": {
+  "description": "A rhythmic, electronic beat plays with a steady, driving pulse.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "beat",
+   "driving",
+   "pulsing",
+   "modern",
+   "energetic"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:116707": {
+  "description": "A man speaks about his handmade instruments, specifically a dulcimer with six strings.",
+  "tags": [
+   "speech",
+   "man",
+   "storytelling",
+   "instruments",
+   "dulcimer",
+   "craftsmanship",
+   "casual",
+   "informative"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:117159": {
+  "description": "A gentle, melodic tune is played on a stringed instrument, creating a peaceful atmosphere.",
+  "tags": [
+   "string",
+   "instrument",
+   "melodic",
+   "peaceful",
+   "calm",
+   "gentle",
+   "soothing",
+   "acoustic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:117160": {
+  "description": "A rhythmic, percussive soundscape with a steady beat and subtle, atmospheric textures.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "atmospheric",
+   "steady",
+   "textured",
+   "calm",
+   "meditative"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:117251": {
+  "description": "A gentle and melancholic piano melody plays with a soft, echoing quality.",
+  "tags": [
+   "piano",
+   "melancholy",
+   "gentle",
+   "instrumental",
+   "reflective",
+   "calm",
+   "echo"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:117252": {
+  "description": "A simple, repetitive xylophone melody plays with a light, airy feel.",
+  "tags": [
+   "xylophone",
+   "light",
+   "airy",
+   "repetitive",
+   "calm",
+   "instrumental",
+   "playful"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:117629": {
+  "description": "A woman sings a slow, emotional ballad with a soft, breathy vocal style.",
+  "tags": [
+   "female",
+   "vocals",
+   "ballad",
+   "emotional",
+   "slow",
+   "melancholic",
+   "intimate"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:117946": {
+  "description": "A rhythmic, upbeat French rap song with a driving beat and energetic delivery.",
+  "tags": [
+   "rap",
+   "french",
+   "upbeat",
+   "rhythmic",
+   "energetic",
+   "vocals",
+   "urban"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 2
+ },
+ "music:115475": {
+  "description": "A gentle, rhythmic piano melody plays in a quiet, reflective setting.",
+  "tags": [
+   "piano",
+   "music",
+   "calm",
+   "reflective",
+   "acoustic",
+   "gentle",
+   "instrumental",
+   "melodic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:115700": {
+  "description": "A low, rumbling drone sound creates a sense of deep, atmospheric space.",
+  "tags": [
+   "drone",
+   "ambient",
+   "atmospheric",
+   "space",
+   "low",
+   "rumble",
+   "meditative",
+   "calm"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:115888": {
+  "description": "A simple, repetitive piano melody evokes a peaceful and contemplative mood.",
+  "tags": [
+   "piano",
+   "music",
+   "peaceful",
+   "contemplative",
+   "acoustic",
+   "gentle",
+   "instrumental",
+   "melodic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:115891": {
+  "description": "A slow, percussive rhythm with metallic tones creates a steady, hypnotic soundscape.",
+  "tags": [
+   "percussion",
+   "rhythm",
+   "metallic",
+   "hypnotic",
+   "steady",
+   "ambient",
+   "instrumental",
+   "calm"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:118672": {
+  "description": "A woman sings a gentle, melodic song with a soft, acoustic guitar accompaniment.",
+  "tags": [
+   "female vocals",
+   "acoustic guitar",
+   "gentle",
+   "melodic",
+   "intimate",
+   "folk",
+   "calm"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:118886": {
+  "description": "A man sings a folk song while playing an acoustic guitar in a relaxed, intimate setting.",
+  "tags": [
+   "male vocals",
+   "acoustic guitar",
+   "folk",
+   "relaxed",
+   "intimate",
+   "calm",
+   "storytelling"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:119592": {
+  "description": "A young woman sings a pop song with a rhythmic, upbeat acoustic guitar accompaniment.",
+  "tags": [
+   "female vocals",
+   "acoustic guitar",
+   "pop",
+   "upbeat",
+   "rhythmic",
+   "youthful",
+   "energetic"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:120099": {
+  "description": "A man sings a humorous, upbeat song with a rhythmic, acoustic guitar accompaniment.",
+  "tags": [
+   "male vocals",
+   "acoustic guitar",
+   "humorous",
+   "upbeat",
+   "rhythmic",
+   "playful",
+   "energetic"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:120172": {
+  "description": "A woman sings a song about health issues with a simple, melancholic melody.",
+  "tags": [
+   "female",
+   "vocals",
+   "singing",
+   "melancholic",
+   "acoustic",
+   "intimate",
+   "reflective"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:120199": {
+  "description": "A rhythmic, electronic beat with a pulsing, slightly distorted bassline.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "pulsing",
+   "distorted",
+   "bass",
+   "modern",
+   "energetic"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:120305": {
+  "description": "A distorted electric guitar plays a slow, bluesy melody with a heavy, reverberating sound.",
+  "tags": [
+   "electric",
+   "guitar",
+   "bluesy",
+   "distorted",
+   "reverb",
+   "slow",
+   "moody"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:120306": {
+  "description": "A rhythmic, percussive track with a steady beat and a simple, repetitive melody.",
+  "tags": [
+   "percussive",
+   "rhythmic",
+   "steady",
+   "repetitive",
+   "electronic",
+   "minimalist",
+   "focused"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:120308": {
+  "description": "A slow, atmospheric electronic piece with a steady, pulsing beat and a dreamy, ethereal quality.",
+  "tags": [
+   "electronic",
+   "atmospheric",
+   "slow",
+   "pulsing",
+   "dreamy",
+   "ethereal",
+   "ambient",
+   "relaxing",
+   "synth"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:120312": {
+  "description": "A gentle, melodic electronic track with a soft, pulsing beat and a calming, peaceful atmosphere.",
+  "tags": [
+   "electronic",
+   "gentle",
+   "melodic",
+   "soft",
+   "pulsing",
+   "calming",
+   "peaceful",
+   "ambient",
+   "relaxing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:121656": {
+  "description": "A rhythmic, percussive soundscape featuring a steady beat and melodic elements that evoke a sense of movement.",
+  "tags": [
+   "percussion",
+   "rhythm",
+   "melodic",
+   "steady",
+   "movement",
+   "instrumental",
+   "calm",
+   "gentle"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:121659": {
+  "description": "A gentle, repetitive chime-like sound that creates a peaceful and meditative atmosphere.",
+  "tags": [
+   "chimes",
+   "meditative",
+   "peaceful",
+   "repetitive",
+   "gentle",
+   "relaxing",
+   "ambient"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:121665": {
+  "description": "A steady, rhythmic, and slightly metallic sound that creates a focused and calm environment.",
+  "tags": [
+   "metallic",
+   "rhythmic",
+   "steady",
+   "focused",
+   "calm",
+   "instrumental",
+   "ambient"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:122360": {
+  "description": "A soft, melodic vocal performance accompanied by a gentle, atmospheric instrumental background.",
+  "tags": [
+   "vocals",
+   "melodic",
+   "atmospheric",
+   "gentle",
+   "soothing",
+   "singing",
+   "dreamy"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:122510": {
+  "description": "A gentle acoustic guitar melody plays with a soft, rhythmic, and relaxing feel.",
+  "tags": [
+   "acoustic guitar",
+   "instrumental",
+   "gentle",
+   "relaxing",
+   "melodic",
+   "peaceful",
+   "strumming",
+   "intimate"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:122645": {
+  "description": "A slow, melancholic piano melody plays with a gentle and reflective mood.",
+  "tags": [
+   "piano",
+   "instrumental",
+   "melancholic",
+   "reflective",
+   "gentle",
+   "slow",
+   "calm",
+   "minimalist"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:122647": {
+  "description": "A light, rhythmic electronic beat with a simple, repetitive melody.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "minimalist",
+   "modern",
+   "chill",
+   "repetitive",
+   "background"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:122648": {
+  "description": "A simple, repetitive electronic melody with a light, airy, and slightly whimsical feel.",
+  "tags": [
+   "electronic",
+   "synth",
+   "whimsical",
+   "airy",
+   "repetitive",
+   "light",
+   "playful",
+   "calm"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:122650": {
+  "description": "A rhythmic electronic track with a steady beat and a bright, synthesized melody.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "synthesizer",
+   "bright",
+   "modern",
+   "dance",
+   "upbeat"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:122671": {
+  "description": "A slow and atmospheric electronic piece with a gentle, pulsing melody.",
+  "tags": [
+   "electronic",
+   "atmospheric",
+   "gentle",
+   "pulsing",
+   "ambient",
+   "calm",
+   "relaxing",
+   "meditative"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:122799": {
+  "description": "A lively rock song with male vocals, drums, and electric guitar.",
+  "tags": [
+   "rock",
+   "drums",
+   "electric guitar",
+   "male vocals",
+   "energetic",
+   "upbeat",
+   "music"
+  ],
+  "energy": 0.8,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:122805": {
+  "description": "A playful rock song with male vocals and a driving drum beat.",
+  "tags": [
+   "rock",
+   "drums",
+   "electric guitar",
+   "male vocals",
+   "energetic",
+   "playful",
+   "music"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:122808": {
+  "description": "A melancholic rock song with male vocals and a slow, steady beat.",
+  "tags": [
+   "rock",
+   "drums",
+   "electric guitar",
+   "male vocals",
+   "melancholic",
+   "slow",
+   "music"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:123461": {
+  "description": "A rhythmic, percussive soundscape featuring a steady, hypnotic drum beat.",
+  "tags": [
+   "percussion",
+   "drums",
+   "rhythmic",
+   "hypnotic",
+   "instrumental",
+   "steady",
+   "meditative"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:123486": {
+  "description": "A rhythmic, electronic beat with a steady pulse and a slightly mysterious, futuristic atmosphere.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "beat",
+   "futuristic",
+   "mysterious",
+   "synth",
+   "pulsing",
+   "ambient"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:123762": {
+  "description": "A steady, rhythmic electronic beat with a driving, repetitive pulse.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "beat",
+   "driving",
+   "repetitive",
+   "pulsing",
+   "modern",
+   "techno"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:124175": {
+  "description": "A gentle, repetitive electronic melody with a soothing, ethereal quality.",
+  "tags": [
+   "electronic",
+   "gentle",
+   "repetitive",
+   "soothing",
+   "ethereal",
+   "ambient",
+   "calm",
+   "relaxing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:124479": {
+  "description": "An upbeat, rhythmic electronic track with a driving beat and a catchy, energetic feel.",
+  "tags": [
+   "electronic",
+   "upbeat",
+   "rhythmic",
+   "driving",
+   "energetic",
+   "dance",
+   "modern",
+   "pop"
+  ],
+  "energy": 0.8,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:125659": {
+  "description": "A gentle, resonant chime creates a peaceful and meditative atmosphere.",
+  "tags": [
+   "chime",
+   "bell",
+   "meditation",
+   "calm",
+   "peaceful",
+   "resonant",
+   "soundscape"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:125815": {
+  "description": "A rhythmic, metallic sound plays with a soft, echoing quality.",
+  "tags": [
+   "percussion",
+   "metallic",
+   "rhythmic",
+   "echo",
+   "gentle",
+   "ambient",
+   "soundscape"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:125816": {
+  "description": "A delicate, high-pitched chime rings out in a quiet, spacious environment.",
+  "tags": [
+   "chime",
+   "high-pitched",
+   "delicate",
+   "quiet",
+   "spacious",
+   "meditative",
+   "calm"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:125817": {
+  "description": "A soft, percussive sound with a wooden texture creates a steady, calming rhythm.",
+  "tags": [
+   "percussion",
+   "wood",
+   "rhythm",
+   "calming",
+   "steady",
+   "gentle",
+   "ambient"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:126185": {
+  "description": "A rhythmic, electronic beat with a steady, pulsing bassline and a slightly distorted, mechanical sound.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "pulsing",
+   "mechanical",
+   "modern",
+   "industrial",
+   "abstract"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:126294": {
+  "description": "A gentle, melodic tune played on a synthesizer with a soft, airy texture.",
+  "tags": [
+   "synthesizer",
+   "melodic",
+   "gentle",
+   "airy",
+   "ambient",
+   "calm",
+   "relaxing",
+   "dreamy"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:126297": {
+  "description": "A repetitive, upbeat electronic track with a bright, synthetic melody.",
+  "tags": [
+   "electronic",
+   "upbeat",
+   "synthetic",
+   "bright",
+   "repetitive",
+   "dance",
+   "energetic",
+   "pop"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:126300": {
+  "description": "A simple, acoustic guitar melody played with a steady, rhythmic strumming pattern.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "melodic",
+   "rhythmic",
+   "strumming",
+   "folk",
+   "warm",
+   "intimate"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:126409": {
+  "description": "A gentle, rhythmic soundscape featuring a soft, resonant bell-like instrument and a subtle, pulsing bassline.",
+  "tags": [
+   "ambient",
+   "meditative",
+   "calm",
+   "bell",
+   "synth",
+   "relaxing",
+   "minimalist",
+   "atmospheric"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:126429": {
+  "description": "A rhythmic, percussive soundscape with a steady, hypnotic beat and a light, airy melody.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "hypnotic",
+   "electronic",
+   "steady",
+   "meditative",
+   "calm",
+   "focus"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:126455": {
+  "description": "A slow, atmospheric soundscape with a deep, resonant drone and subtle, shimmering textures.",
+  "tags": [
+   "drone",
+   "ambient",
+   "atmospheric",
+   "deep",
+   "calm",
+   "meditative",
+   "textural",
+   "minimalist"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:127062": {
+  "description": "A folk-style song featuring acoustic guitar and male vocals singing about memory and loss.",
+  "tags": [
+   "folk",
+   "acoustic",
+   "guitar",
+   "male",
+   "vocals",
+   "melancholy",
+   "song",
+   "reflective"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:127212": {
+  "description": "A rhythmic, percussive soundscape featuring wooden instruments and a steady, hypnotic beat.",
+  "tags": [
+   "percussion",
+   "wood",
+   "rhythmic",
+   "hypnotic",
+   "meditative",
+   "instrumental",
+   "calm"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:127279": {
+  "description": "A gentle, acoustic guitar-led song with soft, breathy vocals.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "vocals",
+   "gentle",
+   "melodic",
+   "intimate",
+   "folk"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:127620": {
+  "description": "A lively, upbeat track featuring a prominent, rhythmic percussion section and energetic vocal chants.",
+  "tags": [
+   "percussion",
+   "drums",
+   "vocals",
+   "energetic",
+   "rhythmic",
+   "upbeat",
+   "lively"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:127623": {
+  "description": "A mysterious, atmospheric soundscape with deep, resonant tones and subtle, echoing percussion.",
+  "tags": [
+   "atmospheric",
+   "ambient",
+   "percussion",
+   "resonant",
+   "mysterious",
+   "cinematic",
+   "deep"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:114538": {
+  "description": "A gentle, melodic soundscape featuring soft, plucked strings and a light, airy texture that evokes a peaceful, reflective mood.",
+  "tags": [
+   "plucked",
+   "strings",
+   "gentle",
+   "airy",
+   "peaceful",
+   "reflective",
+   "melodic",
+   "calm"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:114541": {
+  "description": "A soft, rhythmic, and percussive sound with a metallic, bell-like quality, creating a steady, hypnotic, and slightly mysterious atmosphere.",
+  "tags": [
+   "percussion",
+   "metallic",
+   "rhythmic",
+   "hypnotic",
+   "steady",
+   "mysterious",
+   "instrumental",
+   "ambient"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:127662": {
+  "description": "A gentle acoustic guitar plays a simple, melancholic melody in a quiet room.",
+  "tags": [
+   "acoustic guitar",
+   "plucked",
+   "melancholic",
+   "intimate",
+   "calm",
+   "instrumental"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:127722": {
+  "description": "A man sings a German song accompanied by a soft acoustic guitar.",
+  "tags": [
+   "male vocals",
+   "german",
+   "acoustic guitar",
+   "folk",
+   "ballad",
+   "melancholic",
+   "intimate"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:127870": {
+  "description": "A slow, melancholic accordion melody plays in a quiet, echoing space.",
+  "tags": [
+   "accordion",
+   "melancholic",
+   "slow",
+   "instrumental",
+   "intimate",
+   "reflective"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:127911": {
+  "description": "A female singer performs an upbeat, indie-pop song with a light, rhythmic backing track.",
+  "tags": [
+   "female vocals",
+   "indie pop",
+   "upbeat",
+   "rhythmic",
+   "modern",
+   "song"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:127912": {
+  "description": "A female singer performs an upbeat pop song with a band.",
+  "tags": [
+   "female",
+   "vocals",
+   "pop",
+   "band",
+   "upbeat",
+   "music",
+   "studio"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:127915": {
+  "description": "A female singer performs a pop song with a band.",
+  "tags": [
+   "female",
+   "vocals",
+   "pop",
+   "band",
+   "music",
+   "studio"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:128885": {
+  "description": "A simple, repetitive melody is played on a synthesizer.",
+  "tags": [
+   "synthesizer",
+   "electronic",
+   "instrumental",
+   "repetitive",
+   "calm",
+   "minimalist"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:129046": {
+  "description": "A male singer performs a pop song with a band.",
+  "tags": [
+   "male",
+   "vocals",
+   "pop",
+   "band",
+   "music",
+   "studio"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:129056": {
+  "description": "A man speaks about non-dual consciousness and the planet being electrified by morphogenetic fields.",
+  "tags": [
+   "man",
+   "speech",
+   "philosophy",
+   "meditation",
+   "calm",
+   "serious",
+   "thoughtful"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:129362": {
+  "description": "A simple, repetitive melody played on a bright, acoustic guitar.",
+  "tags": [
+   "guitar",
+   "acoustic",
+   "instrumental",
+   "folk",
+   "melodic",
+   "peaceful",
+   "simple",
+   "bright"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:130347": {
+  "description": "A woman sings a folk song about the Green Hook Man with a simple guitar accompaniment.",
+  "tags": [
+   "woman",
+   "singing",
+   "folk",
+   "guitar",
+   "storytelling",
+   "melancholy",
+   "acoustic"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:130372": {
+  "description": "A man sings a melancholic song about being out of place with a slow, rhythmic backing track.",
+  "tags": [
+   "man",
+   "singing",
+   "melancholy",
+   "sad",
+   "rhythmic",
+   "acoustic",
+   "emotional"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:130667": {
+  "description": "A gentle acoustic guitar melody accompanies a soft, melancholic vocal performance.",
+  "tags": [
+   "acoustic guitar",
+   "vocals",
+   "melancholic",
+   "intimate",
+   "folk",
+   "gentle"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:131436": {
+  "description": "An upbeat, energetic pop-punk song with driving drums and electric guitars.",
+  "tags": [
+   "pop-punk",
+   "electric guitar",
+   "drums",
+   "energetic",
+   "upbeat",
+   "vocals"
+  ],
+  "energy": 0.8,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:131439": {
+  "description": "A fast-paced, aggressive punk rock track with distorted guitars and shouted vocals.",
+  "tags": [
+   "punk rock",
+   "distorted guitar",
+   "drums",
+   "aggressive",
+   "fast",
+   "vocals"
+  ],
+  "energy": 0.9,
+  "vocals": true,
+  "suitability": 2
+ },
+ "music:131444": {
+  "description": "A lo-fi, indie-pop song featuring a simple guitar melody and soft, conversational vocals.",
+  "tags": [
+   "lo-fi",
+   "indie pop",
+   "acoustic guitar",
+   "vocals",
+   "melancholic",
+   "intimate"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:131452": {
+  "description": "A fast-paced punk rock song with aggressive vocals and electric guitars.",
+  "tags": [
+   "punk",
+   "rock",
+   "electric guitar",
+   "drums",
+   "vocals",
+   "aggressive",
+   "fast",
+   "energetic"
+  ],
+  "energy": 0.9,
+  "vocals": true,
+  "suitability": 1
+ },
+ "music:131453": {
+  "description": "A punk rock song with aggressive vocals and electric guitars.",
+  "tags": [
+   "punk",
+   "rock",
+   "electric guitar",
+   "drums",
+   "vocals",
+   "aggressive",
+   "fast",
+   "energetic"
+  ],
+  "energy": 0.9,
+  "vocals": true,
+  "suitability": 1
+ },
+ "music:131897": {
+  "description": "A gentle and melodic acoustic guitar piece with a peaceful and relaxing mood.",
+  "tags": [
+   "acoustic guitar",
+   "instrumental",
+   "peaceful",
+   "relaxing",
+   "gentle",
+   "melodic",
+   "calm"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:131899": {
+  "description": "A rhythmic and percussive piece featuring a hand drum or similar instrument.",
+  "tags": [
+   "percussion",
+   "hand drum",
+   "rhythmic",
+   "instrumental",
+   "steady",
+   "meditative"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:131902": {
+  "description": "A soft, contemplative acoustic guitar melody plays with a gentle, resonant tone.",
+  "tags": [
+   "acoustic guitar",
+   "instrumental",
+   "melodic",
+   "contemplative",
+   "peaceful",
+   "acoustic",
+   "serene",
+   "plucked"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:131903": {
+  "description": "A steady, rhythmic acoustic guitar melody plays with a warm, resonant sound.",
+  "tags": [
+   "acoustic guitar",
+   "instrumental",
+   "rhythmic",
+   "warm",
+   "mellow",
+   "acoustic",
+   "plucked",
+   "steady"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:131904": {
+  "description": "A delicate, melodic acoustic guitar piece plays with a soft, resonant quality.",
+  "tags": [
+   "acoustic guitar",
+   "instrumental",
+   "delicate",
+   "melodic",
+   "soft",
+   "acoustic",
+   "plucked",
+   "serene"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:131911": {
+  "description": "A high-pitched, sustained electronic tone creates a sense of tension and unease.",
+  "tags": [
+   "electronic",
+   "synthesizer",
+   "high-pitched",
+   "tense",
+   "uneasy",
+   "ambient",
+   "minimalist"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 2
+ },
+ "music:131913": {
+  "description": "A gentle, melodic piano piece with a reflective and peaceful mood.",
+  "tags": [
+   "piano",
+   "acoustic",
+   "melodic",
+   "peaceful",
+   "reflective",
+   "calm",
+   "instrumental"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:131914": {
+  "description": "A haunting violin melody plays over a sparse, atmospheric background.",
+  "tags": [
+   "violin",
+   "string",
+   "haunting",
+   "atmospheric",
+   "melancholic",
+   "classical",
+   "somber"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:131918": {
+  "description": "A light, rhythmic piano melody evokes a sense of playful curiosity.",
+  "tags": [
+   "piano",
+   "rhythmic",
+   "playful",
+   "curious",
+   "bright",
+   "upbeat",
+   "acoustic"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:131980": {
+  "description": "A gentle, melodic acoustic guitar plays a simple, repetitive tune.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "instrumental",
+   "gentle",
+   "melodic",
+   "calm",
+   "relaxing",
+   "simple",
+   "peaceful"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:132042": {
+  "description": "A soft, ethereal female voice hums a slow, melancholic melody.",
+  "tags": [
+   "ethereal",
+   "humming",
+   "melancholic",
+   "slow",
+   "soft",
+   "vocal",
+   "ambient",
+   "dreamy",
+   "soothing"
+  ],
+  "energy": 0.1,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:132781": {
+  "description": "A female singer performs a pop song with a driving beat and electronic elements.",
+  "tags": [
+   "pop",
+   "singing",
+   "electronic",
+   "rhythmic",
+   "upbeat",
+   "vocal",
+   "modern",
+   "energetic",
+   "dynamic"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:132789": {
+  "description": "A woman speaks about her car while a car horn and bicycle horn sound in the background.",
+  "tags": [
+   "woman",
+   "speech",
+   "car",
+   "horn",
+   "bicycle",
+   "nostalgic",
+   "melancholy"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:133102": {
+  "description": "A gentle acoustic guitar melody plays with a soft, rhythmic, and relaxing tempo.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "instrumental",
+   "calm",
+   "peaceful",
+   "relaxing",
+   "melodic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133535": {
+  "description": "A rhythmic, percussive soundscape with a steady beat and a slightly mysterious, atmospheric tone.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "atmospheric",
+   "mysterious",
+   "instrumental",
+   "steady"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:133538": {
+  "description": "A slow, ethereal electronic soundscape with deep, resonant tones and a sense of vast space.",
+  "tags": [
+   "electronic",
+   "ambient",
+   "ethereal",
+   "resonant",
+   "spacious",
+   "calm",
+   "meditative"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133560": {
+  "description": "A child is singing a simple melody accompanied by a rhythmic, slightly distorted electronic beat.",
+  "tags": [
+   "child",
+   "singing",
+   "electronic",
+   "beat",
+   "playful",
+   "home",
+   "childhood"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:133562": {
+  "description": "A sustained, resonant electronic drone sound with a subtle, pulsing, and slightly metallic texture.",
+  "tags": [
+   "electronic",
+   "drone",
+   "ambient",
+   "metallic",
+   "pulsing",
+   "meditative",
+   "calm"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133564": {
+  "description": "A high-pitched, sustained electronic tone that slowly modulates in frequency and intensity.",
+  "tags": [
+   "electronic",
+   "tone",
+   "high-pitched",
+   "ambient",
+   "minimalist",
+   "space",
+   "ethereal"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:133567": {
+  "description": "A gentle, rhythmic melody played on a piano with a soft, warm, and slightly reverberant tone.",
+  "tags": [
+   "piano",
+   "melody",
+   "acoustic",
+   "gentle",
+   "warm",
+   "relaxing",
+   "peaceful"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133571": {
+  "description": "A gentle, meditative soundscape featuring a soft, rhythmic chime-like instrument playing a repetitive melody.",
+  "tags": [
+   "chimes",
+   "meditative",
+   "calm",
+   "relaxing",
+   "ambient",
+   "gentle",
+   "instrumental",
+   "peaceful"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133572": {
+  "description": "A soothing, ambient piece with a slow, melodic guitar line and subtle, atmospheric background textures.",
+  "tags": [
+   "guitar",
+   "ambient",
+   "soothing",
+   "melodic",
+   "atmospheric",
+   "calm",
+   "relaxing",
+   "instrumental",
+   "reflective"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133573": {
+  "description": "A tranquil, ethereal soundscape with soft, sustained synth pads and delicate, shimmering bell-like tones.",
+  "tags": [
+   "synth",
+   "bells",
+   "ethereal",
+   "tranquil",
+   "ambient",
+   "calm",
+   "relaxing",
+   "instrumental",
+   "dreamy"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133576": {
+  "description": "A gentle, acoustic guitar melody plays over a soft, ambient background, creating a peaceful and reflective mood.",
+  "tags": [
+   "acoustic guitar",
+   "ambient",
+   "peaceful",
+   "reflective",
+   "calm",
+   "relaxing",
+   "instrumental",
+   "gentle"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133544": {
+  "description": "A low, humming drone sound that feels like a distant, mechanical vibration.",
+  "tags": [
+   "drone",
+   "mechanical",
+   "hum",
+   "vibration",
+   "low",
+   "ambient",
+   "industrial",
+   "monotone",
+   "steady"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:133545": {
+  "description": "A rhythmic, pulsing electronic sound that creates a sense of steady movement.",
+  "tags": [
+   "electronic",
+   "pulsing",
+   "rhythmic",
+   "steady",
+   "movement",
+   "ambient",
+   "synth",
+   "hypnotic",
+   "modern"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:133546": {
+  "description": "A gentle, melodic sound featuring a plucked string instrument with a soft, resonant quality.",
+  "tags": [
+   "acoustic",
+   "plucked",
+   "string",
+   "melodic",
+   "gentle",
+   "resonant",
+   "calm",
+   "peaceful",
+   "instrumental"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133551": {
+  "description": "A slow, atmospheric sound with a deep, resonant tone that feels expansive and calm.",
+  "tags": [
+   "atmospheric",
+   "deep",
+   "resonant",
+   "expansive",
+   "calm",
+   "ambient",
+   "meditative",
+   "soothing",
+   "space"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133580": {
+  "description": "A slow, rhythmic electronic beat with a deep, resonant bassline and a subtle, pulsing synth melody.",
+  "tags": [
+   "electronic",
+   "beat",
+   "synth",
+   "rhythmic",
+   "calm",
+   "ambient",
+   "minimalist",
+   "meditative"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:133681": {
+  "description": "A gentle, melodic piano piece with a soft, reverberant quality that feels nostalgic and reflective.",
+  "tags": [
+   "piano",
+   "melodic",
+   "acoustic",
+   "nostalgic",
+   "reflective",
+   "gentle",
+   "instrumental",
+   "peaceful"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133781": {
+  "description": "A melancholic song featuring a male vocalist singing over a simple, repetitive electronic backing track.",
+  "tags": [
+   "male",
+   "vocals",
+   "song",
+   "melancholic",
+   "electronic",
+   "pop",
+   "sad",
+   "reflective"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:133835": {
+  "description": "A female vocalist sings a traditional-sounding melody accompanied by a simple, rhythmic percussion instrument.",
+  "tags": [
+   "female",
+   "vocals",
+   "traditional",
+   "folk",
+   "percussion",
+   "singing",
+   "melodic",
+   "cultural"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:133838": {
+  "description": "A woman sings a traditional folk song in a language that sounds like Hindi or Bengali.",
+  "tags": [
+   "female",
+   "vocals",
+   "singing",
+   "folk",
+   "traditional",
+   "acoustic",
+   "melancholic",
+   "emotional"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:133942": {
+  "description": "A slow, melancholic piano melody plays with a slight reverb effect.",
+  "tags": [
+   "piano",
+   "instrumental",
+   "slow",
+   "melancholic",
+   "reflective",
+   "calm",
+   "reverb"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:133975": {
+  "description": "A gentle, repetitive piano melody plays in a bright, clear acoustic space.",
+  "tags": [
+   "piano",
+   "instrumental",
+   "gentle",
+   "repetitive",
+   "bright",
+   "acoustic",
+   "peaceful",
+   "calm"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:134447": {
+  "description": "A rhythmic, electronic beat plays with a synthesized, slightly distorted melody.",
+  "tags": [
+   "electronic",
+   "beat",
+   "synthesizer",
+   "rhythmic",
+   "distorted",
+   "modern",
+   "intense"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:12486": {
+  "description": "A woman sings a gentle, melancholic song with a simple acoustic guitar accompaniment.",
+  "tags": [
+   "female vocals",
+   "acoustic guitar",
+   "melancholy",
+   "intimate",
+   "song",
+   "folk",
+   "acoustic"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:124877": {
+  "description": "A rhythmic, percussive soundscape featuring a metallic, bell-like instrument playing a repetitive melody.",
+  "tags": [
+   "percussion",
+   "metallic",
+   "bell",
+   "rhythmic",
+   "ambient",
+   "meditative",
+   "instrumental"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:125238": {
+  "description": "A woman speaks in Spanish, likely a recording of a speech or interview.",
+  "tags": [
+   "speech",
+   "spanish",
+   "interview",
+   "vocal",
+   "human",
+   "spoken word"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 2
+ },
+ "music:125657": {
+  "description": "A simple, repetitive piano melody plays in a quiet, reflective space.",
+  "tags": [
+   "piano",
+   "instrumental",
+   "reflective",
+   "calm",
+   "minimalist",
+   "melodic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:134935": {
+  "description": "A rhythmic, percussive soundscape featuring a steady beat and a melodic, slightly metallic, and repetitive tune.",
+  "tags": [
+   "percussion",
+   "rhythm",
+   "metallic",
+   "repetitive",
+   "melodic",
+   "instrumental",
+   "upbeat",
+   "energetic"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:134939": {
+  "description": "A gentle, melodic tune played on a stringed instrument, creating a calm and peaceful atmosphere.",
+  "tags": [
+   "string",
+   "instrument",
+   "melodic",
+   "gentle",
+   "calm",
+   "peaceful",
+   "relaxing",
+   "acoustic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:135364": {
+  "description": "A slow, atmospheric soundscape with a deep, resonant, and slightly melancholic tone.",
+  "tags": [
+   "atmospheric",
+   "deep",
+   "resonant",
+   "melancholic",
+   "slow",
+   "ambient",
+   "meditative",
+   "calm"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:135986": {
+  "description": "A light, rhythmic, and playful soundscape with a steady beat and a bright, melodic tune.",
+  "tags": [
+   "light",
+   "rhythmic",
+   "playful",
+   "steady",
+   "bright",
+   "melodic",
+   "instrumental",
+   "upbeat"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:137175": {
+  "description": "A slow, atmospheric soundscape featuring a resonant, bell-like chime that echoes in a vast space.",
+  "tags": [
+   "ambient",
+   "meditative",
+   "chimes",
+   "echo",
+   "spacious",
+   "calm",
+   "peaceful",
+   "ethereal"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:138019": {
+  "description": "A gentle, melodic piano piece with a soft, contemplative mood and a steady, soothing rhythm.",
+  "tags": [
+   "piano",
+   "melodic",
+   "gentle",
+   "contemplative",
+   "soothing",
+   "acoustic",
+   "relaxing",
+   "instrumental"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:138023": {
+  "description": "A slow, ambient electronic track with deep, pulsing bass and shimmering, ethereal synth textures.",
+  "tags": [
+   "ambient",
+   "electronic",
+   "pulsing",
+   "shimmering",
+   "ethereal",
+   "deep",
+   "atmospheric",
+   "relaxing"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:138025": {
+  "description": "A gentle, rhythmic piano melody plays with a soft, contemplative atmosphere.",
+  "tags": [
+   "piano",
+   "instrumental",
+   "melodic",
+   "calm",
+   "reflective",
+   "peaceful",
+   "gentle",
+   "acoustic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:138040": {
+  "description": "A pop song with male vocals and a driving beat.",
+  "tags": [
+   "pop",
+   "vocals",
+   "male",
+   "upbeat",
+   "rhythmic",
+   "modern",
+   "song",
+   "energetic"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:138053": {
+  "description": "A repetitive, rhythmic electronic beat with a catchy vocal hook.",
+  "tags": [
+   "electronic",
+   "beat",
+   "vocals",
+   "repetitive",
+   "rhythmic",
+   "dance",
+   "modern",
+   "catchy"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:139777": {
+  "description": "A dark, atmospheric soundscape with deep, pulsing bass and eerie textures.",
+  "tags": [
+   "ambient",
+   "atmospheric",
+   "dark",
+   "bass",
+   "pulsing",
+   "eerie",
+   "cinematic",
+   "experimental"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:139933": {
+  "description": "A rhythmic electronic beat with a steady, pulsing bassline and a light, airy melody.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "pulsing",
+   "modern",
+   "upbeat",
+   "studio",
+   "synthesizer"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:139991": {
+  "description": "A gentle, meditative soundscape featuring a soft, resonant bell-like instrument and subtle, ambient textures.",
+  "tags": [
+   "meditative",
+   "ambient",
+   "calm",
+   "peaceful",
+   "bell",
+   "relaxing",
+   "ethereal"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:139992": {
+  "description": "A repetitive, hypnotic electronic loop with a slightly distorted, mechanical quality.",
+  "tags": [
+   "electronic",
+   "hypnotic",
+   "mechanical",
+   "repetitive",
+   "industrial",
+   "dark",
+   "loop"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:139993": {
+  "description": "A fast-paced, energetic electronic track with a driving beat and shimmering, high-pitched synth layers.",
+  "tags": [
+   "energetic",
+   "fast",
+   "electronic",
+   "driving",
+   "shimmering",
+   "dance",
+   "upbeat"
+  ],
+  "energy": 0.8,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:141285": {
+  "description": "A rhythmic, electronic beat with a steady, pulsing bassline and light, shimmering synth textures.",
+  "tags": [
+   "electronic",
+   "synth",
+   "rhythmic",
+   "pulsing",
+   "modern",
+   "ambient",
+   "chill",
+   "focused"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:141290": {
+  "description": "A gentle, repetitive electronic melody with a soft, airy quality and a steady, light beat.",
+  "tags": [
+   "electronic",
+   "ambient",
+   "soft",
+   "airy",
+   "repetitive",
+   "calm",
+   "relaxing",
+   "minimalist"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:141297": {
+  "description": "A steady, driving electronic beat with a deep, resonant bassline and subtle, atmospheric synth layers.",
+  "tags": [
+   "electronic",
+   "driving",
+   "bass",
+   "atmospheric",
+   "rhythmic",
+   "modern",
+   "energetic",
+   "focused"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:141299": {
+  "description": "A slow, atmospheric electronic soundscape with deep, resonant tones and a sense of vast space.",
+  "tags": [
+   "electronic",
+   "atmospheric",
+   "ambient",
+   "deep",
+   "spacious",
+   "calm",
+   "meditative",
+   "cinematic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:141300": {
+  "description": "A soft, rhythmic, and pulsing electronic soundscape with a gentle, hypnotic quality.",
+  "tags": [
+   "electronic",
+   "pulsing",
+   "rhythmic",
+   "ambient",
+   "calm",
+   "hypnotic",
+   "minimalist",
+   "meditative"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:141903": {
+  "description": "A male vocalist sings a melancholic song accompanied by a simple, repetitive guitar melody.",
+  "tags": [
+   "male",
+   "vocals",
+   "guitar",
+   "melancholic",
+   "song",
+   "acoustic",
+   "sad",
+   "intimate"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:142531": {
+  "description": "A woman's voice speaks over a background of ringing chimes and soft, ambient noise.",
+  "tags": [
+   "female",
+   "vocals",
+   "speech",
+   "chimes",
+   "ambient",
+   "calm",
+   "conversational",
+   "gentle"
+  ],
+  "energy": 0.1,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:14315": {
+  "description": "A group of women sing a traditional folk song in a harmonious, melodic style.",
+  "tags": [
+   "female",
+   "vocals",
+   "choir",
+   "folk",
+   "traditional",
+   "harmonious",
+   "melodic",
+   "cultural"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:143300": {
+  "description": "A repetitive, upbeat electronic melody plays with a steady, driving rhythm.",
+  "tags": [
+   "electronic",
+   "synthesizer",
+   "upbeat",
+   "rhythmic",
+   "repetitive",
+   "modern",
+   "dance",
+   "energetic"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:143303": {
+  "description": "A slow, melancholic melody is played on a synthesizer with a slight echo.",
+  "tags": [
+   "synthesizer",
+   "melancholic",
+   "slow",
+   "atmospheric",
+   "ambient",
+   "reflective",
+   "sad",
+   "echo"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:143307": {
+  "description": "A quirky, upbeat song features a female vocalist singing over a simple, rhythmic backing track.",
+  "tags": [
+   "pop",
+   "female vocals",
+   "quirky",
+   "upbeat",
+   "rhythmic",
+   "playful",
+   "song",
+   "vocal"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:144472": {
+  "description": "A rhythmic, electronic beat is accompanied by a male voice speaking in a foreign language.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "male vocals",
+   "spoken word",
+   "foreign language",
+   "modern",
+   "beat",
+   "dynamic"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:144477": {
+  "description": "A gentle, rhythmic electronic beat plays with a soft, pulsing synth melody.",
+  "tags": [
+   "electronic",
+   "synth",
+   "rhythmic",
+   "ambient",
+   "calm",
+   "relaxing",
+   "modern"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:145475": {
+  "description": "A steady, mechanical, and repetitive electronic pulse creates a hypnotic atmosphere.",
+  "tags": [
+   "electronic",
+   "mechanical",
+   "repetitive",
+   "pulse",
+   "hypnotic",
+   "minimalist",
+   "industrial"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:145476": {
+  "description": "A playful, upbeat electronic melody with a light, bouncy rhythm.",
+  "tags": [
+   "electronic",
+   "upbeat",
+   "playful",
+   "bouncy",
+   "cheerful",
+   "melody",
+   "bright"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:145477": {
+  "description": "A deep, ominous voice speaks over a dark, unsettling electronic soundscape.",
+  "tags": [
+   "voice",
+   "ominous",
+   "dark",
+   "electronic",
+   "creepy",
+   "spooky",
+   "narrative"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 2
+ },
+ "music:145553": {
+  "description": "A gentle acoustic guitar melody plays with a soft, contemplative mood.",
+  "tags": [
+   "acoustic guitar",
+   "instrumental",
+   "melodic",
+   "calm",
+   "peaceful",
+   "intimate",
+   "relaxing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:14568": {
+  "description": "A rhythmic, percussive sound with a metallic, resonant quality, possibly a handpan or similar instrument.",
+  "tags": [
+   "percussion",
+   "metallic",
+   "rhythmic",
+   "resonant",
+   "meditative",
+   "instrumental",
+   "steady"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:14570": {
+  "description": "A slow, melancholic violin melody creates a somber and reflective atmosphere.",
+  "tags": [
+   "violin",
+   "strings",
+   "melancholic",
+   "reflective",
+   "classical",
+   "instrumental",
+   "somber"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:14571": {
+  "description": "A repetitive, rhythmic percussive sound with a wooden, hollow texture.",
+  "tags": [
+   "percussion",
+   "wooden",
+   "hollow",
+   "rhythmic",
+   "steady",
+   "instrumental",
+   "minimalist"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:145777": {
+  "description": "A gentle, melodic acoustic guitar piece played with a soft, contemplative mood.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "melodic",
+   "gentle",
+   "contemplative",
+   "instrumental",
+   "peaceful",
+   "relaxing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:14581": {
+  "description": "A gentle, melodic tune played on a stringed instrument, possibly a harp or lute, with a soft, rhythmic quality.",
+  "tags": [
+   "harp",
+   "lute",
+   "acoustic",
+   "melodic",
+   "gentle",
+   "peaceful",
+   "instrumental",
+   "relaxing",
+   "stringed",
+   "serene"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:14588": {
+  "description": "A rhythmic, percussive sound with a metallic, bell-like quality, creating a repetitive and slightly hypnotic atmosphere.",
+  "tags": [
+   "percussion",
+   "metallic",
+   "bells",
+   "rhythmic",
+   "hypnotic",
+   "repetitive",
+   "atmospheric",
+   "instrumental",
+   "meditative",
+   "steady"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:145887": {
+  "description": "A soft, acoustic guitar melody played with a gentle, contemplative feel, evoking a quiet, reflective mood.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "melodic",
+   "contemplative",
+   "reflective",
+   "gentle",
+   "peaceful",
+   "instrumental",
+   "serene",
+   "calm"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:14589": {
+  "description": "A rhythmic, metallic clinking sound, reminiscent of small bells or chimes, creating a light, airy atmosphere.",
+  "tags": [
+   "metallic",
+   "chimes",
+   "bells",
+   "rhythmic",
+   "airy",
+   "light",
+   "instrumental",
+   "peaceful",
+   "gentle",
+   "steady"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:14590": {
+  "description": "A lively folk song featuring a female vocalist and a rhythmic, upbeat instrumental accompaniment.",
+  "tags": [
+   "folk",
+   "singing",
+   "upbeat",
+   "rhythmic",
+   "cheerful",
+   "acoustic",
+   "traditional",
+   "celebratory"
+  ],
+  "energy": 0.8,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:146019": {
+  "description": "A melodic folk song with a female vocalist and a gentle, rhythmic instrumental backing.",
+  "tags": [
+   "folk",
+   "singing",
+   "melodic",
+   "gentle",
+   "acoustic",
+   "traditional",
+   "rhythmic",
+   "soothing"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:148002": {
+  "description": "A delicate and meditative instrumental piece played on a stringed instrument.",
+  "tags": [
+   "instrumental",
+   "stringed",
+   "meditative",
+   "delicate",
+   "calm",
+   "peaceful",
+   "acoustic",
+   "relaxing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:148112": {
+  "description": "A rhythmic and atmospheric electronic soundscape with a steady, pulsing beat.",
+  "tags": [
+   "electronic",
+   "atmospheric",
+   "rhythmic",
+   "pulsing",
+   "modern",
+   "ambient",
+   "steady",
+   "hypnotic"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:131919": {
+  "description": "A gentle piano melody plays with a soft, resonant quality that feels peaceful and nostalgic.",
+  "tags": [
+   "piano",
+   "instrumental",
+   "melodic",
+   "calm",
+   "nostalgic",
+   "peaceful",
+   "gentle",
+   "acoustic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:131923": {
+  "description": "A slow, ethereal synthesizer melody creates a dreamy and atmospheric soundscape.",
+  "tags": [
+   "synthesizer",
+   "ambient",
+   "dreamy",
+   "atmospheric",
+   "calm",
+   "electronic",
+   "meditative",
+   "spacey"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:131925": {
+  "description": "A rhythmic, percussive sound with a metallic, bell-like quality echoes in a spacious environment.",
+  "tags": [
+   "percussion",
+   "metallic",
+   "rhythmic",
+   "echo",
+   "meditative",
+   "calm",
+   "instrumental",
+   "spacious"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:131950": {
+  "description": "A group of women sing a traditional folk song in a rhythmic and melodic style.",
+  "tags": [
+   "vocals",
+   "folk",
+   "traditional",
+   "singing",
+   "rhythmic",
+   "cultural",
+   "melodic",
+   "acoustic"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:148429": {
+  "description": "A rhythmic, percussive soundscape featuring a wooden instrument and a soft, melodic vocal hum.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "wooden",
+   "melodic",
+   "calm",
+   "meditative",
+   "instrumental"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:153452": {
+  "description": "A rhythmic, percussive soundscape featuring a steady beat and a light, melodic vocal hum.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "steady",
+   "melodic",
+   "vocal",
+   "calm",
+   "meditative"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:16821": {
+  "description": "A rhythmic, upbeat instrumental track featuring a driving drum beat and a bright, melodic synth lead.",
+  "tags": [
+   "instrumental",
+   "drums",
+   "synthesizer",
+   "upbeat",
+   "rhythmic",
+   "energetic",
+   "modern",
+   "pop"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:16995": {
+  "description": "A gentle, rhythmic instrumental piece with a steady, percussive beat and a soft, melodic synth texture.",
+  "tags": [
+   "instrumental",
+   "percussion",
+   "synthesizer",
+   "gentle",
+   "rhythmic",
+   "calm",
+   "ambient",
+   "relaxing"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:17605": {
+  "description": "A male vocalist sings in a traditional style over a rhythmic, percussive backing track.",
+  "tags": [
+   "vocals",
+   "male",
+   "traditional",
+   "rhythmic",
+   "percussion",
+   "cultural",
+   "folk",
+   "melodic"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:19179": {
+  "description": "A melancholic song featuring a male vocalist and a slow, atmospheric instrumental arrangement.",
+  "tags": [
+   "vocals",
+   "male",
+   "melancholic",
+   "atmospheric",
+   "slow",
+   "ballad",
+   "emotional",
+   "acoustic"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:19184": {
+  "description": "A rhythmic song with a male vocalist singing about a bomb being dropped.",
+  "tags": [
+   "male",
+   "vocals",
+   "rhythmic",
+   "song",
+   "pop",
+   "upbeat",
+   "energetic"
+  ],
+  "energy": 0.8,
+  "vocals": true,
+  "suitability": 1
+ },
+ "music:19418": {
+  "description": "A repetitive, upbeat instrumental track featuring a synth melody and a steady drum beat.",
+  "tags": [
+   "instrumental",
+   "synth",
+   "drums",
+   "upbeat",
+   "repetitive",
+   "electronic",
+   "modern"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:197": {
+  "description": "A slow, melancholic instrumental piece featuring a piano and a soft, atmospheric synth pad.",
+  "tags": [
+   "instrumental",
+   "piano",
+   "synth",
+   "atmospheric",
+   "melancholic",
+   "slow",
+   "calm",
+   "reflective"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:20361": {
+  "description": "A rhythmic, upbeat instrumental track with a prominent synth melody and a steady drum beat.",
+  "tags": [
+   "instrumental",
+   "synth",
+   "drums",
+   "upbeat",
+   "rhythmic",
+   "electronic",
+   "modern"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:20364": {
+  "description": "A gentle, rhythmic chime melody plays, creating a peaceful and meditative atmosphere.",
+  "tags": [
+   "chimes",
+   "percussion",
+   "meditative",
+   "peaceful",
+   "gentle",
+   "rhythmic",
+   "instrumental"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:20365": {
+  "description": "A rhythmic, upbeat track features a catchy, repetitive vocal melody and electronic percussion.",
+  "tags": [
+   "electronic",
+   "upbeat",
+   "rhythmic",
+   "vocal",
+   "pop",
+   "energetic",
+   "modern"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:20366": {
+  "description": "A simple, repetitive acoustic guitar melody creates a calm and reflective mood.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "instrumental",
+   "calm",
+   "reflective",
+   "simple",
+   "peaceful"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:20369": {
+  "description": "A playful, rhythmic soundscape features a light, percussive melody and occasional vocal-like chirps.",
+  "tags": [
+   "percussion",
+   "playful",
+   "rhythmic",
+   "whimsical",
+   "light",
+   "instrumental",
+   "cheerful"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:23155": {
+  "description": "A rhythmic, upbeat instrumental piece features a prominent accordion melody accompanied by a steady, driving percussion beat.",
+  "tags": [
+   "accordion",
+   "percussion",
+   "instrumental",
+   "upbeat",
+   "rhythmic",
+   "energetic",
+   "folk",
+   "dance"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:23156": {
+  "description": "A lively instrumental track features a prominent accordion melody supported by a steady, driving percussion beat.",
+  "tags": [
+   "accordion",
+   "percussion",
+   "instrumental",
+   "upbeat",
+   "rhythmic",
+   "energetic",
+   "folk",
+   "dance"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:24701": {
+  "description": "A woman speaks to an audience about a composer while a violin is played in the background.",
+  "tags": [
+   "speech",
+   "violin",
+   "audience",
+   "indoors",
+   "informative",
+   "engaging"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:26754": {
+  "description": "A woman sings a gentle, melodic song with a soft, breathy vocal style.",
+  "tags": [
+   "singing",
+   "female",
+   "melodic",
+   "gentle",
+   "soothing",
+   "intimate"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:26765": {
+  "description": "A slow, melancholic melody is played on a piano with a slight reverb effect.",
+  "tags": [
+   "piano",
+   "instrumental",
+   "melancholic",
+   "slow",
+   "reverb",
+   "reflective"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:27258": {
+  "description": "A man sings a soulful song while accompanying himself on an acoustic guitar.",
+  "tags": [
+   "singing",
+   "male",
+   "acoustic",
+   "guitar",
+   "soulful",
+   "folk"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:32336": {
+  "description": "A lively, upbeat song with a male vocalist singing in a foreign language over a rhythmic backing track.",
+  "tags": [
+   "male vocals",
+   "rhythmic",
+   "upbeat",
+   "pop",
+   "percussion",
+   "energetic",
+   "cheerful"
+  ],
+  "energy": 0.8,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:32339": {
+  "description": "A gentle, acoustic song featuring a male vocalist singing about a cat.",
+  "tags": [
+   "male vocals",
+   "acoustic guitar",
+   "gentle",
+   "folk",
+   "melodic",
+   "calm",
+   "storytelling"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:33415": {
+  "description": "A rhythmic, traditional-sounding song with a female vocalist singing in a foreign language.",
+  "tags": [
+   "female vocals",
+   "traditional",
+   "rhythmic",
+   "percussion",
+   "cultural",
+   "melodic",
+   "vibrant"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:35734": {
+  "description": "A male voice speaks calmly in French, likely an advertisement for a grocery store.",
+  "tags": [
+   "male voice",
+   "spoken word",
+   "french",
+   "calm",
+   "informative",
+   "advertisement",
+   "clear"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 2
+ },
+ "music:20372": {
+  "description": "A rhythmic, percussive track featuring a steady beat and a metallic, chime-like melody.",
+  "tags": [
+   "percussion",
+   "rhythm",
+   "chimes",
+   "metallic",
+   "steady",
+   "instrumental",
+   "modern",
+   "focused"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:20376": {
+  "description": "A slow, melodic piece featuring a resonant, plucked string instrument with a gentle, echoing quality.",
+  "tags": [
+   "strings",
+   "plucked",
+   "resonant",
+   "echo",
+   "melodic",
+   "calm",
+   "meditative",
+   "peaceful"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:207": {
+  "description": "A simple, repetitive melody played on a bright, bell-like instrument with a light, airy texture.",
+  "tags": [
+   "bells",
+   "bright",
+   "repetitive",
+   "airy",
+   "light",
+   "instrumental",
+   "gentle",
+   "relaxing"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:21167": {
+  "description": "An upbeat, electronic track with a driving, synthesized beat and a playful, rhythmic melody.",
+  "tags": [
+   "electronic",
+   "synthesizer",
+   "upbeat",
+   "driving",
+   "playful",
+   "rhythmic",
+   "modern",
+   "energetic"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:27953": {
+  "description": "A gentle, meditative flute melody plays with a soft, airy texture.",
+  "tags": [
+   "flute",
+   "woodwind",
+   "meditative",
+   "calm",
+   "peaceful",
+   "instrumental",
+   "gentle",
+   "relaxing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:29040": {
+  "description": "A rhythmic, electronic beat with a steady, pulsing bassline.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "pulsing",
+   "bass",
+   "modern",
+   "steady",
+   "instrumental",
+   "beat"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:29350": {
+  "description": "A group of people singing a traditional, melodic song in a foreign language.",
+  "tags": [
+   "singing",
+   "traditional",
+   "vocal",
+   "melodic",
+   "cultural",
+   "choir",
+   "folk",
+   "harmony"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:29351": {
+  "description": "A lively, upbeat tune played on a stringed instrument with a bright, cheerful tone.",
+  "tags": [
+   "string",
+   "upbeat",
+   "cheerful",
+   "lively",
+   "bright",
+   "instrumental",
+   "folk",
+   "acoustic"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:30196": {
+  "description": "A steady, rhythmic electronic beat pulses with a slightly distorted, mechanical quality.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "mechanical",
+   "pulsing",
+   "minimalist",
+   "modern",
+   "studio"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:30895": {
+  "description": "A repetitive, percussive electronic loop creates a hypnotic and slightly eerie atmosphere.",
+  "tags": [
+   "electronic",
+   "percussion",
+   "loop",
+   "hypnotic",
+   "eerie",
+   "minimalist",
+   "ambient",
+   "dark"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:32327": {
+  "description": "A fast-paced, upbeat song featuring male vocals and a driving, energetic rhythm.",
+  "tags": [
+   "pop",
+   "upbeat",
+   "male vocals",
+   "energetic",
+   "rhythmic",
+   "fun",
+   "playful",
+   "song"
+  ],
+  "energy": 0.8,
+  "vocals": true,
+  "suitability": 2
+ },
+ "music:32330": {
+  "description": "A gentle, acoustic-style song with male vocals and a simple, melodic arrangement.",
+  "tags": [
+   "acoustic",
+   "folk",
+   "male vocals",
+   "gentle",
+   "melodic",
+   "sentimental",
+   "warm",
+   "song"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:36245": {
+  "description": "A gentle, ambient soundscape featuring soft, sustained synth pads and a subtle, rhythmic pulse.",
+  "tags": [
+   "ambient",
+   "synth",
+   "calm",
+   "ethereal",
+   "meditative",
+   "electronic",
+   "atmospheric",
+   "relaxing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:36257": {
+  "description": "A rhythmic, metallic, and slightly mechanical soundscape with a repetitive, pulsing quality.",
+  "tags": [
+   "mechanical",
+   "metallic",
+   "rhythmic",
+   "industrial",
+   "repetitive",
+   "minimalist",
+   "abstract",
+   "soundscape"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:36614": {
+  "description": "A melancholic indie-pop song featuring male vocals, acoustic guitar, and a steady, mid-tempo beat.",
+  "tags": [
+   "indie",
+   "pop",
+   "acoustic",
+   "melancholic",
+   "male vocals",
+   "song",
+   "emotional",
+   "guitar"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:36616": {
+  "description": "An energetic, upbeat indie-rock song with male vocals, electric guitar, and a driving drum beat.",
+  "tags": [
+   "indie",
+   "rock",
+   "upbeat",
+   "energetic",
+   "male vocals",
+   "electric guitar",
+   "drums",
+   "song"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:41971": {
+  "description": "A lively, upbeat Spanish song featuring male vocals and acoustic guitar accompaniment.",
+  "tags": [
+   "spanish",
+   "acoustic",
+   "guitar",
+   "male",
+   "vocals",
+   "upbeat",
+   "lively",
+   "rhythmic",
+   "folk",
+   "energetic"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:41983": {
+  "description": "A slow, atmospheric ambient soundscape featuring ethereal synth pads and subtle, echoing textures.",
+  "tags": [
+   "ambient",
+   "atmospheric",
+   "ethereal",
+   "synth",
+   "pads",
+   "calm",
+   "meditative",
+   "spacious",
+   "dreamy",
+   "relaxing"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:40232": {
+  "description": "A woman sings a song with a piano accompaniment.",
+  "tags": [
+   "singing",
+   "piano",
+   "music",
+   "woman",
+   "melancholy",
+   "emotional",
+   "performance",
+   "acoustic"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:40234": {
+  "description": "A woman sings a slow, emotional song with a piano accompaniment.",
+  "tags": [
+   "singing",
+   "piano",
+   "music",
+   "woman",
+   "melancholy",
+   "emotional",
+   "performance",
+   "acoustic"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:40235": {
+  "description": "A rhythmic, mechanical sound like a machine or engine running.",
+  "tags": [
+   "mechanical",
+   "engine",
+   "rhythmic",
+   "industrial",
+   "repetitive",
+   "machine",
+   "drone",
+   "steady"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:40237": {
+  "description": "A young child tells a story about a scary experience.",
+  "tags": [
+   "child",
+   "storytelling",
+   "speech",
+   "narrative",
+   "scary",
+   "imagination",
+   "playful",
+   "innocent"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 2
+ },
+ "music:36618": {
+  "description": "A lively, upbeat song with male vocals, guitar, and a rhythmic, tropical-inspired beat.",
+  "tags": [
+   "male vocals",
+   "guitar",
+   "upbeat",
+   "tropical",
+   "rhythmic",
+   "pop",
+   "energetic",
+   "cheerful"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:36643": {
+  "description": "A quirky, rhythmic song featuring male vocals, a steady beat, and a playful, slightly offbeat melody.",
+  "tags": [
+   "male vocals",
+   "rhythmic",
+   "quirky",
+   "playful",
+   "indie",
+   "steady beat",
+   "unconventional",
+   "creative"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:37119": {
+  "description": "A gentle, atmospheric soundscape featuring a soft, sustained synth pad with a subtle, pulsing rhythm.",
+  "tags": [
+   "atmospheric",
+   "synth",
+   "gentle",
+   "ambient",
+   "calm",
+   "meditative",
+   "relaxing",
+   "minimalist"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:40231": {
+  "description": "A playful, upbeat song with male vocals, a catchy melody, and a light, rhythmic accompaniment.",
+  "tags": [
+   "male vocals",
+   "upbeat",
+   "catchy",
+   "playful",
+   "pop",
+   "rhythmic",
+   "cheerful",
+   "lighthearted"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:43025": {
+  "description": "Two men are having a casual conversation about folk singing voices and a specific song.",
+  "tags": [
+   "conversation",
+   "men",
+   "talking",
+   "casual",
+   "indoor",
+   "informative",
+   "relaxed"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:43029": {
+  "description": "A man describes the construction of a musical instrument and mentions a future performance.",
+  "tags": [
+   "man",
+   "talking",
+   "instrument",
+   "craft",
+   "performance",
+   "indoor",
+   "informative"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:43594": {
+  "description": "A man speaks about cultural harmony and dedicates a song to his community.",
+  "tags": [
+   "man",
+   "speech",
+   "cultural",
+   "harmony",
+   "dedication",
+   "indoor",
+   "passionate"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:43621": {
+  "description": "An acoustic guitar plays a gentle, rhythmic melody in a quiet setting.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "instrumental",
+   "music",
+   "gentle",
+   "rhythmic",
+   "peaceful",
+   "melodic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:43695": {
+  "description": "A lively, upbeat instrumental track featuring a prominent, rhythmic saxophone melody.",
+  "tags": [
+   "saxophone",
+   "instrumental",
+   "upbeat",
+   "jazz",
+   "rhythmic",
+   "energetic",
+   "bright",
+   "cheerful"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:44778": {
+  "description": "A gentle, melodic instrumental piece featuring a light, rhythmic, and soothing sound.",
+  "tags": [
+   "instrumental",
+   "melodic",
+   "gentle",
+   "soothing",
+   "rhythmic",
+   "peaceful",
+   "calm",
+   "light"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:44794": {
+  "description": "A man sings a folk-style song with acoustic guitar accompaniment.",
+  "tags": [
+   "folk",
+   "acoustic",
+   "guitar",
+   "male",
+   "vocals",
+   "storytelling",
+   "melancholy",
+   "intimate"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:44797": {
+  "description": "A female vocalist sings a dreamy, ethereal song with a steady, rhythmic beat.",
+  "tags": [
+   "ethereal",
+   "dreamy",
+   "female",
+   "vocals",
+   "rhythmic",
+   "atmospheric",
+   "soothing",
+   "ambient"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:4519": {
+  "description": "A woman sings a song with a light, rhythmic, and melodic quality.",
+  "tags": [
+   "singing",
+   "woman",
+   "acoustic",
+   "rhythmic",
+   "melodic",
+   "cheerful",
+   "bright",
+   "pop"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:45391": {
+  "description": "A man speaks in a low, resonant voice over a gentle piano melody.",
+  "tags": [
+   "speech",
+   "man",
+   "piano",
+   "calm",
+   "storytelling",
+   "melancholy",
+   "gentle",
+   "narrative"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:45518": {
+  "description": "A gentle, rhythmic acoustic guitar melody plays in a quiet, reflective setting.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "instrumental",
+   "calm",
+   "reflective",
+   "peaceful",
+   "melodic",
+   "serene"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:46930": {
+  "description": "A woman sings a pop-style song with a light, rhythmic, and melodic quality.",
+  "tags": [
+   "singing",
+   "woman",
+   "pop",
+   "acoustic",
+   "rhythmic",
+   "melodic",
+   "cheerful",
+   "bright"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:4780": {
+  "description": "A loud and energetic rock song with aggressive vocals and a driving beat.",
+  "tags": [
+   "rock",
+   "energetic",
+   "aggressive",
+   "vocals",
+   "drums",
+   "guitar",
+   "intense",
+   "loud"
+  ],
+  "energy": 0.9,
+  "vocals": true,
+  "suitability": 1
+ },
+ "music:48454": {
+  "description": "A rhythmic and steady sound of wooden percussion instruments being played.",
+  "tags": [
+   "percussion",
+   "wood",
+   "rhythmic",
+   "steady",
+   "acoustic",
+   "instrumental",
+   "calm",
+   "simple"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:48457": {
+  "description": "A gentle and melodic tune played on a stringed instrument with a relaxing atmosphere.",
+  "tags": [
+   "string",
+   "instrumental",
+   "melodic",
+   "gentle",
+   "relaxing",
+   "calm",
+   "peaceful",
+   "acoustic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:48808": {
+  "description": "A playful and upbeat tune featuring a lighthearted melody played on a keyboard.",
+  "tags": [
+   "keyboard",
+   "upbeat",
+   "playful",
+   "instrumental",
+   "cheerful",
+   "light",
+   "happy",
+   "rhythmic"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:52448": {
+  "description": "A rhythmic, upbeat electronic track with a steady beat and a bright, synthesized melody.",
+  "tags": [
+   "electronic",
+   "upbeat",
+   "rhythmic",
+   "synthesizer",
+   "bright",
+   "energetic",
+   "modern",
+   "dance"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:52449": {
+  "description": "A slow, atmospheric piece with a deep, resonant bass and ethereal, echoing synth textures.",
+  "tags": [
+   "atmospheric",
+   "ambient",
+   "deep",
+   "ethereal",
+   "calm",
+   "cinematic",
+   "meditative",
+   "spacey"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:52630": {
+  "description": "A playful, percussive track featuring a light, bouncy melody and a steady, rhythmic pulse.",
+  "tags": [
+   "percussive",
+   "playful",
+   "bouncy",
+   "rhythmic",
+   "light",
+   "cheerful",
+   "instrumental",
+   "upbeat"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:52633": {
+  "description": "A fast-paced, repetitive electronic beat with a sharp, metallic texture and a driving rhythm.",
+  "tags": [
+   "electronic",
+   "fast",
+   "repetitive",
+   "metallic",
+   "driving",
+   "intense",
+   "industrial",
+   "rhythmic"
+  ],
+  "energy": 0.8,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:52644": {
+  "description": "A rhythmic, electronic beat with a steady, pulsing tempo and a slightly mysterious, futuristic atmosphere.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "pulsing",
+   "futuristic",
+   "synthesizer",
+   "beat",
+   "mysterious",
+   "steady"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:52648": {
+  "description": "A bright, upbeat electronic track with a driving rhythm and a cheerful, energetic melody.",
+  "tags": [
+   "electronic",
+   "upbeat",
+   "cheerful",
+   "rhythmic",
+   "synthesizer",
+   "energetic",
+   "bright",
+   "driving"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:53157": {
+  "description": "A steady, rhythmic electronic beat with a slightly dark and hypnotic, repetitive quality.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "hypnotic",
+   "dark",
+   "repetitive",
+   "synthesizer",
+   "steady",
+   "beat"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:534": {
+  "description": "A gentle, acoustic guitar melody accompanies a soft, male vocal singing a reflective song.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "vocal",
+   "reflective",
+   "gentle",
+   "folk",
+   "ballad",
+   "intimate",
+   "melodic"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:53937": {
+  "description": "A female singer performs a pop song with a rhythmic beat and electronic backing.",
+  "tags": [
+   "pop",
+   "female",
+   "vocals",
+   "electronic",
+   "rhythmic",
+   "upbeat",
+   "modern",
+   "studio"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:54039": {
+  "description": "A female vocalist sings a pop song with a steady beat and synth accompaniment.",
+  "tags": [
+   "pop",
+   "female",
+   "vocals",
+   "synth",
+   "rhythmic",
+   "melodic",
+   "studio",
+   "modern"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:54062": {
+  "description": "A gentle, rhythmic electronic track with a steady, pulsing beat.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "ambient",
+   "pulsing",
+   "calm",
+   "instrumental",
+   "modern",
+   "minimalist"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:55101": {
+  "description": "A rhythmic, electronic track with a steady beat and a slightly exotic, percussive melody.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "percussive",
+   "exotic",
+   "instrumental",
+   "upbeat",
+   "modern",
+   "dance"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:55102": {
+  "description": "A rhythmic, electronic beat with a steady, pulsing bassline and subtle, atmospheric synth textures.",
+  "tags": [
+   "electronic",
+   "beat",
+   "synth",
+   "rhythmic",
+   "pulsing",
+   "atmospheric",
+   "modern",
+   "studio"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:55285": {
+  "description": "A female vocalist sings a melancholic pop song with a steady, electronic beat.",
+  "tags": [
+   "female",
+   "vocals",
+   "pop",
+   "melancholic",
+   "electronic",
+   "beat",
+   "emotional",
+   "studio"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:56274": {
+  "description": "A male vocalist sings a pop song with a steady, electronic beat and synth accompaniment.",
+  "tags": [
+   "male",
+   "vocals",
+   "pop",
+   "electronic",
+   "beat",
+   "synth",
+   "rhythmic",
+   "studio"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:56466": {
+  "description": "A man speaks about a musical group, providing context and information about their background.",
+  "tags": [
+   "male",
+   "speech",
+   "interview",
+   "music",
+   "informative",
+   "professional",
+   "studio"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:44803": {
+  "description": "A female singer performs a pop song with a synthesizer accompaniment.",
+  "tags": [
+   "female",
+   "vocals",
+   "pop",
+   "synthesizer",
+   "music",
+   "melancholy",
+   "song"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:44806": {
+  "description": "A female singer performs a song about an earthquake with a synthesizer accompaniment.",
+  "tags": [
+   "female",
+   "vocals",
+   "pop",
+   "synthesizer",
+   "music",
+   "dramatic",
+   "song"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:45126": {
+  "description": "A slow, melancholic synthesizer melody plays with a steady, pulsing beat.",
+  "tags": [
+   "synthesizer",
+   "electronic",
+   "music",
+   "melancholy",
+   "ambient",
+   "slow",
+   "pulsing"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:45153": {
+  "description": "A rhythmic, electronic beat with a synthesizer melody plays.",
+  "tags": [
+   "electronic",
+   "synthesizer",
+   "music",
+   "rhythmic",
+   "beat",
+   "modern",
+   "instrumental"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:56467": {
+  "description": "A man sings a traditional song with a rhythmic, percussive vocal style.",
+  "tags": [
+   "vocals",
+   "singing",
+   "rhythmic",
+   "traditional",
+   "percussive",
+   "cultural",
+   "folk",
+   "male"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:56646": {
+  "description": "A lively, upbeat instrumental track featuring a plucked string instrument and light percussion.",
+  "tags": [
+   "instrumental",
+   "upbeat",
+   "plucked",
+   "strings",
+   "percussion",
+   "cheerful",
+   "folk",
+   "acoustic"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:56648": {
+  "description": "A rhythmic instrumental piece with a steady, driving beat and melodic plucked strings.",
+  "tags": [
+   "instrumental",
+   "rhythmic",
+   "steady",
+   "plucked",
+   "strings",
+   "melodic",
+   "upbeat",
+   "acoustic"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:57177": {
+  "description": "A man sings a rhythmic, upbeat song with a driving, percussive beat.",
+  "tags": [
+   "vocals",
+   "singing",
+   "rhythmic",
+   "upbeat",
+   "percussive",
+   "male",
+   "energetic",
+   "folk"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:57819": {
+  "description": "A rhythmic electronic beat with a catchy, repetitive melody and a driving, upbeat tempo.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "upbeat",
+   "dance",
+   "synthesizer",
+   "energetic",
+   "modern",
+   "party"
+  ],
+  "energy": 0.8,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:57822": {
+  "description": "A steady, pulsing electronic beat with a hypnotic, repetitive quality and a slightly dark, mysterious tone.",
+  "tags": [
+   "electronic",
+   "pulsing",
+   "hypnotic",
+   "repetitive",
+   "dark",
+   "mysterious",
+   "ambient",
+   "techno",
+   "steady"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:58140": {
+  "description": "An energetic rock song featuring male vocals, driving drums, and a lively, upbeat tempo.",
+  "tags": [
+   "rock",
+   "vocals",
+   "drums",
+   "energetic",
+   "upbeat",
+   "band",
+   "lively",
+   "guitar",
+   "singing"
+  ],
+  "energy": 0.9,
+  "vocals": true,
+  "suitability": 2
+ },
+ "music:58162": {
+  "description": "A playful, upbeat electronic track with a bouncy rhythm and a lighthearted, whimsical feel.",
+  "tags": [
+   "electronic",
+   "playful",
+   "upbeat",
+   "bouncy",
+   "whimsical",
+   "lighthearted",
+   "synthesizer",
+   "rhythmic",
+   "fun"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:58164": {
+  "description": "A man sings a soulful, melodic song in a language other than English.",
+  "tags": [
+   "man",
+   "singing",
+   "vocal",
+   "soulful",
+   "melodic",
+   "acoustic",
+   "emotional",
+   "intimate"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:58166": {
+  "description": "A rhythmic, percussive beat plays with a steady, driving tempo.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "beat",
+   "steady",
+   "driving",
+   "instrumental",
+   "modern",
+   "energetic"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:58169": {
+  "description": "A person sings a melodic, rhythmic song with a gentle, swaying quality.",
+  "tags": [
+   "singing",
+   "vocal",
+   "melodic",
+   "rhythmic",
+   "gentle",
+   "swaying",
+   "acoustic",
+   "calm"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:58170": {
+  "description": "A playful, percussive soundscape features rhythmic tapping and a sudden, loud crash.",
+  "tags": [
+   "percussion",
+   "tapping",
+   "rhythmic",
+   "playful",
+   "crash",
+   "instrumental",
+   "dynamic",
+   "unexpected"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 2
+ },
+ "music:58173": {
+  "description": "A rhythmic, repetitive electronic beat plays with a steady, driving tempo.",
+  "tags": [
+   "electronic",
+   "synthesizer",
+   "rhythm",
+   "beat",
+   "modern",
+   "repetitive",
+   "driving",
+   "studio"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:59446": {
+  "description": "A steady, rhythmic electronic beat pulses with a consistent, driving tempo.",
+  "tags": [
+   "electronic",
+   "rhythm",
+   "beat",
+   "synthesizer",
+   "repetitive",
+   "modern",
+   "studio",
+   "pulsing"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:59675": {
+  "description": "A group of women sing a traditional folk song in a resonant, acoustic space.",
+  "tags": [
+   "folk",
+   "singing",
+   "traditional",
+   "vocal",
+   "acoustic",
+   "cultural",
+   "resonant",
+   "harmony",
+   "group"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:59720": {
+  "description": "A solo violin plays a melancholic, classical melody with a gentle, expressive tone.",
+  "tags": [
+   "violin",
+   "classical",
+   "acoustic",
+   "melancholic",
+   "instrumental",
+   "gentle",
+   "expressive",
+   "solo",
+   "string"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:61734": {
+  "description": "A woman sings a gentle, melodic song accompanied by a soft, rhythmic beat.",
+  "tags": [
+   "female",
+   "vocals",
+   "singing",
+   "acoustic",
+   "gentle",
+   "rhythmic",
+   "melodic",
+   "calm",
+   "intimate"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:63292": {
+  "description": "A smooth, melodic saxophone solo plays over a steady, rhythmic backing track.",
+  "tags": [
+   "saxophone",
+   "instrumental",
+   "jazz",
+   "smooth",
+   "rhythmic",
+   "mellow",
+   "relaxing",
+   "moody"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:64364": {
+  "description": "A woman sings a heartfelt, melodic song with a gentle, rhythmic accompaniment.",
+  "tags": [
+   "female",
+   "vocals",
+   "singing",
+   "acoustic",
+   "gentle",
+   "heartfelt",
+   "melodic",
+   "calm",
+   "intimate"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:64365": {
+  "description": "A woman sings an upbeat, rhythmic song with a bright, energetic backing track.",
+  "tags": [
+   "female",
+   "vocals",
+   "singing",
+   "upbeat",
+   "rhythmic",
+   "bright",
+   "energetic",
+   "pop",
+   "cheerful"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:59727": {
+  "description": "A lively acoustic guitar melody plays with a rhythmic, upbeat, and folk-inspired feel.",
+  "tags": [
+   "acoustic guitar",
+   "folk",
+   "rhythmic",
+   "upbeat",
+   "instrumental",
+   "cheerful",
+   "strumming",
+   "bright",
+   "melodic"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:60037": {
+  "description": "A man sings a traditional song accompanied by a gentle acoustic guitar melody.",
+  "tags": [
+   "male vocals",
+   "acoustic guitar",
+   "traditional",
+   "folk",
+   "singing",
+   "cultural",
+   "melodic",
+   "acoustic",
+   "warm"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:60170": {
+  "description": "A delicate, rhythmic melody is played on a stringed instrument, creating a peaceful atmosphere.",
+  "tags": [
+   "stringed instrument",
+   "plucked",
+   "peaceful",
+   "gentle",
+   "instrumental",
+   "rhythmic",
+   "meditative",
+   "acoustic",
+   "calm"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:60872": {
+  "description": "A slow, melodic tune is played on a wind instrument, evoking a sense of calm.",
+  "tags": [
+   "wind instrument",
+   "flute",
+   "melodic",
+   "slow",
+   "peaceful",
+   "instrumental",
+   "calm",
+   "soothing",
+   "atmospheric"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:64366": {
+  "description": "A woman sings a pop song with a light, airy voice over a simple, repetitive instrumental track.",
+  "tags": [
+   "pop",
+   "female vocals",
+   "singing",
+   "melodic",
+   "gentle",
+   "studio",
+   "rhythmic",
+   "contemporary"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:64628": {
+  "description": "A rhythmic, electronic beat with a driving, slightly aggressive feel.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "beat",
+   "driving",
+   "aggressive",
+   "modern",
+   "dance",
+   "energetic"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:64629": {
+  "description": "A dreamy, ethereal soundscape with soft, echoing vocals and a gentle, pulsing rhythm.",
+  "tags": [
+   "ethereal",
+   "dreamy",
+   "ambient",
+   "soft",
+   "echoing",
+   "gentle",
+   "pulsing",
+   "relaxing",
+   "atmospheric"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:64630": {
+  "description": "A smooth, soulful R&B track with a steady beat and melodic, expressive vocals.",
+  "tags": [
+   "soulful",
+   "r&b",
+   "smooth",
+   "melodic",
+   "expressive",
+   "steady",
+   "groove",
+   "relaxing",
+   "vocal"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:64631": {
+  "description": "A fast-paced, energetic electronic track with a driving beat and a sense of urgency.",
+  "tags": [
+   "electronic",
+   "fast-paced",
+   "energetic",
+   "driving",
+   "urgent",
+   "dance",
+   "rhythmic",
+   "intense"
+  ],
+  "energy": 0.8,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:66535": {
+  "description": "A gentle and melodic soundscape with soft, resonant tones.",
+  "tags": [
+   "gentle",
+   "melodic",
+   "resonant",
+   "soft",
+   "calm",
+   "instrumental",
+   "peaceful"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:66536": {
+  "description": "A rhythmic and percussive soundscape with a steady, driving beat.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "steady",
+   "driving",
+   "beat",
+   "instrumental",
+   "energetic"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:66538": {
+  "description": "A rhythmic and percussive soundscape with a steady, driving beat and metallic textures.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "steady",
+   "driving",
+   "beat",
+   "metallic",
+   "instrumental",
+   "energetic"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:68853": {
+  "description": "A rhythmic and melodic sound played on a stringed instrument, possibly a harp or zither.",
+  "tags": [
+   "stringed instrument",
+   "harp",
+   "zither",
+   "melodic",
+   "rhythmic",
+   "calm",
+   "peaceful",
+   "acoustic"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:68854": {
+  "description": "A rhythmic, percussive sound played on a stringed instrument, creating a steady, repetitive beat.",
+  "tags": [
+   "stringed instrument",
+   "percussive",
+   "rhythmic",
+   "steady",
+   "repetitive",
+   "acoustic",
+   "meditative"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:68860": {
+  "description": "A gentle, melodic sound played on a stringed instrument, evoking a sense of calm and reflection.",
+  "tags": [
+   "stringed instrument",
+   "melodic",
+   "gentle",
+   "calm",
+   "reflective",
+   "acoustic",
+   "soothing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:68862": {
+  "description": "A rhythmic and percussive sound played on a stringed instrument, with a steady, driving beat.",
+  "tags": [
+   "stringed instrument",
+   "percussive",
+   "rhythmic",
+   "steady",
+   "driving",
+   "acoustic",
+   "energetic"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:48815": {
+  "description": "A man sings a repetitive, upbeat song about having fun with a simple drum beat.",
+  "tags": [
+   "man",
+   "singing",
+   "drums",
+   "upbeat",
+   "fun",
+   "pop",
+   "rhythm"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:50323": {
+  "description": "A simple, repetitive electronic beat plays with a metallic, percussive sound.",
+  "tags": [
+   "electronic",
+   "percussion",
+   "metallic",
+   "repetitive",
+   "minimalist",
+   "rhythm"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:5191": {
+  "description": "A man sings a repetitive, slightly off-key song accompanied by a simple drum beat.",
+  "tags": [
+   "man",
+   "singing",
+   "drums",
+   "repetitive",
+   "amateur",
+   "rhythm"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 2
+ },
+ "music:52037": {
+  "description": "A woman sings a gentle, melodic tune accompanied by a soft, rhythmic electronic beat.",
+  "tags": [
+   "woman",
+   "singing",
+   "electronic",
+   "gentle",
+   "melodic",
+   "calm",
+   "relaxing"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:66539": {
+  "description": "A man sings a melancholic song while playing an acoustic guitar.",
+  "tags": [
+   "acoustic guitar",
+   "male vocals",
+   "melancholic",
+   "intimate",
+   "folk",
+   "singer-songwriter",
+   "emotional"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:67597": {
+  "description": "A woman sings a song about climbing a mountain with a light acoustic guitar accompaniment.",
+  "tags": [
+   "acoustic guitar",
+   "female vocals",
+   "storytelling",
+   "whimsical",
+   "folk",
+   "acoustic",
+   "singing"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:68682": {
+  "description": "A slow, atmospheric synthesizer pad creates a calm and spacey soundscape.",
+  "tags": [
+   "synthesizer",
+   "ambient",
+   "atmospheric",
+   "calm",
+   "spacey",
+   "electronic",
+   "meditative"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:68852": {
+  "description": "A simple, repetitive melody is played on a bright, metallic-sounding instrument.",
+  "tags": [
+   "percussion",
+   "metallic",
+   "bright",
+   "repetitive",
+   "instrumental",
+   "calm",
+   "minimalist"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:52041": {
+  "description": "A lively, rhythmic piece featuring a female vocalist and a playful, upbeat instrumental arrangement.",
+  "tags": [
+   "female",
+   "vocal",
+   "rhythmic",
+   "upbeat",
+   "playful",
+   "cheerful",
+   "pop",
+   "instrumental"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:52389": {
+  "description": "A spoken word recording with a deep, resonant voice over a subtle, atmospheric background.",
+  "tags": [
+   "spoken",
+   "voice",
+   "deep",
+   "atmospheric",
+   "calm",
+   "meditative",
+   "narrative"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:52446": {
+  "description": "An orchestral composition with a dramatic, cinematic feel, featuring strings and a steady, driving rhythm.",
+  "tags": [
+   "orchestral",
+   "cinematic",
+   "strings",
+   "dramatic",
+   "rhythmic",
+   "intense",
+   "classical"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:52447": {
+  "description": "A gentle, melodic piano piece that evokes a peaceful and reflective mood.",
+  "tags": [
+   "piano",
+   "melodic",
+   "peaceful",
+   "reflective",
+   "gentle",
+   "instrumental",
+   "calm"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:69761": {
+  "description": "A slow, melancholic piano melody plays with a gentle, rhythmic, and slightly echoing quality.",
+  "tags": [
+   "piano",
+   "melancholy",
+   "gentle",
+   "rhythmic",
+   "echoing",
+   "instrumental",
+   "calm",
+   "reflective"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:7011": {
+  "description": "A rhythmic, electronic beat pulses steadily with a slightly distorted, mechanical texture.",
+  "tags": [
+   "electronic",
+   "beat",
+   "mechanical",
+   "rhythmic",
+   "distorted",
+   "pulsing",
+   "modern",
+   "industrial"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:70299": {
+  "description": "A man speaks in Italian over a soft, atmospheric, and slightly melancholic background soundscape.",
+  "tags": [
+   "spoken",
+   "italian",
+   "male",
+   "atmospheric",
+   "melancholic",
+   "narrative",
+   "reflective",
+   "calm"
+  ],
+  "energy": 0.1,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:70402": {
+  "description": "An upbeat, lo-fi indie pop song features female vocals, guitar, and a simple, driving drum beat.",
+  "tags": [
+   "indie",
+   "pop",
+   "female",
+   "vocals",
+   "guitar",
+   "drums",
+   "upbeat",
+   "lo-fi",
+   "energetic"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:70425": {
+  "description": "A woman sings a gentle, melancholic song accompanied by a simple, rhythmic acoustic guitar melody.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "female",
+   "vocals",
+   "melancholic",
+   "folk",
+   "intimate",
+   "gentle"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 5
+ },
+ "music:73174": {
+  "description": "A simple, repetitive acoustic guitar melody plays with a bright, clear tone.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "instrumental",
+   "bright",
+   "peaceful",
+   "simple",
+   "melodic"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:73340": {
+  "description": "A steady, rhythmic electronic beat plays with a consistent, percussive sound.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "percussive",
+   "steady",
+   "minimalist",
+   "repetitive"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:73561": {
+  "description": "A rhythmic, electronic beat with a steady pulse and a slightly distorted, mechanical texture.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "mechanical",
+   "distorted",
+   "pulse",
+   "modern",
+   "industrial",
+   "beat"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:73565": {
+  "description": "A repetitive, electronic sequence with a steady, pulsing rhythm and a slightly metallic, synthesized sound.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "synthesized",
+   "metallic",
+   "pulse",
+   "repetitive",
+   "modern",
+   "ambient"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:73566": {
+  "description": "A gentle, acoustic guitar melody played with a soft, resonant tone in a quiet room.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "gentle",
+   "resonant",
+   "melodic",
+   "peaceful",
+   "intimate",
+   "calm"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:73572": {
+  "description": "A delicate, plucked string instrument melody that creates a peaceful and contemplative atmosphere.",
+  "tags": [
+   "acoustic",
+   "string",
+   "delicate",
+   "plucked",
+   "peaceful",
+   "contemplative",
+   "serene",
+   "instrumental"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:73777": {
+  "description": "A rhythmic, upbeat electronic track with a steady beat and a playful, lighthearted melody.",
+  "tags": [
+   "electronic",
+   "upbeat",
+   "rhythmic",
+   "playful",
+   "synthesizer",
+   "happy",
+   "modern",
+   "dance"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:75430": {
+  "description": "A gentle, ambient soundscape featuring soft, rhythmic percussion and ethereal, bell-like tones.",
+  "tags": [
+   "ambient",
+   "gentle",
+   "percussion",
+   "ethereal",
+   "meditative",
+   "calm",
+   "relaxing",
+   "bells"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:75431": {
+  "description": "A slow, melodic piece with a soft, plucked string instrument and a subtle, atmospheric background.",
+  "tags": [
+   "melodic",
+   "plucked",
+   "strings",
+   "atmospheric",
+   "slow",
+   "peaceful",
+   "instrumental",
+   "serene"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:75433": {
+  "description": "A delicate, tinkling soundscape featuring metallic chimes and a soft, rhythmic pulse.",
+  "tags": [
+   "chimes",
+   "metallic",
+   "delicate",
+   "rhythmic",
+   "pulse",
+   "soothing",
+   "minimalist",
+   "bright"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:75844": {
+  "description": "A whimsical, slightly out-of-tune accordion plays a playful, folk-inspired melody.",
+  "tags": [
+   "accordion",
+   "folk",
+   "whimsical",
+   "playful",
+   "instrumental",
+   "acoustic",
+   "cheerful"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:75862": {
+  "description": "A rhythmic, acoustic guitar-driven song with male vocals and a steady, percussive beat.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "male",
+   "vocals",
+   "rhythmic",
+   "pop",
+   "ballad",
+   "melancholic"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:76069": {
+  "description": "A traditional choral group sings a folk song in a foreign language with a somber, reflective tone.",
+  "tags": [
+   "choral",
+   "folk",
+   "traditional",
+   "vocal",
+   "somber",
+   "reflective",
+   "cultural",
+   "acoustic"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:76071": {
+  "description": "A solo violin plays a melancholic, folk-inspired melody with a slightly raw, unpolished tone.",
+  "tags": [
+   "violin",
+   "solo",
+   "folk",
+   "melancholic",
+   "acoustic",
+   "instrumental",
+   "raw",
+   "reflective"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:76074": {
+  "description": "A man sings a folk song while playing a stringed instrument.",
+  "tags": [
+   "folk",
+   "singing",
+   "stringed instrument",
+   "male",
+   "traditional",
+   "acoustic",
+   "rhythmic",
+   "cultural"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:76079": {
+  "description": "A group of people sing a traditional folk song in a rhythmic style.",
+  "tags": [
+   "folk",
+   "singing",
+   "group",
+   "traditional",
+   "rhythmic",
+   "cultural",
+   "acoustic",
+   "vocal"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:76363": {
+  "description": "A solo violin plays a slow and melancholic melody.",
+  "tags": [
+   "violin",
+   "solo",
+   "melancholic",
+   "classical",
+   "acoustic",
+   "instrumental",
+   "sad",
+   "gentle"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:777": {
+  "description": "A guided meditation track with a soothing voice over electronic music.",
+  "tags": [
+   "meditation",
+   "voice",
+   "electronic",
+   "soothing",
+   "calm",
+   "relaxation",
+   "ambient",
+   "spoken"
+  ],
+  "energy": 0.1,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:79988": {
+  "description": "A rhythmic and repetitive acoustic guitar melody plays with a bright, cheerful tone.",
+  "tags": [
+   "acoustic guitar",
+   "instrumental",
+   "rhythmic",
+   "cheerful",
+   "bright",
+   "melodic",
+   "folk"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:80694": {
+  "description": "A group of women sing a traditional folk song in a bright, resonant space.",
+  "tags": [
+   "folk singing",
+   "female choir",
+   "traditional",
+   "vocal",
+   "resonant",
+   "cultural",
+   "uplifting"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:80695": {
+  "description": "A rhythmic folk song features female vocals accompanied by a steady, percussive beat.",
+  "tags": [
+   "folk singing",
+   "percussion",
+   "rhythmic",
+   "traditional",
+   "vocal",
+   "cultural",
+   "lively"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:80697": {
+  "description": "A lively, energetic folk song features female vocals with a strong, rhythmic beat.",
+  "tags": [
+   "folk singing",
+   "female vocals",
+   "rhythmic",
+   "energetic",
+   "traditional",
+   "cultural",
+   "intense"
+  ],
+  "energy": 0.8,
+  "vocals": true,
+  "suitability": 2
+ },
+ "music:80758": {
+  "description": "A lively folk song featuring acoustic guitar and male vocals.",
+  "tags": [
+   "acoustic",
+   "folk",
+   "guitar",
+   "male",
+   "vocals",
+   "upbeat",
+   "cheerful",
+   "rhythmic",
+   "traditional",
+   "cultural"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:81436": {
+  "description": "A gentle and melodic piano piece with a soft, contemplative atmosphere.",
+  "tags": [
+   "piano",
+   "melodic",
+   "gentle",
+   "calm",
+   "reflective",
+   "instrumental",
+   "peaceful",
+   "soothing",
+   "minimalist"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:81457": {
+  "description": "A slow, melancholic piano melody that feels introspective and quiet.",
+  "tags": [
+   "piano",
+   "melancholic",
+   "slow",
+   "introspective",
+   "quiet",
+   "instrumental",
+   "somber",
+   "emotional",
+   "minimalist"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:81485": {
+  "description": "A rhythmic, electronic beat with a steady, pulsing tempo.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "pulsing",
+   "steady",
+   "instrumental",
+   "modern",
+   "focused",
+   "minimalist"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:81491": {
+  "description": "A rhythmic, electronic beat with a steady, pulsing bassline and a light, airy melody.",
+  "tags": [
+   "electronic",
+   "rhythmic",
+   "pulsing",
+   "synth",
+   "modern",
+   "upbeat",
+   "dance"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:81523": {
+  "description": "A gentle, repetitive melody played on a soft, bell-like instrument with a calming, ethereal quality.",
+  "tags": [
+   "ambient",
+   "calm",
+   "bells",
+   "meditative",
+   "peaceful",
+   "relaxing",
+   "ethereal"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:81554": {
+  "description": "A steady, rhythmic beat with a slightly distorted, percussive sound and a repetitive, hypnotic melody.",
+  "tags": [
+   "electronic",
+   "percussive",
+   "hypnotic",
+   "rhythmic",
+   "industrial",
+   "steady",
+   "dark"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:81555": {
+  "description": "A simple, rhythmic beat with a light, percussive sound and a subtle, underlying melody.",
+  "tags": [
+   "percussive",
+   "rhythmic",
+   "simple",
+   "minimalist",
+   "steady",
+   "background",
+   "neutral"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:81576": {
+  "description": "A rhythmic, percussive track featuring a steady beat and a playful, melodic synth line.",
+  "tags": [
+   "percussion",
+   "rhythm",
+   "synth",
+   "playful",
+   "upbeat",
+   "electronic",
+   "modern",
+   "bright",
+   "energetic"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:81612": {
+  "description": "A gentle, ambient soundscape featuring a soft, rhythmic beat and a light, melodic synth melody.",
+  "tags": [
+   "ambient",
+   "synth",
+   "rhythmic",
+   "gentle",
+   "calm",
+   "relaxing",
+   "electronic",
+   "dreamy",
+   "soft"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:81613": {
+  "description": "A steady, rhythmic beat with a simple, repetitive synth melody that creates a hypnotic atmosphere.",
+  "tags": [
+   "rhythmic",
+   "synth",
+   "repetitive",
+   "hypnotic",
+   "electronic",
+   "steady",
+   "minimalist",
+   "focused"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:81623": {
+  "description": "A light, percussive track with a playful, melodic synth line that feels like a gentle, rhythmic dance.",
+  "tags": [
+   "percussion",
+   "synth",
+   "playful",
+   "rhythmic",
+   "light",
+   "electronic",
+   "cheerful",
+   "bouncy",
+   "bright"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:81650": {
+  "description": "A gentle, rhythmic electronic beat with a soft, pulsing synth melody.",
+  "tags": [
+   "electronic",
+   "synth",
+   "rhythmic",
+   "ambient",
+   "calm",
+   "meditative",
+   "modern"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:81792": {
+  "description": "A slow, melancholic piano melody plays with a light, airy texture.",
+  "tags": [
+   "piano",
+   "melancholic",
+   "acoustic",
+   "reflective",
+   "gentle",
+   "instrumental",
+   "introspective"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:81803": {
+  "description": "A simple, repetitive piano melody creates a peaceful and contemplative atmosphere.",
+  "tags": [
+   "piano",
+   "minimalist",
+   "peaceful",
+   "contemplative",
+   "acoustic",
+   "calm",
+   "serene"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:81814": {
+  "description": "A light, tinkling bell-like sound plays a simple, repetitive melody.",
+  "tags": [
+   "bells",
+   "tinkling",
+   "delicate",
+   "whimsical",
+   "calm",
+   "instrumental",
+   "light"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:81988": {
+  "description": "A gentle, rhythmic electronic melody plays with a soft, pulsing beat and a light, airy texture.",
+  "tags": [
+   "electronic",
+   "ambient",
+   "rhythmic",
+   "gentle",
+   "pulsing",
+   "calm",
+   "meditative",
+   "synth"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:81999": {
+  "description": "A simple, repetitive electronic melody with a light, bell-like quality creates a calm and steady atmosphere.",
+  "tags": [
+   "electronic",
+   "minimalist",
+   "bell",
+   "calm",
+   "steady",
+   "peaceful",
+   "meditative",
+   "soundscape"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:82464": {
+  "description": "A female vocalist sings an upbeat, pop-style song with electronic instrumentation and a lively, energetic tempo.",
+  "tags": [
+   "pop",
+   "female",
+   "vocal",
+   "upbeat",
+   "electronic",
+   "energetic",
+   "song",
+   "modern"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:82918": {
+  "description": "A delicate, high-pitched electronic melody plays with a slow, steady rhythm, evoking a sense of calm.",
+  "tags": [
+   "electronic",
+   "delicate",
+   "high-pitched",
+   "slow",
+   "calm",
+   "peaceful",
+   "ambient",
+   "minimalist"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:84156": {
+  "description": "A female singer performs a pop song with a band in a studio setting.",
+  "tags": [
+   "pop",
+   "female vocals",
+   "studio",
+   "music",
+   "upbeat",
+   "energetic",
+   "band"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:85420": {
+  "description": "A female singer performs an emotional pop song with a band.",
+  "tags": [
+   "pop",
+   "female vocals",
+   "emotional",
+   "music",
+   "melancholy",
+   "band"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:85595": {
+  "description": "A man speaks about social structures and societal roles in a serious tone.",
+  "tags": [
+   "speech",
+   "male voice",
+   "serious",
+   "sociology",
+   "discussion",
+   "informative"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 2
+ },
+ "music:86037": {
+  "description": "A rhythmic, electronic beat with a steady, pulsing sound.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "pulsing",
+   "instrumental",
+   "minimalist",
+   "modern"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:86081": {
+  "description": "A steady, rhythmic, low-frequency hum that sounds like a large machine operating in the distance.",
+  "tags": [
+   "hum",
+   "machine",
+   "industrial",
+   "rhythmic",
+   "monotone",
+   "drone",
+   "mechanical",
+   "steady",
+   "deep",
+   "soundscape"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:87157": {
+  "description": "A gentle, melodic sound of a music box playing a simple, repetitive tune.",
+  "tags": [
+   "music box",
+   "melody",
+   "gentle",
+   "nostalgic",
+   "tinkling",
+   "childhood",
+   "calm",
+   "instrumental",
+   "delicate"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:87160": {
+  "description": "A fast-paced, electronic beat with a repetitive, synthesized melody.",
+  "tags": [
+   "electronic",
+   "beat",
+   "synthesizer",
+   "rhythmic",
+   "upbeat",
+   "modern",
+   "dance",
+   "repetitive",
+   "fast"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 2
+ },
+ "music:87189": {
+  "description": "A person singing a slow, melancholic song while playing an acoustic guitar.",
+  "tags": [
+   "singing",
+   "acoustic guitar",
+   "melancholic",
+   "folk",
+   "vocal",
+   "intimate",
+   "sad",
+   "slow",
+   "performance"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:88856": {
+  "description": "A man sings a song with a steady, rhythmic beat in the background.",
+  "tags": [
+   "singing",
+   "male",
+   "vocal",
+   "rhythmic",
+   "melodic",
+   "storytelling",
+   "acoustic"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:89350": {
+  "description": "A gentle, melodic piano piece with a soft, contemplative mood.",
+  "tags": [
+   "piano",
+   "melodic",
+   "gentle",
+   "contemplative",
+   "instrumental",
+   "calm",
+   "peaceful"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:90582": {
+  "description": "A rhythmic, metallic, and slightly eerie soundscape with a steady, pulsing beat.",
+  "tags": [
+   "metallic",
+   "rhythmic",
+   "pulsing",
+   "eerie",
+   "industrial",
+   "ambient",
+   "electronic",
+   "soundscape"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:90583": {
+  "description": "A high-pitched, ethereal, and slightly distorted vocal-like sound with a steady, repetitive rhythm.",
+  "tags": [
+   "ethereal",
+   "distorted",
+   "repetitive",
+   "vocal-like",
+   "electronic",
+   "mysterious",
+   "atmospheric"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:90616": {
+  "description": "A gentle, rhythmic, and melodic soundscape featuring light, bell-like percussion and a steady, calming beat.",
+  "tags": [
+   "gentle",
+   "rhythmic",
+   "melodic",
+   "percussion",
+   "calming",
+   "ambient",
+   "meditative",
+   "relaxing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:90618": {
+  "description": "A light, rhythmic, and playful soundscape with a steady, upbeat tempo and bell-like tones.",
+  "tags": [
+   "light",
+   "rhythmic",
+   "playful",
+   "upbeat",
+   "percussion",
+   "bell-like",
+   "cheerful",
+   "ambient"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:91158": {
+  "description": "A repetitive, electronic, and slightly distorted beat plays with a steady, rhythmic, and mechanical feel.",
+  "tags": [
+   "electronic",
+   "beat",
+   "mechanical",
+   "rhythmic",
+   "distorted",
+   "repetitive",
+   "studio",
+   "modern",
+   "artificial"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:91159": {
+  "description": "A simple, repetitive, and slightly distorted electronic melody plays with a steady, rhythmic, and mechanical feel.",
+  "tags": [
+   "electronic",
+   "melody",
+   "mechanical",
+   "rhythmic",
+   "distorted",
+   "repetitive",
+   "studio",
+   "modern",
+   "artificial"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:91186": {
+  "description": "A gentle, melodic, and slightly melancholic flute solo plays with a soft, airy, and expressive tone.",
+  "tags": [
+   "flute",
+   "solo",
+   "melodic",
+   "melancholic",
+   "gentle",
+   "airy",
+   "expressive",
+   "acoustic",
+   "instrumental",
+   "calm"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:91443": {
+  "description": "A woman sings and plays acoustic guitar in a simple, intimate, and slightly raw, unpolished performance.",
+  "tags": [
+   "woman",
+   "singing",
+   "acoustic",
+   "guitar",
+   "intimate",
+   "raw",
+   "unpolished",
+   "folk",
+   "singer-songwriter",
+   "personal"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:92124": {
+  "description": "A rhythmic, electronic beat with a steady, driving pulse and a slightly mysterious, futuristic atmosphere.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "pulsing",
+   "futuristic",
+   "synthetic",
+   "driving",
+   "mysterious",
+   "percussive",
+   "modern"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:92366": {
+  "description": "A low, rumbling, and slightly distorted sound that creates a sense of tension and unease.",
+  "tags": [
+   "rumble",
+   "distorted",
+   "low-frequency",
+   "tense",
+   "uneasy",
+   "ominous",
+   "atmospheric",
+   "droning",
+   "dark",
+   "industrial"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 2
+ },
+ "music:92948": {
+  "description": "A deep, rhythmic, and slightly muffled sound, like a distant, heavy heartbeat or mechanical pulse.",
+  "tags": [
+   "heartbeat",
+   "rhythmic",
+   "muffled",
+   "deep",
+   "mechanical",
+   "pulsing",
+   "steady",
+   "calm",
+   "meditative",
+   "low"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:92953": {
+  "description": "A slow, melodic, and slightly melancholic tune played on a synthesizer with a soft, ethereal quality.",
+  "tags": [
+   "synthesizer",
+   "melodic",
+   "melancholic",
+   "ethereal",
+   "soft",
+   "gentle",
+   "ambient",
+   "reflective",
+   "nostalgic",
+   "calm"
+  ],
+  "energy": 0.1,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:93919": {
+  "description": "A slow, melancholic piano melody plays with a gentle, atmospheric, and reflective mood.",
+  "tags": [
+   "piano",
+   "instrumental",
+   "melancholic",
+   "reflective",
+   "gentle",
+   "atmospheric",
+   "calm",
+   "solitary"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:94422": {
+  "description": "A female vocalist sings a song about love being like a virus with a rhythmic beat.",
+  "tags": [
+   "female vocals",
+   "pop",
+   "rhythmic",
+   "love",
+   "song",
+   "upbeat",
+   "modern",
+   "vocal"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:94631": {
+  "description": "A rhythmic, percussive track with a playful, jungle-inspired beat and a vocal sample.",
+  "tags": [
+   "percussion",
+   "jungle",
+   "rhythmic",
+   "playful",
+   "instrumental",
+   "beat",
+   "electronic",
+   "upbeat"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:94632": {
+  "description": "An upbeat, rhythmic dance track with a male vocalist repeating a catchy, energetic chorus.",
+  "tags": [
+   "male vocals",
+   "dance",
+   "rhythmic",
+   "energetic",
+   "upbeat",
+   "pop",
+   "catchy",
+   "vocal"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:94635": {
+  "description": "A rhythmic, repetitive electronic beat plays with a steady, driving pulse.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "repetitive",
+   "steady",
+   "pulse",
+   "modern",
+   "studio",
+   "energetic"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:94638": {
+  "description": "A male singer performs a song about hunting with a rhythmic, upbeat tempo.",
+  "tags": [
+   "male",
+   "vocals",
+   "singing",
+   "hunting",
+   "upbeat",
+   "rhythmic",
+   "pop",
+   "song",
+   "studio"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:95727": {
+  "description": "A gentle, melodic acoustic guitar piece is played with a soft, contemplative feel.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "melodic",
+   "gentle",
+   "contemplative",
+   "instrumental",
+   "calm",
+   "peaceful",
+   "relaxing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:97216": {
+  "description": "A male singer performs a folk-style song with acoustic guitar accompaniment.",
+  "tags": [
+   "male",
+   "vocals",
+   "singing",
+   "folk",
+   "acoustic",
+   "guitar",
+   "storytelling",
+   "melancholy",
+   "intimate"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:97279": {
+  "description": "A steady, rhythmic electronic pulse with a slightly eerie, sci-fi atmosphere.",
+  "tags": [
+   "electronic",
+   "pulse",
+   "rhythmic",
+   "sci-fi",
+   "eerie",
+   "ambient",
+   "minimalist",
+   "futuristic"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:97393": {
+  "description": "A fast-paced, high-energy electronic track with a driving, repetitive beat.",
+  "tags": [
+   "electronic",
+   "techno",
+   "fast",
+   "driving",
+   "repetitive",
+   "intense",
+   "dance",
+   "upbeat"
+  ],
+  "energy": 0.8,
+  "vocals": false,
+  "suitability": 2
+ },
+ "music:97404": {
+  "description": "A slow, atmospheric electronic soundscape with a gentle, pulsing rhythm.",
+  "tags": [
+   "ambient",
+   "electronic",
+   "calm",
+   "atmospheric",
+   "gentle",
+   "meditative",
+   "relaxing",
+   "spacey"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:97793": {
+  "description": "A rhythmic, electronic beat with a slightly mechanical and repetitive feel.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "mechanical",
+   "repetitive",
+   "industrial",
+   "minimalist",
+   "steady"
+  ],
+  "energy": 0.5,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:98680": {
+  "description": "A lively folk song features a female vocalist singing with energetic, rhythmic accompaniment.",
+  "tags": [
+   "folk",
+   "singing",
+   "rhythmic",
+   "energetic",
+   "traditional",
+   "vocal",
+   "cultural"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:993": {
+  "description": "A male vocalist sings a rhythmic, upbeat song with a steady, driving beat.",
+  "tags": [
+   "pop",
+   "singing",
+   "rhythmic",
+   "upbeat",
+   "male",
+   "vocal",
+   "modern"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:99361": {
+  "description": "A woman sings a traditional folk song in a resonant, acoustic space.",
+  "tags": [
+   "folk",
+   "singing",
+   "acoustic",
+   "traditional",
+   "melancholy",
+   "vocal",
+   "resonant"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:99362": {
+  "description": "A woman sings a slow, melodic folk song with a gentle, reverberant quality.",
+  "tags": [
+   "folk",
+   "singing",
+   "acoustic",
+   "traditional",
+   "calm",
+   "vocal",
+   "reverberant"
+  ],
+  "energy": 0.2,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:99368": {
+  "description": "A woman sings a traditional folk song with a strong, resonant voice.",
+  "tags": [
+   "folk",
+   "singing",
+   "traditional",
+   "acoustic",
+   "vocal",
+   "resonant",
+   "cultural"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:99369": {
+  "description": "A group of women sing a lively, rhythmic folk song with vocal harmonies.",
+  "tags": [
+   "folk",
+   "singing",
+   "traditional",
+   "rhythmic",
+   "vocal",
+   "harmony",
+   "lively"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:99370": {
+  "description": "A group of women sing a traditional folk song in a rhythmic and repetitive style.",
+  "tags": [
+   "folk",
+   "singing",
+   "women",
+   "traditional",
+   "rhythmic",
+   "cultural",
+   "vocal",
+   "acoustic"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:99372": {
+  "description": "A woman sings a slow and melancholic folk song with a high-pitched, resonant voice.",
+  "tags": [
+   "folk",
+   "singing",
+   "woman",
+   "melancholic",
+   "traditional",
+   "vocal",
+   "acoustic",
+   "emotional"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:99375": {
+  "description": "A group of women sing a lively and rhythmic folk song with vocal harmonies.",
+  "tags": [
+   "folk",
+   "singing",
+   "women",
+   "traditional",
+   "rhythmic",
+   "vocal",
+   "acoustic",
+   "lively"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 4
+ },
+ "music:99391": {
+  "description": "A group of women sing a traditional folk song in a lively and rhythmic manner.",
+  "tags": [
+   "folk",
+   "singing",
+   "women",
+   "traditional",
+   "rhythmic",
+   "joyful",
+   "cultural",
+   "vocal",
+   "harmony",
+   "celebration"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:99394": {
+  "description": "A group of women sing a traditional folk song with a melancholic and emotional tone.",
+  "tags": [
+   "folk",
+   "singing",
+   "women",
+   "traditional",
+   "melancholic",
+   "emotional",
+   "vocal",
+   "harmony",
+   "sad",
+   "cultural"
+  ],
+  "energy": 0.5,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:107588": {
+  "description": "A gentle and rhythmic melody played on a classical guitar.",
+  "tags": [
+   "guitar",
+   "acoustic",
+   "instrumental",
+   "melodic",
+   "calm",
+   "peaceful",
+   "relaxing",
+   "serene"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:114535": {
+  "description": "A simple, repetitive electronic melody plays with a light, airy texture.",
+  "tags": [
+   "electronic",
+   "melody",
+   "minimalist",
+   "calm",
+   "ambient",
+   "synthesizer",
+   "gentle",
+   "relaxing"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:114539": {
+  "description": "A gentle acoustic guitar melody plays with a soft, reflective tone.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "instrumental",
+   "melancholy",
+   "peaceful",
+   "strings",
+   "plucked",
+   "intimate"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:116099": {
+  "description": "A rhythmic, percussive soundscape featuring a steady beat and metallic, bell-like tones.",
+  "tags": [
+   "percussion",
+   "bells",
+   "rhythmic",
+   "meditative",
+   "ambient",
+   "calm",
+   "instrumental",
+   "steady"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:120307": {
+  "description": "A lively, upbeat instrumental track featuring a prominent electric guitar melody and a steady, driving drum beat.",
+  "tags": [
+   "electric guitar",
+   "drums",
+   "rock",
+   "upbeat",
+   "energetic",
+   "instrumental",
+   "music",
+   "rhythmic",
+   "dynamic",
+   "studio"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:120314": {
+  "description": "A rhythmic, electronic beat with a steady, driving pulse creates a sense of forward motion.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "driving",
+   "modern",
+   "pulsing",
+   "instrumental",
+   "upbeat",
+   "dynamic"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:122649": {
+  "description": "A simple, repetitive electronic melody plays with a light, airy texture.",
+  "tags": [
+   "electronic",
+   "melody",
+   "minimalist",
+   "calm",
+   "synthetic",
+   "ambient",
+   "repetitive",
+   "gentle"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:122654": {
+  "description": "A lively, upbeat instrumental track featuring a rhythmic guitar melody and a steady, driving drum beat.",
+  "tags": [
+   "guitar",
+   "drums",
+   "instrumental",
+   "upbeat",
+   "energetic",
+   "rhythmic",
+   "pop",
+   "cheerful",
+   "melodic"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:131446": {
+  "description": "A young woman sings a song while playing an acoustic guitar.",
+  "tags": [
+   "singing",
+   "acoustic guitar",
+   "music",
+   "female voice",
+   "folk",
+   "melodic",
+   "rhythmic",
+   "casual",
+   "performance"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:131448": {
+  "description": "A loud, energetic pop-punk song featuring male vocals, drums, and electric guitar.",
+  "tags": [
+   "pop-punk",
+   "energetic",
+   "drums",
+   "electric guitar",
+   "male vocals",
+   "party",
+   "loud",
+   "upbeat",
+   "music"
+  ],
+  "energy": 0.9,
+  "vocals": true,
+  "suitability": 1
+ },
+ "music:131449": {
+  "description": "An aggressive punk rock song with electric guitars, drums, and loud, shouting vocals.",
+  "tags": [
+   "punk",
+   "rock",
+   "electric guitar",
+   "drums",
+   "shouting",
+   "aggressive",
+   "energetic",
+   "music",
+   "band",
+   "loud"
+  ],
+  "energy": 0.9,
+  "vocals": true,
+  "suitability": 1
+ },
+ "music:131451": {
+  "description": "A high-energy punk rock song with aggressive vocals and distorted electric guitars.",
+  "tags": [
+   "punk",
+   "rock",
+   "electric guitar",
+   "drums",
+   "vocals",
+   "aggressive",
+   "energetic",
+   "fast",
+   "loud",
+   "music"
+  ],
+  "energy": 0.9,
+  "vocals": true,
+  "suitability": 1
+ },
+ "music:131900": {
+  "description": "A gentle acoustic guitar melody plays in a quiet room.",
+  "tags": [
+   "acoustic",
+   "guitar",
+   "instrumental",
+   "relaxing",
+   "melodic",
+   "intimate",
+   "peaceful",
+   "strings",
+   "plucking"
+  ],
+  "energy": 0.2,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:131951": {
+  "description": "A group of women sing a traditional folk song in a resonant, acoustic space.",
+  "tags": [
+   "singing",
+   "folk",
+   "women",
+   "choir",
+   "acoustic",
+   "traditional",
+   "cultural",
+   "harmony",
+   "vocal",
+   "resonant"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:13668": {
+  "description": "A rhythmic electronic beat with a repetitive vocal sample plays in the background.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "vocal",
+   "sample",
+   "modern",
+   "studio",
+   "dance",
+   "upbeat",
+   "repetitive"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:14572": {
+  "description": "A rhythmic, percussive beat played on a wooden instrument creates a lively, upbeat atmosphere.",
+  "tags": [
+   "percussion",
+   "wood",
+   "rhythm",
+   "upbeat",
+   "lively",
+   "instrumental",
+   "acoustic",
+   "energetic"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:14576": {
+  "description": "A simple, rhythmic melody is played on a toy xylophone.",
+  "tags": [
+   "xylophone",
+   "toy",
+   "percussion",
+   "rhythmic",
+   "playful",
+   "simple",
+   "acoustic",
+   "childhood",
+   "bright",
+   "melodic"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:14578": {
+  "description": "A rhythmic, slightly dissonant melody is played on a stringed instrument, creating a somewhat tense and mysterious atmosphere.",
+  "tags": [
+   "stringed instrument",
+   "rhythmic",
+   "dissonant",
+   "tense",
+   "mysterious",
+   "instrumental",
+   "plucked",
+   "melodic"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:150073": {
+  "description": "A rhythmic, upbeat electronic track featuring synthesized percussion and a playful, repetitive melody.",
+  "tags": [
+   "electronic",
+   "synthesizer",
+   "percussion",
+   "upbeat",
+   "rhythmic",
+   "playful",
+   "dance",
+   "modern",
+   "bright"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:24362": {
+  "description": "A man enthusiastically introduces a band with a lively, upbeat sound featuring percussion and guitar.",
+  "tags": [
+   "man",
+   "voice",
+   "percussion",
+   "guitar",
+   "lively",
+   "upbeat",
+   "announcement",
+   "performance",
+   "energetic"
+  ],
+  "energy": 0.8,
+  "vocals": true,
+  "suitability": 1
+ },
+ "music:24363": {
+  "description": "A lively, upbeat country song featuring a male vocalist and a rhythmic, percussive beat.",
+  "tags": [
+   "country",
+   "music",
+   "male",
+   "vocalist",
+   "upbeat",
+   "rhythmic",
+   "percussion",
+   "energetic",
+   "folk",
+   "acoustic"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:43023": {
+  "description": "A man speaks into a microphone in a studio setting.",
+  "tags": [
+   "man",
+   "speech",
+   "studio",
+   "microphone",
+   "recording",
+   "podcast",
+   "interview",
+   "radio",
+   "indoor",
+   "casual"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 1
+ },
+ "music:64625": {
+  "description": "A rhythmic, electronic beat with a steady, pulsing bassline and a simple, repetitive melody.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "pulsing",
+   "repetitive",
+   "modern",
+   "studio",
+   "instrumental",
+   "dance",
+   "upbeat"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:64626": {
+  "description": "A rhythmic electronic beat with a steady kick drum and a subtle, repetitive synth melody.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "synth",
+   "modern",
+   "steady",
+   "minimalist",
+   "studio",
+   "instrumental",
+   "focused"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:66534": {
+  "description": "A rhythmic and energetic performance on a djembe drum creates a lively atmosphere.",
+  "tags": [
+   "djembe",
+   "percussion",
+   "rhythm",
+   "energetic",
+   "lively",
+   "acoustic",
+   "drumming",
+   "world music"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:73335": {
+  "description": "A rhythmic electronic beat with a steady pulse and a slightly retro, synthesized feel.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythm",
+   "synthesizer",
+   "retro",
+   "steady",
+   "pulse",
+   "dance",
+   "upbeat",
+   "modern"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:75436": {
+  "description": "A rhythmic, percussive sound reminiscent of a wooden instrument being played in a steady, repetitive pattern.",
+  "tags": [
+   "percussion",
+   "wood",
+   "rhythm",
+   "steady",
+   "acoustic",
+   "minimalist",
+   "meditative",
+   "calm"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:75438": {
+  "description": "A rhythmic and repetitive melody played on a xylophone or similar percussion instrument.",
+  "tags": [
+   "xylophone",
+   "percussion",
+   "rhythmic",
+   "repetitive",
+   "melodic",
+   "instrumental",
+   "playful",
+   "bright",
+   "acoustic"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:75440": {
+  "description": "A repetitive, electronic melody plays with a slightly distorted, synthesized sound.",
+  "tags": [
+   "electronic",
+   "synthesizer",
+   "digital",
+   "repetitive",
+   "mechanical",
+   "futuristic",
+   "artificial",
+   "techno",
+   "minimalist"
+  ],
+  "energy": 0.4,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:64627": {
+  "description": "A rhythmic, upbeat electronic track with a steady beat and a playful, repetitive melody.",
+  "tags": [
+   "electronic",
+   "upbeat",
+   "rhythmic",
+   "playful",
+   "synthesizer",
+   "dance",
+   "energetic",
+   "modern",
+   "cheerful",
+   "instrumental"
+  ],
+  "energy": 0.7,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:75441": {
+  "description": "A melancholic melody played on a stringed instrument, possibly a violin, evokes a sense of longing.",
+  "tags": [
+   "violin",
+   "stringed instrument",
+   "melancholic",
+   "longing",
+   "classical",
+   "acoustic",
+   "emotional",
+   "solo"
+  ],
+  "energy": 0.3,
+  "vocals": false,
+  "suitability": 5
+ },
+ "music:87642": {
+  "description": "A rhythmic, electronic beat with a steady, pulsing tempo.",
+  "tags": [
+   "electronic",
+   "beat",
+   "rhythmic",
+   "pulsing",
+   "tempo",
+   "modern",
+   "dance",
+   "studio"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 3
+ },
+ "music:88876": {
+  "description": "A lively acoustic guitar plays a rhythmic, upbeat melody in a bright, cheerful setting.",
+  "tags": [
+   "acoustic guitar",
+   "rhythmic",
+   "upbeat",
+   "cheerful",
+   "bright",
+   "instrumental",
+   "folk",
+   "strumming"
+  ],
+  "energy": 0.6,
+  "vocals": false,
+  "suitability": 4
+ },
+ "music:98657": {
+  "description": "A group of women sing a rhythmic, traditional folk song in a bright, resonant space.",
+  "tags": [
+   "singing",
+   "folk",
+   "traditional",
+   "rhythmic",
+   "voices",
+   "acoustic",
+   "bright",
+   "cultural",
+   "ceremonial",
+   "joyful"
+  ],
+  "energy": 0.6,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:98681": {
+  "description": "A group of people singing a traditional folk song in a lively, rhythmic manner.",
+  "tags": [
+   "folk",
+   "singing",
+   "rhythmic",
+   "traditional",
+   "joyful",
+   "vocal",
+   "community",
+   "celebration",
+   "acoustic"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:99389": {
+  "description": "A group of people sing a traditional folk song in a lively and rhythmic manner.",
+  "tags": [
+   "singing",
+   "folk",
+   "traditional",
+   "rhythmic",
+   "group",
+   "celebration",
+   "joyful",
+   "acoustic",
+   "cultural",
+   "vocal"
+  ],
+  "energy": 0.7,
+  "vocals": true,
+  "suitability": 3
+ },
+ "music:43016": {
+  "description": "A man speaks into a microphone about music and collaborations.",
+  "tags": [
+   "man",
+   "voice",
+   "speaking",
+   "podcast",
+   "studio",
+   "indoor",
+   "informative",
+   "casual",
+   "clear",
+   "vocal"
+  ],
+  "energy": 0.3,
+  "vocals": true,
+  "suitability": 1
+ },
+ "music:1642": {
+  "description": "A rhythmic, percussive soundscape with a steady, driving beat and a light, airy texture.",
+  "tags": [
+   "percussion",
+   "rhythmic",
+   "steady",
+   "driving",
+   "airy",
+   "instrumental",
+   "modern",
+   "radio",
+   "broadcast"
+  ],
+  "energy": 0.4,
+  "vocals": true,
+  "suitability": 2
+ }
+}
